@@ -1,0 +1,18 @@
+package ro.mpp2025.Domain;
+
+public class Agentie extends Entity<Long> {
+    private String nume;
+
+    public Agentie(Long id, String nume) {
+        this.setId(id);
+        this.nume = nume;
+    }
+
+    public String getNume() {
+        return nume;
+    }
+
+    public void setNume(String nume) {
+        this.nume = nume;
+    }
+}
