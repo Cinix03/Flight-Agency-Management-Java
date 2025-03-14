@@ -1,0 +1,10 @@
+package ro.mpp2025.Repository;
+
+import ro.mpp2025.Domain.Entity;
+
+import java.time.LocalDate;
+import java.util.List;
+
+public interface ZborRepository<ID, E extends Entity<ID>> extends Repository<ID, E> {
+    List<E> findFlightsByDestinationAndDate(String destination, LocalDate date);
+}
