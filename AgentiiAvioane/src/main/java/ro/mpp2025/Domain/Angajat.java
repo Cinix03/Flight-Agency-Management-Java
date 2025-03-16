@@ -5,13 +5,15 @@ public class Angajat extends Entity<Long> {
     private String nume;
     private String prenume;
     private String username;
+    private String password;
 
-    public Angajat(Long id, Agentie agentie, String nume, String prenume, String username) {
+    public Angajat(Long id, Agentie agentie, String nume, String prenume, String username, String password) {
         super.setId(id);
         this.agentie = agentie;
         this.nume = nume;
         this.prenume = prenume;
         this.username = username;
+        this.password = password;
     }
 
     public Agentie getAgentie() {
@@ -45,6 +47,13 @@ public class Angajat extends Entity<Long> {
     public void setUsername(String username) {
         this.username = username;
     }
-    
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
 
 }
