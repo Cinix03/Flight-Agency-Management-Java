@@ -6,6 +6,7 @@ import ro.mpp2025.Domain.Entity;
 import ro.mpp2025.Domain.Zbor;
 import ro.mpp2025.Repository.CommonUtils;
 import ro.mpp2025.Repository.Interfaces.Repository;
+import ro.mpp2025.Repository.Interfaces.ZborRepository;
 
 
 import java.sql.*;
@@ -13,7 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public class ZborDbRepository<ID, E extends Entity<ID>> implements Repository<ID, E> {
+public class ZborDbRepository implements Repository<Long, Zbor> {
     private static final Logger logger = LogManager.getLogger(ZborDbRepository.class);
     private final Connection connection;
 
@@ -22,7 +23,7 @@ public class ZborDbRepository<ID, E extends Entity<ID>> implements Repository<ID
     }
 
     @Override
-    public Optional<E> save(E entity) {
+    public Optional<Zbor> save(Zbor entity) {
         Zbor zbor = (Zbor) entity;
         String sql = "INSERT INTO Zboruri (id, destinatia, data_si_ora_plecarii, aeroport, numar_locuri_disponibile, pret) VALUES (?, ?, ?, ?, ?, ?)";
 
@@ -45,7 +46,7 @@ public class ZborDbRepository<ID, E extends Entity<ID>> implements Repository<ID
     }
 
     @Override
-    public Optional<E> delete(ID id) {
+    public Optional<Zbor> delete(Long id) {
         String sql = "DELETE FROM Zboruri WHERE id = ?";
 
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
@@ -64,7 +65,7 @@ public class ZborDbRepository<ID, E extends Entity<ID>> implements Repository<ID
     }
 
     @Override
-    public Optional<E> findOne(ID id) {
+    public Optional<Zbor> findOne(Long id) {
         String sql = "SELECT * FROM Zboruri WHERE id = ?";
 
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
@@ -81,7 +82,7 @@ public class ZborDbRepository<ID, E extends Entity<ID>> implements Repository<ID
                         rs.getDouble("pret")
                 );
                 logger.info("Zbor gasit: {}", zbor);
-                return Optional.of((E) zbor);
+                return Optional.of(zbor);
             }
         } catch (SQLException e) {
             logger.error("Eroare la cautarea zborului cu id={}", id, e);
@@ -90,8 +91,8 @@ public class ZborDbRepository<ID, E extends Entity<ID>> implements Repository<ID
     }
 
     @Override
-    public List<E> getAll() {
-        List<E> zboruri = new ArrayList<>();
+    public List<Zbor> getAll() {
+        List<Zbor> zboruri = new ArrayList<>();
         String sql = "SELECT * FROM Zboruri";
 
         try (Statement stmt = connection.createStatement();
@@ -106,7 +107,7 @@ public class ZborDbRepository<ID, E extends Entity<ID>> implements Repository<ID
                         rs.getInt("numar_locuri_disponibile"),
                         rs.getDouble("pret")
                 );
-                zboruri.add((E) zbor);
+                zboruri.add((Zbor) zbor);
             }
             logger.info("Lista de zboruri incarcata cu succes, {} zboruri gasite", zboruri.size());
         } catch (SQLException e) {
@@ -116,7 +117,7 @@ public class ZborDbRepository<ID, E extends Entity<ID>> implements Repository<ID
     }
 
     @Override
-    public Optional<E> update(E entity) {
+    public Optional<Zbor> update(Zbor entity) {
         Zbor zbor = (Zbor) entity;
         String sql = "UPDATE Zboruri SET destinatia = ?, data_si_ora_plecarii = ?, aeroport = ?, numar_locuri_disponibile = ?, pret = ? WHERE id = ?";
 

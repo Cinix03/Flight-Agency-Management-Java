@@ -3,10 +3,7 @@ package ro.mpp2025.Repository.ActualRepos;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-import ro.mpp2025.Domain.Entity;
-import ro.mpp2025.Domain.Tichet;
-import ro.mpp2025.Domain.Angajat;
-import ro.mpp2025.Domain.Zbor;
+import ro.mpp2025.Domain.*;
 import ro.mpp2025.Repository.CommonUtils;
 import ro.mpp2025.Repository.Interfaces.AngajatRepository;
 import ro.mpp2025.Repository.Interfaces.TichetRepository;
@@ -17,7 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public class TichetDbRepository<ID, E extends Entity<ID>> implements TichetRepository<ID, E> {
+public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, Tichet> {
     private static final Logger logger = LogManager.getLogger();
 
     private final Connection connection;
@@ -31,7 +28,7 @@ public class TichetDbRepository<ID, E extends Entity<ID>> implements TichetRepos
     }
 
     @Override
-    public Optional<E> save(E entity) {
+    public Optional<Tichet> save(Tichet entity) {
         Tichet tichet = (Tichet) entity;
         String sql = "INSERT INTO Tichete (idAngajat, idZbor, numar) VALUES (?, ?, ?)";
 
@@ -48,10 +45,11 @@ public class TichetDbRepository<ID, E extends Entity<ID>> implements TichetRepos
     }
 
     @Override
-    public Optional<E> delete(ID id) {
-        String sql = "DELETE FROM Tichete WHERE id = ?";
+    public Optional<Tichet> delete(Tuple<Long, Long> id) {
+        String sql = "DELETE FROM Tichete WHERE idAngajat = ? and idZbor = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, (Long) id);
+            pstmt.setLong(1, (Long) id.getFirst());
+            pstmt.setLong(2, (Long) id.getSecond());
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
                 return Optional.empty();
@@ -63,10 +61,11 @@ public class TichetDbRepository<ID, E extends Entity<ID>> implements TichetRepos
     }
 
     @Override
-    public Optional<E> findOne(ID id) {
+    public Optional<Tichet> findOne(Tuple<Long, Long> id) {
         String sql = "SELECT * FROM Tichete WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, (Long) id);
+            pstmt.setLong(1, (Long) id.getFirst());
+            pstmt.setLong(2, id.getSecond());
             ResultSet rs = pstmt.executeQuery();
 
             if (rs.next()) {
@@ -78,7 +77,7 @@ public class TichetDbRepository<ID, E extends Entity<ID>> implements TichetRepos
 
                 if (angajat.isPresent() && zbor.isPresent()) {
                     Tichet tichet = new Tichet(angajat.get(), zbor.get(), rs.getInt("numar"));
-                    return Optional.of((E) tichet);
+                    return Optional.of((Tichet) tichet);
                 }
             }
         } catch (SQLException e) {
@@ -88,8 +87,8 @@ public class TichetDbRepository<ID, E extends Entity<ID>> implements TichetRepos
     }
 
     @Override
-    public List<E> getAll() {
-        List<E> tichete = new ArrayList<>();
+    public List<Tichet> getAll() {
+        List<Tichet> tichete = new ArrayList<>();
         String sql = "SELECT * FROM Tichete";
 
         try (Statement stmt = connection.createStatement();
@@ -104,7 +103,7 @@ public class TichetDbRepository<ID, E extends Entity<ID>> implements TichetRepos
 
                 if (angajat.isPresent() && zbor.isPresent()) {
                     Tichet tichet = new Tichet(angajat.get(), zbor.get(), rs.getInt("numar"));
-                    tichete.add((E) tichet);
+                    tichete.add(tichet);
                 }
             }
         } catch (SQLException e) {
@@ -114,7 +113,7 @@ public class TichetDbRepository<ID, E extends Entity<ID>> implements TichetRepos
     }
 
     @Override
-    public Optional<E> update(E entity) {
+    public Optional<Tichet> update(Tichet entity) {
         return Optional.empty(); // Nu avem nevoie să modificăm tichetele
     }
 }

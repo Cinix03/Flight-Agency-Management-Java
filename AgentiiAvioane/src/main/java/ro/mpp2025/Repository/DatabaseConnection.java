@@ -12,7 +12,7 @@ public class DatabaseConnection {
 
     public static Connection getInstance() {
         if (connection == null) {
-            synchronized (DatabaseConnection.class) { // Thread-safe
+            synchronized (DatabaseConnection.class) {
                 if (connection == null) {
                     try {
                         connection = DriverManager.getConnection(URL);

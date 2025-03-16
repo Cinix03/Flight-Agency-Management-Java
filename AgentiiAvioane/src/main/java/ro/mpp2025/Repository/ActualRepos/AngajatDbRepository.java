@@ -13,20 +13,20 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public class AngajatDbRepository<ID, E extends Entity<ID>> implements AngajatRepository<ID, E> {
+public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
     private static final Logger logger = LogManager.getLogger(AngajatDbRepository.class);
 
     private final Connection connection;
-    private final AgentieDbRepository<Long, Agentie> agentieRepo;
+    private final AgentieDbRepository agentieRepo;
 
-    public AngajatDbRepository(AgentieDbRepository<Long, Agentie> agentieRepo) {
+    public AngajatDbRepository(AgentieDbRepository agentieRepo) {
         this.connection = CommonUtils.getConnection(); // Singleton connection
         this.agentieRepo = agentieRepo;
     }
 
     @Override
-    public Optional<E> save(E entity) {
-        if (!(entity instanceof Angajat)) {
+    public Optional<Angajat> save(Angajat entity) {
+        if (entity != null) {
             throw new IllegalArgumentException("Entity must be of type Angajat");
         }
         Angajat angajat = (Angajat) entity;
@@ -52,7 +52,7 @@ public class AngajatDbRepository<ID, E extends Entity<ID>> implements AngajatRep
     }
 
     @Override
-    public Optional<E> delete(ID id) {
+    public Optional<Angajat> delete(Long id) {
         String sql = "DELETE FROM Angajati WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
             pstmt.setLong(1, (Long) id);
@@ -68,7 +68,7 @@ public class AngajatDbRepository<ID, E extends Entity<ID>> implements AngajatRep
     }
 
     @Override
-    public Optional<E> findOne(ID id) {
+    public Optional<Angajat> findOne(Long id) {
         String sql = "SELECT * FROM Angajati WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
             pstmt.setLong(1, (Long) id);
@@ -87,7 +87,7 @@ public class AngajatDbRepository<ID, E extends Entity<ID>> implements AngajatRep
                             rs.getString("password")
                     );
                     logger.info("Angajat găsit: {}", angajat);
-                    return Optional.of((E) angajat);
+                    return Optional.of((Angajat) angajat);
                 }
             }
         } catch (SQLException e) {
@@ -97,8 +97,8 @@ public class AngajatDbRepository<ID, E extends Entity<ID>> implements AngajatRep
     }
 
     @Override
-    public List<E> getAll() {
-        List<E> angajati = new ArrayList<>();
+    public List<Angajat> getAll() {
+        List<Angajat> angajati = new ArrayList<>();
         String sql = "SELECT * FROM Angajati";
 
         try (Statement stmt = connection.createStatement();
@@ -116,7 +116,7 @@ public class AngajatDbRepository<ID, E extends Entity<ID>> implements AngajatRep
                             rs.getString("username"),
                             rs.getString("password")
                     );
-                    angajati.add((E) angajat);
+                    angajati.add((Angajat) angajat);
                 }
             }
             logger.info("Lista de angajați încărcată cu succes, {} angajați găsiți", angajati.size());
@@ -127,8 +127,8 @@ public class AngajatDbRepository<ID, E extends Entity<ID>> implements AngajatRep
     }
 
     @Override
-    public Optional<E> update(E entity) {
-        if (!(entity instanceof Angajat)) {
+    public Optional<Angajat> update(Angajat entity) {
+        if (entity != null) {
             throw new IllegalArgumentException("Entity must be of type Angajat");
         }
         Angajat angajat = (Angajat) entity;

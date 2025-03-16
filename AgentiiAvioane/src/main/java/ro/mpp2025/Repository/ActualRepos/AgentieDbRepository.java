@@ -13,7 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public class AgentieDbRepository<ID, E extends Entity<ID>> implements AgentieRepository<ID, E> {
+public class AgentieDbRepository implements AgentieRepository<Long, Agentie> {
     private static final Logger logger = LogManager.getLogger(AgentieDbRepository.class);
     private final Connection connection;
 
@@ -22,7 +22,7 @@ public class AgentieDbRepository<ID, E extends Entity<ID>> implements AgentieRep
     }
 
     @Override
-    public Optional<E> save(E entity) {
+    public Optional<Agentie> save(Agentie entity) {
         if (!(entity instanceof Agentie)) {
             throw new IllegalArgumentException("Entity must be of type Agentie");
         }
@@ -46,7 +46,7 @@ public class AgentieDbRepository<ID, E extends Entity<ID>> implements AgentieRep
     }
 
     @Override
-    public Optional<E> delete(ID id) {
+    public Optional<Agentie> delete(Long id) {
         String sql = "DELETE FROM Agentii WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
 
@@ -63,7 +63,7 @@ public class AgentieDbRepository<ID, E extends Entity<ID>> implements AgentieRep
     }
 
     @Override
-    public Optional<E> findOne(ID id) {
+    public Optional<Agentie> findOne(Long id) {
         String sql = "SELECT * FROM Agentii WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
 
@@ -73,7 +73,7 @@ public class AgentieDbRepository<ID, E extends Entity<ID>> implements AgentieRep
             if (rs.next()) {
                 Agentie agentie = new Agentie(rs.getLong("id"), rs.getString("nume"));
                 logger.info("Agentie găsită: {}", agentie);
-                return Optional.of((E) agentie);
+                return Optional.of((Agentie) agentie);
             }
         } catch (SQLException e) {
             logger.error("Eroare la căutarea agentiei cu id={}", id, e);
@@ -82,8 +82,8 @@ public class AgentieDbRepository<ID, E extends Entity<ID>> implements AgentieRep
     }
 
     @Override
-    public List<E> getAll() {
-        List<E> agentii = new ArrayList<>();
+    public List<Agentie> getAll() {
+        List<Agentie> agentii = new ArrayList<>();
         String sql = "SELECT * FROM Agentii";
 
         try (Statement stmt = connection.createStatement();
@@ -91,7 +91,7 @@ public class AgentieDbRepository<ID, E extends Entity<ID>> implements AgentieRep
 
             while (rs.next()) {
                 Agentie agentie = new Agentie(rs.getLong("id"), rs.getString("nume"));
-                agentii.add((E) agentie);
+                agentii.add((Agentie) agentie);
             }
             logger.info("Lista de agentii încărcată cu succes, {} agentii găsite", agentii.size());
         } catch (SQLException e) {
@@ -101,8 +101,8 @@ public class AgentieDbRepository<ID, E extends Entity<ID>> implements AgentieRep
     }
 
     @Override
-    public Optional<E> update(E entity) {
-        if (!(entity instanceof Agentie)) {
+    public Optional<Agentie> update(Agentie entity) {
+        if (entity == null) {
             throw new IllegalArgumentException("Entity must be of type Agentie");
         }
         Agentie agentie = (Agentie) entity;
