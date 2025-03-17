@@ -12,7 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
+public class AngajatDbRepository implements AngajatRepository {
     private static final Logger logger = LogManager.getLogger(AngajatDbRepository.class);
 
     private final Connection connection;
@@ -29,14 +29,13 @@ public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
             throw new IllegalArgumentException("Entity must be of type Angajat");
         }
 
-        String sql = "INSERT INTO Angajati (id, idAgentie, nume, prenume, username, password) VALUES (?, ?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO Angajati (idAgentie, nume, prenume, username, password) VALUES (?, ?, ?, ?, ?)";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, entity.getId());
-            pstmt.setLong(2, entity.getAgentie().getId());
-            pstmt.setString(3, entity.getNume());
-            pstmt.setString(4, entity.getPrenume());
-            pstmt.setString(5, entity.getUsername());
-            pstmt.setString(6, entity.getPassword());
+            pstmt.setLong(1, entity.getAgentie().getId());
+            pstmt.setString(2, entity.getNume());
+            pstmt.setString(3, entity.getPrenume());
+            pstmt.setString(4, entity.getUsername());
+            pstmt.setString(5, entity.getPassword());
 
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
@@ -148,5 +147,27 @@ public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
             logger.error("Eroare la actualizarea angajatului: {}", entity, e);
         }
         return Optional.of(entity);
+    }
+
+    @Override
+    public Optional<Angajat> getAngajatByUsername(String username) {
+        Optional<Angajat> angajatOpt = Optional.empty();
+        Angajat angajat = new Angajat();
+        String sql = "SELECT * FROM Angajati Where username = ?";
+        try(PreparedStatement pstmt = connection.prepareStatement(sql)){
+            pstmt.setString(1, username);
+            ResultSet rs = pstmt.executeQuery();
+            if (rs.next()) {
+                angajat.setId(rs.getLong("id"));
+                angajat.setNume(rs.getString("nume"));
+                angajat.setPrenume(rs.getString("prenume"));
+                angajat.setUsername(rs.getString("username"));
+                angajat.setPassword(rs.getString("password"));
+                angajatOpt = Optional.of(angajat);
+            }
+        }catch (SQLException e) {
+            logger.error("Eroare la getPasswordByUsername + ", e);
+        }
+        return angajatOpt;
     }
 }

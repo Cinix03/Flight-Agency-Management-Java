@@ -18,10 +18,10 @@ public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, T
     private static final Logger logger = LogManager.getLogger();
 
     private final Connection connection;
-    private final AngajatRepository<Long, Angajat> angajatRepo;
+    private final AngajatRepository angajatRepo;
     private final ZborRepository<Long, Zbor> zborRepo;
 
-    public TichetDbRepository(AngajatRepository<Long, Angajat> angajatRepo, ZborRepository<Long, Zbor> zborRepo) {
+    public TichetDbRepository(AngajatRepository angajatRepo, ZborRepository<Long, Zbor> zborRepo) {
         this.connection = CommonUtils.getConnection(); // Singleton connection
         this.angajatRepo = angajatRepo;
         this.zborRepo = zborRepo;

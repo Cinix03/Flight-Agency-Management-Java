@@ -1,5 +1,9 @@
 package ro.mpp2025.Repository;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+import ro.mpp2025.Main;
+
 import java.io.FileReader;
 import java.io.IOException;
 import java.sql.Connection;
@@ -9,7 +13,9 @@ import java.util.Properties;
 
 public class DatabaseConnection {
     private static String URL = "";
-    private static Connection connection = null;
+    private static volatile Connection connection = null;
+    private static final Logger logger = LogManager.getLogger(DatabaseConnection.class);
+
 
     private DatabaseConnection() {}
 
@@ -30,9 +36,9 @@ public class DatabaseConnection {
                 if (connection == null) {
                     try {
                         connection = DriverManager.getConnection(URL);
-                        System.out.println("Conexiunea la baza de date a fost stabilită.");
+                        logger.info("Connected to database");
                     } catch (SQLException e) {
-                        e.printStackTrace();
+                        logger.error("Eroare in DbConnection ", e);
                         throw new RuntimeException("Eroare la conectarea la baza de date.");
                     }
                 }

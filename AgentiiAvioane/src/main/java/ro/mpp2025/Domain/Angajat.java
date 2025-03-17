@@ -16,6 +16,22 @@ public class Angajat extends Entity<Long> {
         this.password = password;
     }
 
+    public Angajat(Agentie agentie, String nume, String prenume, String username, String password) {
+        this.agentie = agentie;
+        this.nume = nume;
+        this.prenume = prenume;
+        this.username = username;
+        this.password = password;
+    }
+
+    public Angajat(){
+        this.username = null;
+        this.password = null;
+        this.nume = null;
+        this.prenume = null;
+        this.agentie = null;
+    }
+
     public Agentie getAgentie() {
         return agentie;
     }

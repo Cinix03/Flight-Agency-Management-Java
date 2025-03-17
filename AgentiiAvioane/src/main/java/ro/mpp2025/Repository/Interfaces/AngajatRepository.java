@@ -1,7 +1,10 @@
 package ro.mpp2025.Repository.Interfaces;
 
+import ro.mpp2025.Domain.Angajat;
 import ro.mpp2025.Domain.Entity;
 
-public interface AngajatRepository<ID, E extends Entity<ID>> extends Repository<ID, E> {
+import java.util.Optional;
 
+public interface AngajatRepository extends Repository<Long, Angajat> {
+    public Optional<Angajat> getAngajatByUsername(String username);
 }
