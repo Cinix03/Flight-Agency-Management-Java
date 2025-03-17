@@ -9,8 +9,11 @@ import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Controller.LoginController;
 import ro.mpp2025.Repository.ActualRepos.AgentieDbRepository;
 import ro.mpp2025.Repository.ActualRepos.AngajatDbRepository;
+import ro.mpp2025.Repository.ActualRepos.ZborDbRepository;
 import ro.mpp2025.Repository.Interfaces.AngajatRepository;
+import ro.mpp2025.Repository.Interfaces.ZborRepository;
 import ro.mpp2025.Service.AngajatService;
+import ro.mpp2025.Service.ZborService;
 
 public class Main extends Application {
     private static final Logger logger = LogManager.getLogger(Main.class);
@@ -27,11 +30,14 @@ public class Main extends Application {
             AgentieDbRepository agentieDbRepository = new AgentieDbRepository();
             AngajatDbRepository angajatDbRepository = new AngajatDbRepository(agentieDbRepository);
             AngajatService angajatService = new AngajatService(angajatDbRepository);
+            ZborDbRepository zborRepository = new ZborDbRepository();
+            ZborService zborService = new ZborService(zborRepository);
 
             FXMLLoader loader = new FXMLLoader(getClass().getResource("/Login.fxml"));
             Parent root = loader.load();
             LoginController controller = loader.getController();
             controller.setAngajatService(angajatService);
+            controller.setZborService(zborService);
 
             Scene scene = new Scene(root, 600, 400);
 

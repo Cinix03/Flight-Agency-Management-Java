@@ -19,9 +19,9 @@ public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, T
 
     private final Connection connection;
     private final AngajatRepository angajatRepo;
-    private final ZborRepository<Long, Zbor> zborRepo;
+    private final ZborRepository zborRepo;
 
-    public TichetDbRepository(AngajatRepository angajatRepo, ZborRepository<Long, Zbor> zborRepo) {
+    public TichetDbRepository(AngajatRepository angajatRepo, ZborRepository zborRepo) {
         this.connection = CommonUtils.getConnection(); // Singleton connection
         this.angajatRepo = angajatRepo;
         this.zborRepo = zborRepo;

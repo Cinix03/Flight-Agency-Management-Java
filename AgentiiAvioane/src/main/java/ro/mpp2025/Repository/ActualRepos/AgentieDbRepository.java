@@ -12,7 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public class AgentieDbRepository implements AgentieRepository<Long, Agentie> {
+public class AgentieDbRepository implements AgentieRepository {
     private static final Logger logger = LogManager.getLogger(AgentieDbRepository.class);
     private final Connection connection;
 
@@ -116,6 +116,27 @@ public class AgentieDbRepository implements AgentieRepository<Long, Agentie> {
             }
         } catch (SQLException e) {
             logger.error("Eroare la actualizarea agentiei: {}", entity, e);
+        }
+        return Optional.empty();
+    }
+
+    @Override
+    public Optional<Agentie> findByName(String name) {
+        Optional<Agentie> agentieOp = Optional.empty();
+        String sql = "SELECT * FROM Agentii WHERE nume = ?";
+        try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
+
+            pstmt.setString(1, name);
+            ResultSet rs = pstmt.executeQuery();
+
+            if (rs.next()) {
+                Agentie agentie = new Agentie(rs.getLong("id"), rs.getString("nume"));
+                agentieOp = Optional.of(agentie);
+                logger.info("Agentie găsită: {}", agentie);
+                return Optional.of(agentie);
+            }
+        } catch (SQLException e) {
+            logger.error("Eroare la căutarea agentiei cu nume={}", name, e);
         }
         return Optional.empty();
     }

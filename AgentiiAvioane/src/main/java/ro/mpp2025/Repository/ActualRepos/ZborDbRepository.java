@@ -13,7 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public class ZborDbRepository implements ZborRepository<Long, Zbor> {
+public class ZborDbRepository implements ZborRepository {
     private static final Logger logger = LogManager.getLogger(ZborDbRepository.class);
     private final Connection connection;
 
@@ -23,15 +23,14 @@ public class ZborDbRepository implements ZborRepository<Long, Zbor> {
 
     @Override
     public Optional<Zbor> save(Zbor entity) {
-        String sql = "INSERT INTO Zboruri (id, destinatia, data_si_ora_plecarii, aeroport, numar_locuri_disponibile, pret) VALUES (?, ?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO Zboruri (destinatia, data_si_ora_plecarii, aeroport, numar_locuri_disponibile, pret) VALUES (?, ?, ?, ?, ?)";
 
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, entity.getId());
-            pstmt.setString(2, entity.getDestinatia());
-            pstmt.setTimestamp(3, Timestamp.valueOf(entity.getDataSiOraPlecarii()));
-            pstmt.setString(4, entity.getAeroport());
-            pstmt.setInt(5, entity.getNumarLocuriDisponibile());
-            pstmt.setDouble(6, entity.getPret());
+            pstmt.setString(1, entity.getDestinatia());
+            pstmt.setTimestamp(2, Timestamp.valueOf(entity.getDataSiOraPlecarii()));
+            pstmt.setString(3, entity.getAeroport());
+            pstmt.setInt(4, entity.getNumarLocuriDisponibile());
+            pstmt.setDouble(5, entity.getPret());
 
             pstmt.executeUpdate();
             logger.info("Zbor salvat cu succes: {}", entity);

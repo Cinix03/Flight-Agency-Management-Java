@@ -13,12 +13,14 @@ import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Domain.Angajat;
 import ro.mpp2025.Main;
 import ro.mpp2025.Service.AngajatService;
+import ro.mpp2025.Service.ZborService;
 
 import java.awt.event.ActionEvent;
 import java.io.IOException;
 
 public class LoginController {
     AngajatService angajatService;
+    ZborService zborService;
     private static final Logger logger = LogManager.getLogger(LoginController.class);
     @FXML
     public TextField usernameField;
@@ -43,6 +45,10 @@ public class LoginController {
         this.angajatService = angajatService;
     }
 
+    public void setZborService(ZborService zborService) {
+        this.zborService = zborService;
+    }
+
     public void initialize() {
 
     }
@@ -57,9 +63,36 @@ public class LoginController {
             if(angajat.getPassword()!=null && angajat.getPassword().equals(password)){
                 throw new RuntimeException("Parola gresita");
             }
+            else{
+                openMainWindow(angajat);
+            }
         }catch (Exception e){
             errorMessage.setText("Ceva a esuat");
             logger.error(e);
+        }
+    }
+
+    private void openMainWindow(Angajat angajat) {
+        logger.info("Navigare către Home");
+
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/Home.fxml"));
+            Parent registerRoot = loader.load();
+
+            Stage stage = (Stage) usernameField.getScene().getWindow();
+
+            Scene registerScene = new Scene(registerRoot);
+            HomeController controller = loader.getController();
+            controller.setZborService(zborService);
+            controller.setAngajat(angajat);
+            stage.setTitle("Înregistrare utilizator nou");
+            stage.setScene(registerScene);
+            stage.show();
+
+            logger.info("Pagina de înregistrare afișată cu succes");
+        } catch (IOException e) {
+            logger.error(e.getMessage());
+            errorMessage.setText("Eroare la navigare. Vă rugăm încercați din nou.");
         }
     }
 
@@ -76,6 +109,7 @@ public class LoginController {
             Scene registerScene = new Scene(registerRoot);
             RegisterController controller = loader.getController();
             controller.setAngajatService(angajatService);
+            controller.setZborService(zborService);
             stage.setTitle("Înregistrare utilizator nou");
             stage.setScene(registerScene);
             stage.show();

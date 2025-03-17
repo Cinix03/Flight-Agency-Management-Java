@@ -7,6 +7,13 @@ public class Agentie extends Entity<Long> {
         this.setId(id);
         this.nume = nume;
     }
+    public Agentie(){
+        this.nume="";
+    }
+
+    public Agentie(String nume) {
+        this.nume = nume;
+    }
 
     public String getNume() {
         return nume;

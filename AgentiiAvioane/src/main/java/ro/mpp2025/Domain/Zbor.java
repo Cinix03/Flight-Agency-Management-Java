@@ -1,6 +1,5 @@
 package ro.mpp2025.Domain;
 
-import java.sql.Timestamp;
 import java.time.LocalDateTime;
 
 public class Zbor extends Entity<Long> {

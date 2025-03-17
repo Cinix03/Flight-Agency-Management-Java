@@ -119,3 +119,104 @@ javafx.fxml.LoadException: Error resolving onAction='#handleRegister', either th
 17 Mar 2025 19:55:03,042 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
 17 Mar 2025 19:55:07,771 INFO  ro.mpp2025.Controller.RegisterController 87 handleLoginRedirect - Navigare către pagina de Logare
 17 Mar 2025 19:55:07,803 INFO  ro.mpp2025.Controller.RegisterController 102 handleLoginRedirect - Pagina de înregistrare afișată cu succes
+17 Mar 2025 20:52:34,810 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 20:52:34,821 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 20:52:34,988 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 20:52:35,288 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 20:52:45,211 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 20:52:45,418 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+17 Mar 2025 20:58:33,591 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 20:58:33,604 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 20:58:33,791 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 20:58:34,095 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 20:58:41,571 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 20:58:41,760 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+17 Mar 2025 20:59:16,361 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 20:59:16,372 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 20:59:16,555 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 20:59:16,849 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 20:59:22,732 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 20:59:22,903 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+17 Mar 2025 21:00:14,060 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:00:14,071 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:00:14,241 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:00:14,540 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:00:19,990 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:00:20,169 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+17 Mar 2025 21:03:30,299 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:03:30,310 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:03:30,524 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:03:30,815 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:03:35,545 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:03:35,583 INFO  ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+17 Mar 2025 21:03:40,477 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:03:40,484 INFO  ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+17 Mar 2025 21:04:18,939 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:04:18,949 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:04:19,123 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:04:19,425 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:04:26,410 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:04:26,442 INFO  ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+17 Mar 2025 21:05:44,144 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:05:44,155 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:05:44,339 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:05:44,646 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:05:49,319 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:05:49,349 ERROR ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+17 Mar 2025 21:06:58,076 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:06:58,088 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:06:58,287 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:06:58,576 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:07:04,498 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:07:04,535 ERROR ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+17 Mar 2025 21:08:07,457 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:08:07,469 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:08:07,661 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:08:07,949 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:08:13,155 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:08:13,191 ERROR ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+17 Mar 2025 21:08:34,237 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:08:34,248 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:08:34,426 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:08:34,719 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:08:39,980 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:08:40,167 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+17 Mar 2025 21:09:48,902 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:09:48,914 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:09:49,028 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:09:49,325 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:09:53,276 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:09:53,304 INFO  ro.mpp2025.Controller.HomeController 108 loadFlightData - Au fost încărcate 0 zboruri în tabel
+17 Mar 2025 21:09:53,461 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+17 Mar 2025 21:10:51,649 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:10:51,659 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:10:51,856 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:10:52,149 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:10:55,742 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:10:55,770 ERROR ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+17 Mar 2025 21:11:06,374 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:11:06,381 ERROR ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+17 Mar 2025 21:15:08,345 INFO  ro.mpp2025.Main 22 main - Start
+17 Mar 2025 21:15:08,355 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+17 Mar 2025 21:15:08,573 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 21:15:08,870 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 21:15:14,240 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+17 Mar 2025 21:15:14,287 ERROR ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
