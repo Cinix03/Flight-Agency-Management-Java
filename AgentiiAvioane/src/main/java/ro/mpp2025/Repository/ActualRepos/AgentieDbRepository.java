@@ -23,7 +23,7 @@ public class AgentieDbRepository implements AgentieRepository<Long, Agentie> {
 
     @Override
     public Optional<Agentie> save(Agentie entity) {
-        if (!(entity instanceof Agentie)) {
+        if (entity==null) {
             throw new IllegalArgumentException("Entity must be of type Agentie");
         }
         Agentie agentie = (Agentie) entity;

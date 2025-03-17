@@ -48,8 +48,8 @@ public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, T
     public Optional<Tichet> delete(Tuple<Long, Long> id) {
         String sql = "DELETE FROM Tichete WHERE idAngajat = ? and idZbor = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, (Long) id.getFirst());
-            pstmt.setLong(2, (Long) id.getSecond());
+            pstmt.setLong(1, id.getFirst());
+            pstmt.setLong(2, id.getSecond());
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
                 return Optional.empty();
