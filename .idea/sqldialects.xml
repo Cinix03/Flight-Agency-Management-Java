@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/AgentiiAvioane/src/main/java/ro/mpp2025/Repository/ActualRepos/AgentieDbRepository.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/AgentiiAvioane/src/main/java/ro/mpp2025/Repository/ActualRepos/AngajatDbRepository.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/AgentiiAvioane/src/main/java/ro/mpp2025/Repository/ActualRepos/TichetDbRepository.java" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/AgentiiAvioane/src/main/java/ro/mpp2025/Repository/ActualRepos/ZborDbRepository.java" dialect="GenericSQL" />
+  </component>
+</project>

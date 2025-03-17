@@ -1,0 +1,121 @@
+16 Mar 2025 14:46:18,728 INFO  ro.mpp2025.Main 9 main - Hello World - Log4j Test
+17 Mar 2025 15:13:53,934 INFO  ro.mpp2025.Main 11 main - Start
+17 Mar 2025 16:35:44,049 INFO  ro.mpp2025.Main 11 main - Start
+17 Mar 2025 16:38:30,378 INFO  ro.mpp2025.Main 13 main - Start
+17 Mar 2025 16:38:30,748 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 96 getAll - Lista de agentii încărcată cu succes, 0 agentii găsite
+17 Mar 2025 16:39:54,468 INFO  ro.mpp2025.Main 13 main - Start
+17 Mar 2025 16:40:10,989 INFO  ro.mpp2025.Main 13 main - Start
+17 Mar 2025 16:40:11,260 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 96 getAll - Lista de agentii încărcată cu succes, 0 agentii găsite
+17 Mar 2025 16:40:36,232 INFO  ro.mpp2025.Main 13 main - Start
+17 Mar 2025 16:40:36,528 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 96 getAll - Lista de agentii încărcată cu succes, 0 agentii găsite
+17 Mar 2025 16:42:50,160 INFO  ro.mpp2025.Main 13 main - Start
+17 Mar 2025 16:42:50,443 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 96 getAll - Lista de agentii încărcată cu succes, 0 agentii găsite
+17 Mar 2025 16:43:32,448 INFO  ro.mpp2025.Main 13 main - Start
+17 Mar 2025 16:43:32,770 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 96 getAll - Lista de agentii încărcată cu succes, 1 agentii găsite
+17 Mar 2025 16:56:53,835 INFO  ro.mpp2025.Main 13 main - Start
+17 Mar 2025 16:56:54,131 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 96 getAll - Lista de agentii încărcată cu succes, 1 agentii găsite
+17 Mar 2025 16:57:46,608 INFO  ro.mpp2025.Main 13 main - Start
+17 Mar 2025 16:57:46,937 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 96 getAll - Lista de agentii încărcată cu succes, 1 agentii găsite
+17 Mar 2025 18:30:09,102 INFO  ro.mpp2025.Main 14 main - Start
+17 Mar 2025 18:30:09,118 INFO  ro.mpp2025.Main 20 start - Lansare fereastră
+17 Mar 2025 18:30:09,331 INFO  ro.mpp2025.Main 30 start - Fereastra este acum vizibilă.
+17 Mar 2025 19:04:45,861 INFO  ro.mpp2025.Main 14 main - Start
+17 Mar 2025 19:04:45,871 INFO  ro.mpp2025.Main 20 start - Lansare fereastră
+17 Mar 2025 19:04:46,047 INFO  ro.mpp2025.Main 30 start - Fereastra este acum vizibilă.
+17 Mar 2025 19:07:18,391 INFO  ro.mpp2025.Main 14 main - Start
+17 Mar 2025 19:07:18,402 INFO  ro.mpp2025.Main 21 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:07:18,545 ERROR ro.mpp2025.Main 34 start - Eroare la încărcarea interfeței: Error resolving onAction='#handleForgotPassword', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Login.fxml:69
+
+javafx.fxml.LoadException: Error resolving onAction='#handleForgotPassword', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Login.fxml:69
+
+	at javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2718) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:623) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:783) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2969) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2654) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) ~[javafx-fxml-21-win.jar:?]
+	at ro.mpp2025.Main.start(Main.java:24) ~[main/:?]
+	at com.sun.javafx.application.LauncherImpl.lambda$launchApplication1$9(LauncherImpl.java:839) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.application.PlatformImpl.lambda$runAndWait$12(PlatformImpl.java:483) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456) ~[javafx-graphics-21-win.jar:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) ~[javafx-graphics-21-win.jar:?]
+	at java.lang.Thread.run(Thread.java:1575) [?:?]
+17 Mar 2025 19:07:40,888 INFO  ro.mpp2025.Main 14 main - Start
+17 Mar 2025 19:07:40,901 INFO  ro.mpp2025.Main 21 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:07:41,214 INFO  ro.mpp2025.Main 32 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:09:53,650 INFO  ro.mpp2025.Main 14 main - Start
+17 Mar 2025 19:09:53,660 INFO  ro.mpp2025.Main 21 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:09:53,963 INFO  ro.mpp2025.Main 32 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:16:25,586 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:16:25,600 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:16:25,856 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:16:26,166 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:24:17,677 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:24:17,688 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:24:17,885 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:24:18,184 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:27:58,071 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:27:58,085 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:27:58,263 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:27:58,386 ERROR ro.mpp2025.Main 44 start - Eroare la încărcarea interfeței: Error resolving onAction='#handleRegister', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Login.fxml:60
+
+javafx.fxml.LoadException: Error resolving onAction='#handleRegister', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Login.fxml:60
+
+	at javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2718) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:623) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:783) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2969) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2654) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) ~[javafx-fxml-21-win.jar:?]
+	at ro.mpp2025.Main.start(Main.java:32) ~[main/:?]
+	at com.sun.javafx.application.LauncherImpl.lambda$launchApplication1$9(LauncherImpl.java:839) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.application.PlatformImpl.lambda$runAndWait$12(PlatformImpl.java:483) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456) ~[javafx-graphics-21-win.jar:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) ~[javafx-graphics-21-win.jar:?]
+	at java.lang.Thread.run(Thread.java:1575) [?:?]
+17 Mar 2025 19:28:48,608 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:28:48,623 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:28:48,769 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:28:49,103 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:46:56,519 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:46:56,530 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:46:56,649 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:46:56,949 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:47:21,338 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 42 save - Angajat adăugat cu succes: ro.mpp2025.Domain.Angajat@41aac52
+17 Mar 2025 19:52:29,707 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:52:29,717 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:52:29,907 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:52:30,206 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:52:41,591 INFO  ro.mpp2025.Controller.RegisterController 82 handleCancel - Navigare către pagina de Logare
+17 Mar 2025 19:53:09,366 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:53:09,377 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:53:09,573 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:53:09,868 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:53:39,168 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:53:39,179 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:53:39,365 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:53:39,661 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:54:10,275 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:54:10,286 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:54:10,483 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:54:10,771 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:55:02,612 INFO  ro.mpp2025.Main 19 main - Start
+17 Mar 2025 19:55:02,623 INFO  ro.mpp2025.Main 26 start - Încărcare fișier FXML pentru login
+17 Mar 2025 19:55:02,740 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+17 Mar 2025 19:55:03,042 INFO  ro.mpp2025.Main 42 start - Fereastra de login este acum vizibilă.
+17 Mar 2025 19:55:07,771 INFO  ro.mpp2025.Controller.RegisterController 87 handleLoginRedirect - Navigare către pagina de Logare
+17 Mar 2025 19:55:07,803 INFO  ro.mpp2025.Controller.RegisterController 102 handleLoginRedirect - Pagina de înregistrare afișată cu succes
