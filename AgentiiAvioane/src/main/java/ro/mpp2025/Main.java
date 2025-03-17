@@ -1,9 +1,13 @@
 package ro.mpp2025;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import ro.mpp2025.Repository.DatabaseConnection;
+
+import java.sql.Connection;
+
 public class Main {
-
+    private static final Logger logger = LogManager.getLogger(Main.class);
     public static void main(String[] args) {
-
+        logger.info("Start");
     }
 }

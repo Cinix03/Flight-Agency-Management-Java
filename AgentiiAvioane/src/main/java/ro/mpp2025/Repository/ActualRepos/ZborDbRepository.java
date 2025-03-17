@@ -10,11 +10,13 @@ import ro.mpp2025.Repository.Interfaces.ZborRepository;
 
 
 import java.sql.*;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public class ZborDbRepository implements Repository<Long, Zbor> {
+public class ZborDbRepository implements ZborRepository<Long, Zbor> {
     private static final Logger logger = LogManager.getLogger(ZborDbRepository.class);
     private final Connection connection;
 
@@ -138,5 +140,32 @@ public class ZborDbRepository implements Repository<Long, Zbor> {
             logger.error("Eroare la actualizarea zborului: {}", zbor, e);
         }
         return Optional.of(entity);
+    }
+
+    @Override
+    public List<Zbor> findFlightsByDestinationAndDate(String destination, LocalDateTime date) {
+        String sql = "SELECT * FROM Zboruri WHERE destinatia=? AND data_si_ora_plecarii=?";
+        List<Zbor> zboruri = new ArrayList<>();
+        try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
+            pstmt.setString(1, destination);
+            pstmt.setTimestamp(2, Timestamp.valueOf(destination));
+            ResultSet rs = pstmt.executeQuery();
+
+            while (rs.next()) {
+                Zbor zbor = new Zbor(
+                        rs.getLong("id"),
+                        rs.getString("destinatia"),
+                        rs.getTimestamp("data_si_ora_plecarii").toLocalDateTime(),
+                        rs.getString("aeroport"),
+                        rs.getInt("numar_locuri_disponibile"),
+                        rs.getDouble("pret")
+                );
+                zboruri.add((Zbor) zbor);
+            }
+            return zboruri;
+        } catch (SQLException e) {
+            logger.error("Eroare la filtrare zboruri", e);
+        }
+        return zboruri;
     }
 }
