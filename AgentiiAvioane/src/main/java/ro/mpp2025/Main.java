@@ -11,9 +11,6 @@ public class Main {
     private static final Logger logger = LogManager.getLogger(Main.class);
     public static void main(String[] args) {
         logger.info("Start");
-        AgentieDbRepository repoAge = new AgentieDbRepository();
-        //AngajatDbRepository repoAng = new AngajatDbRepository(repoAge);
-        System.out.println("AgentieDbRepository");
-        System.out.println(repoAge.getAll());
+
     }
 }

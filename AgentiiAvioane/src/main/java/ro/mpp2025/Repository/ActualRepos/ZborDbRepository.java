@@ -2,15 +2,12 @@ package ro.mpp2025.Repository.ActualRepos;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import ro.mpp2025.Domain.Entity;
 import ro.mpp2025.Domain.Zbor;
 import ro.mpp2025.Repository.CommonUtils;
-import ro.mpp2025.Repository.Interfaces.Repository;
 import ro.mpp2025.Repository.Interfaces.ZborRepository;
 
 
 import java.sql.*;
-import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -26,23 +23,22 @@ public class ZborDbRepository implements ZborRepository<Long, Zbor> {
 
     @Override
     public Optional<Zbor> save(Zbor entity) {
-        Zbor zbor = (Zbor) entity;
         String sql = "INSERT INTO Zboruri (id, destinatia, data_si_ora_plecarii, aeroport, numar_locuri_disponibile, pret) VALUES (?, ?, ?, ?, ?, ?)";
 
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, zbor.getId());
-            pstmt.setString(2, zbor.getDestinatia());
-            pstmt.setTimestamp(3, Timestamp.valueOf(zbor.getDataSiOraPlecarii()));
-            pstmt.setString(4, zbor.getAeroport());
-            pstmt.setInt(5, zbor.getNumarLocuriDisponibile());
-            pstmt.setDouble(6, zbor.getPret());
+            pstmt.setLong(1, entity.getId());
+            pstmt.setString(2, entity.getDestinatia());
+            pstmt.setTimestamp(3, Timestamp.valueOf(entity.getDataSiOraPlecarii()));
+            pstmt.setString(4, entity.getAeroport());
+            pstmt.setInt(5, entity.getNumarLocuriDisponibile());
+            pstmt.setDouble(6, entity.getPret());
 
             pstmt.executeUpdate();
-            logger.info("Zbor salvat cu succes: {}", zbor);
+            logger.info("Zbor salvat cu succes: {}", entity);
             return Optional.empty();
 
         } catch (SQLException e) {
-            logger.error("Eroare la salvarea zborului: {}", zbor, e);
+            logger.error("Eroare la salvarea zborului: {}", entity, e);
         }
         return Optional.of(entity);
     }
@@ -52,7 +48,7 @@ public class ZborDbRepository implements ZborRepository<Long, Zbor> {
         String sql = "DELETE FROM Zboruri WHERE id = ?";
 
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, (Long) id);
+            pstmt.setLong(1, id);
             int affectedRows = pstmt.executeUpdate();
 
             if (affectedRows > 0) {
@@ -71,7 +67,7 @@ public class ZborDbRepository implements ZborRepository<Long, Zbor> {
         String sql = "SELECT * FROM Zboruri WHERE id = ?";
 
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, (Long) id);
+            pstmt.setLong(1, id);
             ResultSet rs = pstmt.executeQuery();
 
             if (rs.next()) {
@@ -109,7 +105,7 @@ public class ZborDbRepository implements ZborRepository<Long, Zbor> {
                         rs.getInt("numar_locuri_disponibile"),
                         rs.getDouble("pret")
                 );
-                zboruri.add((Zbor) zbor);
+                zboruri.add(zbor);
             }
             logger.info("Lista de zboruri incarcata cu succes, {} zboruri gasite", zboruri.size());
         } catch (SQLException e) {
@@ -120,24 +116,23 @@ public class ZborDbRepository implements ZborRepository<Long, Zbor> {
 
     @Override
     public Optional<Zbor> update(Zbor entity) {
-        Zbor zbor = (Zbor) entity;
         String sql = "UPDATE Zboruri SET destinatia = ?, data_si_ora_plecarii = ?, aeroport = ?, numar_locuri_disponibile = ?, pret = ? WHERE id = ?";
 
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setString(1, zbor.getDestinatia());
-            pstmt.setTimestamp(2, Timestamp.valueOf(zbor.getDataSiOraPlecarii()));
-            pstmt.setString(3, zbor.getAeroport());
-            pstmt.setInt(4, zbor.getNumarLocuriDisponibile());
-            pstmt.setDouble(5, zbor.getPret());
-            pstmt.setLong(6, zbor.getId());
+            pstmt.setString(1, entity.getDestinatia());
+            pstmt.setTimestamp(2, Timestamp.valueOf(entity.getDataSiOraPlecarii()));
+            pstmt.setString(3, entity.getAeroport());
+            pstmt.setInt(4, entity.getNumarLocuriDisponibile());
+            pstmt.setDouble(5, entity.getPret());
+            pstmt.setLong(6, entity.getId());
 
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
-                logger.info("Zbor actualizat cu succes: {}", zbor);
+                logger.info("Zbor actualizat cu succes: {}", entity);
                 return Optional.empty();
             }
         } catch (SQLException e) {
-            logger.error("Eroare la actualizarea zborului: {}", zbor, e);
+            logger.error("Eroare la actualizarea zborului: {}", entity, e);
         }
         return Optional.of(entity);
     }
@@ -160,7 +155,7 @@ public class ZborDbRepository implements ZborRepository<Long, Zbor> {
                         rs.getInt("numar_locuri_disponibile"),
                         rs.getDouble("pret")
                 );
-                zboruri.add((Zbor) zbor);
+                zboruri.add(zbor);
             }
             return zboruri;
         } catch (SQLException e) {

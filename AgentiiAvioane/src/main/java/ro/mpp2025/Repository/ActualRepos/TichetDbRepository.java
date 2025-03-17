@@ -29,17 +29,16 @@ public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, T
 
     @Override
     public Optional<Tichet> save(Tichet entity) {
-        Tichet tichet = (Tichet) entity;
         String sql = "INSERT INTO Tichete (idAngajat, idZbor, numar) VALUES (?, ?, ?)";
 
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, tichet.getAngajat().getId());
-            pstmt.setLong(2, tichet.getZbor().getId());
-            pstmt.setInt(3, tichet.getNumar());
+            pstmt.setLong(1, entity.getAngajat().getId());
+            pstmt.setLong(2, entity.getZbor().getId());
+            pstmt.setInt(3, entity.getNumar());
             pstmt.executeUpdate();
             return Optional.empty();
         } catch (SQLException e) {
-            logger.error("Eroare la salvare Tichete: {}", tichet, e);
+            logger.error("Eroare la salvare Tichete: {}", entity, e);
         }
         return Optional.of(entity);
     }
@@ -64,7 +63,7 @@ public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, T
     public Optional<Tichet> findOne(Tuple<Long, Long> id) {
         String sql = "SELECT * FROM Tichete WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, (Long) id.getFirst());
+            pstmt.setLong(1, id.getFirst());
             pstmt.setLong(2, id.getSecond());
             ResultSet rs = pstmt.executeQuery();
 
@@ -77,7 +76,7 @@ public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, T
 
                 if (angajat.isPresent() && zbor.isPresent()) {
                     Tichet tichet = new Tichet(angajat.get(), zbor.get(), rs.getInt("numar"));
-                    return Optional.of((Tichet) tichet);
+                    return Optional.of(tichet);
                 }
             }
         } catch (SQLException e) {

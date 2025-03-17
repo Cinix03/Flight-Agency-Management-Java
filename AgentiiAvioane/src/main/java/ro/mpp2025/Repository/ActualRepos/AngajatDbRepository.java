@@ -4,7 +4,6 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Domain.Angajat;
 import ro.mpp2025.Domain.Agentie;
-import ro.mpp2025.Domain.Entity;
 import ro.mpp2025.Repository.CommonUtils;
 import ro.mpp2025.Repository.Interfaces.AngajatRepository;
 
@@ -26,27 +25,26 @@ public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
 
     @Override
     public Optional<Angajat> save(Angajat entity) {
-        if (entity != null) {
+        if (entity == null) {
             throw new IllegalArgumentException("Entity must be of type Angajat");
         }
-        Angajat angajat = (Angajat) entity;
 
         String sql = "INSERT INTO Angajati (id, idAgentie, nume, prenume, username, password) VALUES (?, ?, ?, ?, ?, ?)";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, angajat.getId());
-            pstmt.setLong(2, angajat.getAgentie().getId());
-            pstmt.setString(3, angajat.getNume());
-            pstmt.setString(4, angajat.getPrenume());
-            pstmt.setString(5, angajat.getUsername());
-            pstmt.setString(6, angajat.getPassword());
+            pstmt.setLong(1, entity.getId());
+            pstmt.setLong(2, entity.getAgentie().getId());
+            pstmt.setString(3, entity.getNume());
+            pstmt.setString(4, entity.getPrenume());
+            pstmt.setString(5, entity.getUsername());
+            pstmt.setString(6, entity.getPassword());
 
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
-                logger.info("Angajat adăugat cu succes: {}", angajat);
+                logger.info("Angajat adăugat cu succes: {}", entity);
                 return Optional.empty();
             }
         } catch (SQLException e) {
-            logger.error("Eroare la adăugarea angajatului: {}", angajat, e);
+            logger.error("Eroare la adăugarea angajatului: {}", entity, e);
         }
         return Optional.of(entity);
     }
@@ -55,7 +53,7 @@ public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
     public Optional<Angajat> delete(Long id) {
         String sql = "DELETE FROM Angajati WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, (Long) id);
+            pstmt.setLong(1, id);
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
                 logger.info("Angajat șters cu succes: id={}", id);
@@ -71,7 +69,7 @@ public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
     public Optional<Angajat> findOne(Long id) {
         String sql = "SELECT * FROM Angajati WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, (Long) id);
+            pstmt.setLong(1, id);
             ResultSet rs = pstmt.executeQuery();
 
             if (rs.next()) {
@@ -87,7 +85,7 @@ public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
                             rs.getString("password")
                     );
                     logger.info("Angajat găsit: {}", angajat);
-                    return Optional.of((Angajat) angajat);
+                    return Optional.of(angajat);
                 }
             }
         } catch (SQLException e) {
@@ -116,7 +114,7 @@ public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
                             rs.getString("username"),
                             rs.getString("password")
                     );
-                    angajati.add((Angajat) angajat);
+                    angajati.add(angajat);
                 }
             }
             logger.info("Lista de angajați încărcată cu succes, {} angajați găsiți", angajati.size());
@@ -128,27 +126,26 @@ public class AngajatDbRepository implements AngajatRepository<Long, Angajat> {
 
     @Override
     public Optional<Angajat> update(Angajat entity) {
-        if (entity != null) {
+        if (entity == null) {
             throw new IllegalArgumentException("Entity must be of type Angajat");
         }
-        Angajat angajat = (Angajat) entity;
 
         String sql = "UPDATE Angajati SET idAgentie = ?, nume = ?, prenume = ?, username = ?, password = ? WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, angajat.getAgentie().getId());
-            pstmt.setString(2, angajat.getNume());
-            pstmt.setString(3, angajat.getPrenume());
-            pstmt.setString(4, angajat.getUsername());
-            pstmt.setString(5, angajat.getPassword());
-            pstmt.setLong(6, angajat.getId());
+            pstmt.setLong(1, entity.getAgentie().getId());
+            pstmt.setString(2, entity.getNume());
+            pstmt.setString(3, entity.getPrenume());
+            pstmt.setString(4, entity.getUsername());
+            pstmt.setString(5, entity.getPassword());
+            pstmt.setLong(6, entity.getId());
 
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
-                logger.info("Angajat actualizat cu succes: {}", angajat);
+                logger.info("Angajat actualizat cu succes: {}", entity);
                 return Optional.empty();
             }
         } catch (SQLException e) {
-            logger.error("Eroare la actualizarea angajatului: {}", angajat, e);
+            logger.error("Eroare la actualizarea angajatului: {}", entity, e);
         }
         return Optional.of(entity);
     }

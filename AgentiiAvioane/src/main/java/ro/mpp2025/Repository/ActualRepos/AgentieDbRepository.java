@@ -3,7 +3,6 @@ package ro.mpp2025.Repository.ActualRepos;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Domain.Agentie;
-import ro.mpp2025.Domain.Entity;
 import ro.mpp2025.Repository.CommonUtils;
 import ro.mpp2025.Repository.Interfaces.AgentieRepository;
 
@@ -26,21 +25,19 @@ public class AgentieDbRepository implements AgentieRepository<Long, Agentie> {
         if (entity==null) {
             throw new IllegalArgumentException("Entity must be of type Agentie");
         }
-        Agentie agentie = (Agentie) entity;
 
-        String sql = "INSERT INTO Agentii (id, nume) VALUES (?, ?)";
+        String sql = "INSERT INTO Agentii (nume) VALUES  (?)";
         try (PreparedStatement pstmt = this.connection.prepareStatement(sql)) {
 
-            pstmt.setLong(1, agentie.getId());
-            pstmt.setString(2, agentie.getNume());
+            pstmt.setString(1, entity.getNume());
 
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
-                logger.info("Agentie salvată cu succes: {}", agentie);
+                logger.info("Agentie salvată cu succes: {}", entity);
                 return Optional.empty();
             }
         } catch (SQLException e) {
-            logger.error("Eroare la salvarea agentiei: {}", agentie, e);
+            logger.error("Eroare la salvarea agentiei: {}", entity, e);
         }
         return Optional.of(entity);
     }
@@ -50,7 +47,7 @@ public class AgentieDbRepository implements AgentieRepository<Long, Agentie> {
         String sql = "DELETE FROM Agentii WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
 
-            pstmt.setLong(1, (Long) id);
+            pstmt.setLong(1, id);
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
                 logger.info("Agentie ștearsă cu succes: id={}", id);
@@ -67,13 +64,13 @@ public class AgentieDbRepository implements AgentieRepository<Long, Agentie> {
         String sql = "SELECT * FROM Agentii WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
 
-            pstmt.setLong(1, (Long) id);
+            pstmt.setLong(1, id);
             ResultSet rs = pstmt.executeQuery();
 
             if (rs.next()) {
                 Agentie agentie = new Agentie(rs.getLong("id"), rs.getString("nume"));
                 logger.info("Agentie găsită: {}", agentie);
-                return Optional.of((Agentie) agentie);
+                return Optional.of(agentie);
             }
         } catch (SQLException e) {
             logger.error("Eroare la căutarea agentiei cu id={}", id, e);
@@ -91,7 +88,7 @@ public class AgentieDbRepository implements AgentieRepository<Long, Agentie> {
 
             while (rs.next()) {
                 Agentie agentie = new Agentie(rs.getLong("id"), rs.getString("nume"));
-                agentii.add((Agentie) agentie);
+                agentii.add(agentie);
             }
             logger.info("Lista de agentii încărcată cu succes, {} agentii găsite", agentii.size());
         } catch (SQLException e) {
@@ -105,21 +102,20 @@ public class AgentieDbRepository implements AgentieRepository<Long, Agentie> {
         if (entity == null) {
             throw new IllegalArgumentException("Entity must be of type Agentie");
         }
-        Agentie agentie = (Agentie) entity;
 
         String sql = "UPDATE Agentii SET nume = ? WHERE id = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
 
-            pstmt.setString(1, agentie.getNume());
-            pstmt.setLong(2, agentie.getId());
+            pstmt.setString(1, entity.getNume());
+            pstmt.setLong(2, entity.getId());
 
             int affectedRows = pstmt.executeUpdate();
             if (affectedRows > 0) {
-                logger.info("Agentie actualizată cu succes: {}", agentie);
+                logger.info("Agentie actualizată cu succes: {}", entity);
                 return Optional.of(entity);
             }
         } catch (SQLException e) {
-            logger.error("Eroare la actualizarea agentiei: {}", agentie, e);
+            logger.error("Eroare la actualizarea agentiei: {}", entity, e);
         }
         return Optional.empty();
     }

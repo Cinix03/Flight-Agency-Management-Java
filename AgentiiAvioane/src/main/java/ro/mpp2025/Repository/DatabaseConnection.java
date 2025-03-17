@@ -13,7 +13,7 @@ public class DatabaseConnection {
 
     private DatabaseConnection() {}
 
-    public static Connection getInstance() {
+    private static void setUrl(){
         Properties props=new Properties();
         try {
             props.load(new FileReader("BD.config"));
@@ -21,7 +21,10 @@ public class DatabaseConnection {
             System.out.println("Cannot find bd.config "+e);
         }
         URL= props.getProperty("url");
-        System.out.println(URL);
+    }
+
+    public static Connection getInstance() {
+        setUrl();
         if (connection == null) {
             synchronized (DatabaseConnection.class) {
                 if (connection == null) {
