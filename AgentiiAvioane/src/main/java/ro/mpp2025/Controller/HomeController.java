@@ -11,7 +11,9 @@ import javafx.scene.text.Text;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Domain.Angajat;
+import ro.mpp2025.Domain.Tichet;
 import ro.mpp2025.Domain.Zbor;
+import ro.mpp2025.Service.TichetService;
 import ro.mpp2025.Service.ZborService;
 
 import java.time.LocalDate;
@@ -20,9 +22,12 @@ import java.util.List;
 
 public class HomeController {
     private static final Logger logger = LogManager.getLogger(HomeController.class);
+    @FXML
+    public TextField numarLocuri;
 
     private Angajat angajat;
     private ZborService zborService;
+    private TichetService tichetService;
 
     @FXML
     public TableView<Zbor> searchedFlightsTable;
@@ -96,10 +101,11 @@ public class HomeController {
         this.zborService = zborService;
         fillTable();
         loadFlightData();
-        destinations = FXCollections.observableArrayList(zborService.getDestinatii());
-        destinationComboBox.setItems(destinations);
-        airports = FXCollections.observableArrayList(zborService.getAeroporturi());
-        airportComboBox.setItems(airports);
+        setComboBoxes();
+    }
+
+    public void setTichetService(TichetService tichetService) {
+        this.tichetService = tichetService;
     }
 
     private void setComboBoxes(){
@@ -122,6 +128,26 @@ public class HomeController {
         seatsColumn.setCellValueFactory(cellData ->
                 new SimpleIntegerProperty(cellData.getValue().getNumarLocuriDisponibile()).asObject());
         priceColumn.setCellValueFactory(cellData -> new SimpleDoubleProperty(cellData.getValue().getPret()).asObject());
+        actionsColumn.setCellFactory(col -> new TableCell<Zbor, Void>() {
+            private final Button button = new Button("Cumpără");
+
+            {
+                button.setOnAction(event -> {
+                    Zbor zbor = getTableView().getItems().get(getIndex());
+                    handleCumparaClick(zbor);
+                });
+            }
+
+            @Override
+            protected void updateItem(Void item, boolean empty) {
+                super.updateItem(item, empty);
+                if (empty) {
+                    setGraphic(null);
+                } else {
+                    setGraphic(button);
+                }
+            }
+        });
 
         destinationColumnSearched.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getDestinatia()));
         dateTimeColumnSearched.setCellValueFactory(cellData ->
@@ -130,12 +156,31 @@ public class HomeController {
         seatsColumnSearched.setCellValueFactory(cellData ->
                 new SimpleIntegerProperty(cellData.getValue().getNumarLocuriDisponibile()).asObject());
         priceColumnSearched.setCellValueFactory(cellData -> new SimpleDoubleProperty(cellData.getValue().getPret()).asObject());
+        actionsColumnSearched.setCellFactory(col -> new TableCell<Zbor, Void>() {
+            private final Button button = new Button("Cumpără");
 
+            {
+                button.setOnAction(event -> {
+                    Zbor zbor = getTableView().getItems().get(getIndex());
+                    handleCumparaClick(zbor);
+                });
+            }
+
+            @Override
+            protected void updateItem(Void item, boolean empty) {
+                super.updateItem(item, empty);
+                if (empty) {
+                    setGraphic(null);
+                } else {
+                    setGraphic(button);
+                }
+            }
+        });
     }
 
     private void loadFlightData() {
 
-        List<Zbor> zboruri = zborService.getZboruri();
+        List<Zbor> zboruri = zborService.getZboruriAvailable();
 
         allFlights = FXCollections.observableArrayList(zboruri);
         flightsTable.setItems(allFlights);
@@ -184,4 +229,25 @@ public class HomeController {
     public void handleHelp() {
     }
 
+    private void handleCumparaClick(Zbor zbor) {
+        try {
+            int numarLocuriDorite = Integer.parseInt(numarLocuri.getText());
+            if(numarLocuriDorite > zbor.getNumarLocuriDisponibile()) {
+                throw new Exception();
+            }
+            Tichet tichetDeAdaugat = new Tichet(angajat, zbor, numarLocuriDorite);
+            tichetService.addTichet(tichetDeAdaugat);
+            loadFlightData();
+        }catch (Exception e) {
+            logger.error("Eroare la cumparare: {}", e.getMessage());
+            Alert alert = new Alert(Alert.AlertType.ERROR);
+            alert.setTitle("Error");
+            alert.setHeaderText(null);
+            alert.setContentText("Va rog introduceti un NUMAR valid");
+            alert.showAndWait();
+            numarLocuri.clear();
+        }
+    }
+
 }
+

@@ -133,7 +133,7 @@ public class AgentieDbRepository implements AgentieRepository {
                 Agentie agentie = new Agentie(rs.getLong("id"), rs.getString("nume"));
                 agentieOp = Optional.of(agentie);
                 logger.info("Agentie găsită: {}", agentie);
-                return Optional.of(agentie);
+                return agentieOp;
             }
         } catch (SQLException e) {
             logger.error("Eroare la căutarea agentiei cu nume={}", name, e);

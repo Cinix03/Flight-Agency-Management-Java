@@ -11,4 +11,5 @@ public interface ZborRepository extends Repository<Long, Zbor> {
     List<Zbor> findFlightsByDestinationAndDate(String destination, LocalDate date);
     List<String> findAllDestinations();
     List<String> findAllAirports();
+    List<Zbor> findAllFlightsAvailable();
 }

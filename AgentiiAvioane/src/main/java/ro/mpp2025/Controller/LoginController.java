@@ -13,7 +13,9 @@ import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Domain.Angajat;
 import ro.mpp2025.Main;
 import ro.mpp2025.Service.AngajatService;
+import ro.mpp2025.Service.TichetService;
 import ro.mpp2025.Service.ZborService;
+import ro.mpp2025.Utils.Crypt;
 
 import java.awt.event.ActionEvent;
 import java.io.IOException;
@@ -21,6 +23,7 @@ import java.io.IOException;
 public class LoginController {
     AngajatService angajatService;
     ZborService zborService;
+    TichetService tichetService;
     private static final Logger logger = LogManager.getLogger(LoginController.class);
     @FXML
     public TextField usernameField;
@@ -49,6 +52,8 @@ public class LoginController {
         this.zborService = zborService;
     }
 
+    public void setTichetService(TichetService tichetService) {this.tichetService = tichetService;}
+
     public void initialize() {
 
     }
@@ -60,14 +65,15 @@ public class LoginController {
 
         try{
             Angajat angajat = angajatService.getAngajatByUsername(username);
-            if(angajat.getPassword()!=null && angajat.getPassword().equals(password)){
+            if(angajat.getPassword()!=null && !Crypt.checkPassword(password, angajat.getPassword())){
+                passwordField.clear();
                 throw new RuntimeException("Parola gresita");
             }
             else{
                 openMainWindow(angajat);
             }
         }catch (Exception e){
-            errorMessage.setText("Ceva a esuat");
+            errorMessage.setText("Parola/Username gresita");
             logger.error(e);
         }
     }
@@ -83,6 +89,7 @@ public class LoginController {
 
             Scene registerScene = new Scene(registerRoot);
             HomeController controller = loader.getController();
+            controller.setTichetService(tichetService);
             controller.setZborService(zborService);
             controller.setAngajat(angajat);
             stage.setTitle("Înregistrare utilizator nou");
@@ -110,6 +117,7 @@ public class LoginController {
             RegisterController controller = loader.getController();
             controller.setAngajatService(angajatService);
             controller.setZborService(zborService);
+            controller.setTichetService(tichetService);
             stage.setTitle("Înregistrare utilizator nou");
             stage.setScene(registerScene);
             stage.show();

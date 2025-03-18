@@ -10,6 +10,7 @@ import javafx.stage.Stage;
 import ro.mpp2025.Domain.Agentie;
 import ro.mpp2025.Domain.Angajat;
 import ro.mpp2025.Service.AngajatService;
+import ro.mpp2025.Service.TichetService;
 import ro.mpp2025.Service.ZborService;
 import ro.mpp2025.Utils.Crypt;
 import org.apache.logging.log4j.LogManager;
@@ -22,6 +23,7 @@ import java.util.Objects;
 public class RegisterController {
     private AngajatService angajatService;
     private ZborService zborService;
+    private TichetService tichetService;
     private static final Logger logger = LogManager.getLogger(RegisterController.class.getName());
 
     @FXML
@@ -60,6 +62,8 @@ public class RegisterController {
     public void setZborService(ZborService zborService) {
         this.zborService = zborService;
     }
+
+    public void setTichetService(TichetService tichetService) {this.tichetService = tichetService;}
 
     @FXML
     public void handleRegister() {
@@ -102,6 +106,7 @@ public class RegisterController {
             LoginController controller = loader.getController();
             controller.setAngajatService(angajatService);
             controller.setZborService(zborService);
+            controller.setTichetService(tichetService);
             stage.setTitle("Înregistrare utilizator nou");
             stage.setScene(registerScene);
             stage.show();

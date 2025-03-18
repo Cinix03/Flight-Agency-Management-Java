@@ -33,4 +33,8 @@ public class ZborService {
     public List<String> getAeroporturi(){
         return zborRepository.findAllAirports();
     }
+
+    public List<Zbor> getZboruriAvailable(){
+        return zborRepository.findAllFlightsAvailable();
+    }
 }

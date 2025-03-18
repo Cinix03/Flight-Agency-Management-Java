@@ -14,7 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, Tichet> {
+public class TichetDbRepository implements TichetRepository {
     private static final Logger logger = LogManager.getLogger();
 
     private final Connection connection;
@@ -29,17 +29,24 @@ public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, T
 
     @Override
     public Optional<Tichet> save(Tichet entity) {
-        String sql = "INSERT INTO Tichete (idAngajat, idZbor, numar) VALUES (?, ?, ?)";
+        Optional<Tichet> result = findOne(entity.getId());
+        if(result.isEmpty()) {
+            String sql = "INSERT INTO Tichete (idAngajat, idZbor, numar) VALUES (?, ?, ?)";
 
-        try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
-            pstmt.setLong(1, entity.getAngajat().getId());
-            pstmt.setLong(2, entity.getZbor().getId());
-            pstmt.setInt(3, entity.getNumar());
-            pstmt.executeUpdate();
-            return Optional.empty();
-        } catch (SQLException e) {
-            logger.error("Eroare la salvare Tichete: {}", entity, e);
+            try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
+                pstmt.setLong(1, entity.getAngajat().getId());
+                pstmt.setLong(2, entity.getZbor().getId());
+                pstmt.setInt(3, entity.getNumar());
+                pstmt.executeUpdate();
+                return Optional.empty();
+            } catch (SQLException e) {
+                logger.error("Eroare la salvare Tichete: {}", entity, e);
+            }
+            return Optional.of(entity);
         }
+        Tichet tichetExistente = result.get();
+        entity.setNumar(entity.getNumar() + tichetExistente.getNumar());
+        update(entity);
         return Optional.of(entity);
     }
 
@@ -61,7 +68,7 @@ public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, T
 
     @Override
     public Optional<Tichet> findOne(Tuple<Long, Long> id) {
-        String sql = "SELECT * FROM Tichete WHERE id = ?";
+        String sql = "SELECT * FROM Tichete WHERE idAngajat = ? and idZbor = ?";
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
             pstmt.setLong(1, id.getFirst());
             pstmt.setLong(2, id.getSecond());
@@ -113,6 +120,34 @@ public class TichetDbRepository implements TichetRepository<Tuple<Long, Long>, T
 
     @Override
     public Optional<Tichet> update(Tichet entity) {
-        return Optional.empty(); // Nu avem nevoie să modificăm tichetele
+        String sql = "UPDATE Tichete SET numar=? WHERE idAngajat=? and idZbor=?";
+
+        try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
+            pstmt.setLong(2, entity.getAngajat().getId());
+            pstmt.setLong(3, entity.getZbor().getId());
+            pstmt.setInt(1, entity.getNumar());
+            pstmt.executeUpdate();
+            return Optional.of(entity);
+        } catch (SQLException e) {
+            logger.error("Eroare la salvare Tichete: {}", entity, e);
+        }
+        return Optional.empty();
+    }
+
+    @Override
+    public Integer getNumberOfTichets(Long idZbor) {
+        String sql = "SELECT SUM(numar) AS cate FROM Tichete WHERE idZbor = ?";
+        int cate = 0;
+        try (PreparedStatement pstmt = connection.prepareStatement(sql))
+        {
+            pstmt.setLong(1, idZbor);
+            ResultSet rs = pstmt.executeQuery();
+            if (rs.next()) {
+                cate = rs.getInt("cate");
+            }
+        } catch (SQLException e) {
+            logger.error("Eroare la getAll Tichete: {}", e, e);
+        }
+        return cate;
     }
 }

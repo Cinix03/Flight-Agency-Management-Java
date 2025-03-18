@@ -199,4 +199,33 @@ public class ZborDbRepository implements ZborRepository {
         }
         return aeroporturi;
     }
+
+    @Override
+    public List<Zbor> findAllFlightsAvailable() {
+        List<Zbor> zboruri = new ArrayList<>();
+        String sql = "SELECT z.id, z.destinatia, z.data_si_ora_plecarii, z.aeroport, z.numar_locuri_disponibile, z.pret, SUM(t.numar) AS numar FROM Zboruri z " +
+                "LEFT JOIN Tichete t ON t.idZbor=z.id "+
+                "GROUP BY z.id "+
+                "HAVING numar < z.numar_locuri_disponibile OR COUNT(numar)=0";
+
+        try (Statement stmt = connection.createStatement();
+             ResultSet rs = stmt.executeQuery(sql)) {
+
+            while (rs.next()) {
+                Zbor zbor = new Zbor(
+                        rs.getLong("id"),
+                        rs.getString("destinatia"),
+                        rs.getTimestamp("data_si_ora_plecarii").toLocalDateTime(),
+                        rs.getString("aeroport"),
+                        rs.getInt("numar_locuri_disponibile")-rs.getInt("numar"),
+                        rs.getDouble("pret")
+                );
+                zboruri.add(zbor);
+            }
+            logger.info("Lista de zboruri incarcata cu succes, {} zboruri gasite", zboruri.size());
+        } catch (SQLException e) {
+            logger.error("Eroare la incarcarea listei de zboruri", e);
+        }
+        return zboruri;
+    }
 }

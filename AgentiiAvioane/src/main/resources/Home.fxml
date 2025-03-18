@@ -68,6 +68,7 @@
                     </columns>
                 </TableView>
             </HBox>
+            <TextField fx:id="numarLocuri" promptText="numarul de locuri dorite"/>
         </VBox>
     </center>
 
