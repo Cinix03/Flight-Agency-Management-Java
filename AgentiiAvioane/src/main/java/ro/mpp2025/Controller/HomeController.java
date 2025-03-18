@@ -80,6 +80,8 @@ public class HomeController {
 
     public void setZborService(ZborService zborService) {
         this.zborService = zborService;
+        fillTable();
+        loadFlightData();
     }
 
     public void setAngajat(Angajat angajat) {
@@ -109,8 +111,6 @@ public class HomeController {
     }
 
     public void initialize() {
-        fillTable();
-        loadFlightData();
     }
 
     @FXML
