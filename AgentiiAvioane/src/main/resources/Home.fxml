@@ -46,16 +46,28 @@
                 </Text>
             </HBox>
 
-            <TableView fx:id="flightsTable" VBox.vgrow="ALWAYS">
-                <columns>
-                    <TableColumn fx:id="destinationColumn" text="Destinație" prefWidth="120.0" />
-                    <TableColumn fx:id="dateTimeColumn" text="Data și ora plecării" prefWidth="160.0" />
-                    <TableColumn fx:id="airportColumn" text="Aeroport" prefWidth="120.0" />
-                    <TableColumn fx:id="seatsColumn" text="Locuri disponibile" prefWidth="120.0" />
-                    <TableColumn fx:id="priceColumn" text="Preț" prefWidth="100.0" />
-                    <TableColumn fx:id="actionsColumn" text="Acțiuni" prefWidth="100.0" />
-                </columns>
-            </TableView>
+            <HBox>
+                <TableView fx:id="flightsTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="destinationColumn" text="Destinație" prefWidth="120.0" />
+                        <TableColumn fx:id="dateTimeColumn" text="Data și ora plecării" prefWidth="160.0" />
+                        <TableColumn fx:id="airportColumn" text="Aeroport" prefWidth="120.0" />
+                        <TableColumn fx:id="seatsColumn" text="Locuri disponibile" prefWidth="120.0" />
+                        <TableColumn fx:id="priceColumn" text="Preț" prefWidth="100.0" />
+                        <TableColumn fx:id="actionsColumn" text="Acțiuni" prefWidth="100.0" />
+                    </columns>
+                </TableView>
+                <TableView fx:id="searchedFlightsTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="destinationColumnSearched" text="Destinație" prefWidth="120.0" />
+                        <TableColumn fx:id="dateTimeColumnSearched" text="Data și ora plecării" prefWidth="160.0" />
+                        <TableColumn fx:id="airportColumnSearched" text="Aeroport" prefWidth="120.0" />
+                        <TableColumn fx:id="seatsColumnSearched" text="Locuri disponibile" prefWidth="120.0" />
+                        <TableColumn fx:id="priceColumnSearched" text="Preț" prefWidth="100.0" />
+                        <TableColumn fx:id="actionsColumnSearched" text="Acțiuni" prefWidth="100.0" />
+                    </columns>
+                </TableView>
+            </HBox>
         </VBox>
     </center>
 

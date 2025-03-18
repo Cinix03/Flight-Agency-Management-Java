@@ -8,6 +8,7 @@ import ro.mpp2025.Repository.Interfaces.ZborRepository;
 
 
 import java.sql.*;
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -137,50 +138,62 @@ public class ZborDbRepository implements ZborRepository {
     }
 
     @Override
-    public List<Zbor> findFlightsByDestinationAndDate(String destination, LocalDateTime date) {
-        String sql = "SELECT * FROM Zboruri WHERE destinatia=? AND data_si_ora_plecarii=?";
+    public List<Zbor> findFlightsByDestinationAndDate(String destination, LocalDate date) {
+        String sql = "SELECT * FROM Zboruri WHERE destinatia = ? AND data_si_ora_plecarii BETWEEN ? AND ?";
         List<Zbor> zboruri = new ArrayList<>();
+
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
             pstmt.setString(1, destination);
-            pstmt.setTimestamp(2, Timestamp.valueOf(destination));
-            ResultSet rs = pstmt.executeQuery();
+            pstmt.setString(2, date.toString() + " 00:00:00");
+            pstmt.setString(3, date.toString() + " 23:59:59");
 
-            while (rs.next()) {
-                Zbor zbor = new Zbor(
-                        rs.getLong("id"),
-                        rs.getString("destinatia"),
-                        rs.getTimestamp("data_si_ora_plecarii").toLocalDateTime(),
-                        rs.getString("aeroport"),
-                        rs.getInt("numar_locuri_disponibile"),
-                        rs.getDouble("pret")
-                );
-                zboruri.add(zbor);
+            try (ResultSet rs = pstmt.executeQuery()) {
+                while (rs.next()) {
+                    Zbor zbor = new Zbor(
+                            rs.getLong("id"),
+                            rs.getString("destinatia"),
+                            rs.getTimestamp("data_si_ora_plecarii").toLocalDateTime(),
+                            rs.getString("aeroport"),
+                            rs.getInt("numar_locuri_disponibile"),
+                            rs.getDouble("pret")
+                    );
+                    zboruri.add(zbor);
+                }
             }
-            return zboruri;
         } catch (SQLException e) {
             logger.error("Eroare la filtrare zboruri", e);
+            throw new RuntimeException("Eroare la căutarea zborurilor", e);
         }
         return zboruri;
     }
 
+
     @Override
     public List<String> findAllDestinations() {
         String sql = "SELECT DISTINCT destinatia FROM Zboruri";
-        return getStrings(sql);
+        List<String> destinatii = new ArrayList<>();
+        try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
+            ResultSet rs = pstmt.executeQuery();
+
+            while (rs.next()) {
+                destinatii.add(rs.getString("destinatia"));
+            }
+        } catch (SQLException e) {
+            logger.error("Eroare la filtrare zboruri", e);
+        }
+        return destinatii;
     }
 
     @Override
     public List<String> findAllAirports() {
         String sql = "SELECT DISTINCT aeroport FROM Zboruri";
-        return getStrings(sql);
-    }
-
-    private List<String> getStrings(String sql) {
         List<String> aeroporturi = new ArrayList<>();
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
             ResultSet rs = pstmt.executeQuery();
-            while (rs.next())
-                aeroporturi.add(rs.getString("destinatia"));
+
+            while (rs.next()) {
+                aeroporturi.add(rs.getString("aeroport"));
+            }
         } catch (SQLException e) {
             logger.error("Eroare la filtrare zboruri", e);
         }

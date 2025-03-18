@@ -14,14 +14,18 @@ import ro.mpp2025.Domain.Angajat;
 import ro.mpp2025.Domain.Zbor;
 import ro.mpp2025.Service.ZborService;
 
+import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 
 public class HomeController {
     private static final Logger logger = LogManager.getLogger(HomeController.class);
+
     private Angajat angajat;
     private ZborService zborService;
 
+    @FXML
+    public TableView<Zbor> searchedFlightsTable;
     @FXML
     public TableView<Zbor> flightsTable;
     @FXML
@@ -40,6 +44,18 @@ public class HomeController {
     public TableColumn<Zbor, Integer> seatsColumn;
     @FXML
     public TableColumn<Zbor, Void> actionsColumn;
+    @FXML
+    public TableColumn<Zbor, String> destinationColumnSearched;
+    @FXML
+    public TableColumn<Zbor, String> dateTimeColumnSearched;
+    @FXML
+    public TableColumn<Zbor, String> airportColumnSearched;
+    @FXML
+    public TableColumn<Zbor, Double> priceColumnSearched;
+    @FXML
+    public TableColumn<Zbor, Integer> seatsColumnSearched;
+    @FXML
+    public TableColumn<Zbor, Void> actionsColumnSearched;
     @FXML
     public ComboBox<String> destinationComboBox;
     @FXML
@@ -66,7 +82,9 @@ public class HomeController {
     public Text dateTimeText;
 
     private ObservableList<Zbor> allFlights;
+    private ObservableList<Zbor> allFlightsSearched;
     private ObservableList<String> destinations;
+    private ObservableList<String> airports;
     private DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd.MM.yyyy HH:mm");
 
     public HomeController() {
@@ -80,6 +98,15 @@ public class HomeController {
         loadFlightData();
         destinations = FXCollections.observableArrayList(zborService.getDestinatii());
         destinationComboBox.setItems(destinations);
+        airports = FXCollections.observableArrayList(zborService.getAeroporturi());
+        airportComboBox.setItems(airports);
+    }
+
+    private void setComboBoxes(){
+        destinations = FXCollections.observableArrayList(zborService.getDestinatii());
+        destinationComboBox.setItems(destinations);
+        airports = FXCollections.observableArrayList(zborService.getAeroporturi());
+        airportComboBox.setItems(airports);
     }
 
     public void setAngajat(Angajat angajat) {
@@ -95,6 +122,14 @@ public class HomeController {
         seatsColumn.setCellValueFactory(cellData ->
                 new SimpleIntegerProperty(cellData.getValue().getNumarLocuriDisponibile()).asObject());
         priceColumn.setCellValueFactory(cellData -> new SimpleDoubleProperty(cellData.getValue().getPret()).asObject());
+
+        destinationColumnSearched.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getDestinatia()));
+        dateTimeColumnSearched.setCellValueFactory(cellData ->
+                new SimpleStringProperty(cellData.getValue().getDataSiOraPlecarii().format(formatter)));
+        airportColumnSearched.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getAeroport()));
+        seatsColumnSearched.setCellValueFactory(cellData ->
+                new SimpleIntegerProperty(cellData.getValue().getNumarLocuriDisponibile()).asObject());
+        priceColumnSearched.setCellValueFactory(cellData -> new SimpleDoubleProperty(cellData.getValue().getPret()).asObject());
 
     }
 
@@ -123,7 +158,14 @@ public class HomeController {
 
     @FXML
     public void handleSearch() {
+        String destinatie = destinationComboBox.getSelectionModel().getSelectedItem();
+        LocalDate localDate = datePicker.getValue();
+        searchedFlightsTable.getItems().clear();
+        List<Zbor> zboruri = zborService.getZboruriDataSiDestinatie(localDate, destinatie);
+        allFlightsSearched = FXCollections.observableArrayList(zboruri);
+        searchedFlightsTable.setItems(allFlightsSearched);
 
+        logger.info("Au fost încărcate {} zboruri în tabel", zboruri.size());
     }
 
     @FXML

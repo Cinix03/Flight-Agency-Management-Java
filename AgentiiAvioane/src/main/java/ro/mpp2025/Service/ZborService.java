@@ -5,6 +5,7 @@ import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Domain.Zbor;
 import ro.mpp2025.Repository.Interfaces.ZborRepository;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 
@@ -21,7 +22,7 @@ public class ZborService {
         return zborRepository.getAll();
     }
 
-    public List<Zbor> getZboruriDataSiDestinatie(LocalDateTime date, String destinatie) {
+    public List<Zbor> getZboruriDataSiDestinatie(LocalDate date, String destinatie) {
         return zborRepository.findFlightsByDestinationAndDate(destinatie, date);
     }
 

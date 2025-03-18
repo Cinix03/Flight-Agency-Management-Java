@@ -8,7 +8,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 public interface ZborRepository extends Repository<Long, Zbor> {
-    List<Zbor> findFlightsByDestinationAndDate(String destination, LocalDateTime date);
+    List<Zbor> findFlightsByDestinationAndDate(String destination, LocalDate date);
     List<String> findAllDestinations();
     List<String> findAllAirports();
 }
