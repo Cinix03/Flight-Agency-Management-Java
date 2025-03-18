@@ -89,10 +89,8 @@
                 <ComboBox fx:id="destinationComboBox" promptText="Destinație" prefWidth="150.0" />
                 <ComboBox fx:id="airportComboBox" promptText="Aeroport" prefWidth="150.0" />
                 <DatePicker fx:id="datePicker" promptText="Data plecării" />
-                <TextField fx:id="priceField" promptText="Preț maxim" prefWidth="100.0" />
                 <Button fx:id="searchButton" text="Caută" onAction="#handleSearch"
                         style="-fx-background-color: #3498db; -fx-text-fill: white;" />
-                <Button fx:id="resetButton" text="Resetează" onAction="#handleReset" />
             </HBox>
         </VBox>
     </bottom>
@@ -110,8 +108,6 @@
                     onAction="#handleMyReservations" style="-fx-background-color: #3498db; -fx-text-fill: white;" />
             <Button fx:id="profileButton" text="Profil" maxWidth="Infinity"
                     onAction="#handleProfile" style="-fx-background-color: #3498db; -fx-text-fill: white;" />
-            <Button fx:id="helpButton" text="Ajutor" maxWidth="Infinity"
-                    onAction="#handleHelp" style="-fx-background-color: #3498db; -fx-text-fill: white;" />
 
             <Separator style="-fx-background-color: #fff;">
                 <padding>

@@ -17,6 +17,7 @@ import ro.mpp2025.Service.TichetService;
 import ro.mpp2025.Service.ZborService;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 
@@ -118,6 +119,7 @@ public class HomeController {
     public void setAngajat(Angajat angajat) {
         userInfoText.setText(angajat.getUsername());
         this.angajat = angajat;
+        dateTimeText.setText(LocalDateTime.now().format(formatter));
     }
 
     public void fillTable() {
