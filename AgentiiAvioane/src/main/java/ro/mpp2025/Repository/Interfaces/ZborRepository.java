@@ -9,4 +9,6 @@ import java.util.List;
 
 public interface ZborRepository extends Repository<Long, Zbor> {
     List<Zbor> findFlightsByDestinationAndDate(String destination, LocalDateTime date);
+    List<String> findAllDestinations();
+    List<String> findAllAirports();
 }

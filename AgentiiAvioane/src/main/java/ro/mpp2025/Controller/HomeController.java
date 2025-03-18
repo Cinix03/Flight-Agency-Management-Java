@@ -5,7 +5,6 @@ import javafx.beans.property.SimpleIntegerProperty;
 import javafx.beans.property.SimpleStringProperty;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
-import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
 import javafx.scene.text.Text;
@@ -15,10 +14,7 @@ import ro.mpp2025.Domain.Angajat;
 import ro.mpp2025.Domain.Zbor;
 import ro.mpp2025.Service.ZborService;
 
-import java.time.Instant;
-import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
-import java.util.ArrayList;
 import java.util.List;
 
 public class HomeController {
@@ -70,7 +66,7 @@ public class HomeController {
     public Text dateTimeText;
 
     private ObservableList<Zbor> allFlights;
-
+    private ObservableList<String> destinations;
     private DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd.MM.yyyy HH:mm");
 
     public HomeController() {
@@ -82,9 +78,12 @@ public class HomeController {
         this.zborService = zborService;
         fillTable();
         loadFlightData();
+        destinations = FXCollections.observableArrayList(zborService.getDestinatii());
+        destinationComboBox.setItems(destinations);
     }
 
     public void setAngajat(Angajat angajat) {
+        userInfoText.setText(angajat.getUsername());
         this.angajat = angajat;
     }
 
@@ -101,13 +100,12 @@ public class HomeController {
 
     private void loadFlightData() {
 
-        List<Zbor> zboruri = new ArrayList<>();
-        zboruri = zborService.getZboruri();
+        List<Zbor> zboruri = zborService.getZboruri();
 
         allFlights = FXCollections.observableArrayList(zboruri);
         flightsTable.setItems(allFlights);
 
-        logger.info("Au fost încărcate " + zboruri.size() + " zboruri în tabel");
+        logger.info("Au fost încărcate {} zboruri în tabel", zboruri.size());
     }
 
     public void initialize() {
@@ -125,6 +123,7 @@ public class HomeController {
 
     @FXML
     public void handleSearch() {
+
     }
 
     @FXML

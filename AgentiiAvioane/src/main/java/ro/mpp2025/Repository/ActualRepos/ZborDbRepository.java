@@ -162,4 +162,28 @@ public class ZborDbRepository implements ZborRepository {
         }
         return zboruri;
     }
+
+    @Override
+    public List<String> findAllDestinations() {
+        String sql = "SELECT DISTINCT destinatia FROM Zboruri";
+        return getStrings(sql);
+    }
+
+    @Override
+    public List<String> findAllAirports() {
+        String sql = "SELECT DISTINCT aeroport FROM Zboruri";
+        return getStrings(sql);
+    }
+
+    private List<String> getStrings(String sql) {
+        List<String> aeroporturi = new ArrayList<>();
+        try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
+            ResultSet rs = pstmt.executeQuery();
+            while (rs.next())
+                aeroporturi.add(rs.getString("destinatia"));
+        } catch (SQLException e) {
+            logger.error("Eroare la filtrare zboruri", e);
+        }
+        return aeroporturi;
+    }
 }

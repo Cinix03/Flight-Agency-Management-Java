@@ -24,4 +24,12 @@ public class ZborService {
     public List<Zbor> getZboruriDataSiDestinatie(LocalDateTime date, String destinatie) {
         return zborRepository.findFlightsByDestinationAndDate(destinatie, date);
     }
+
+    public List<String> getDestinatii(){
+        return zborRepository.findAllDestinations();
+    }
+
+    public List<String> getAeroporturi(){
+        return zborRepository.findAllAirports();
+    }
 }
