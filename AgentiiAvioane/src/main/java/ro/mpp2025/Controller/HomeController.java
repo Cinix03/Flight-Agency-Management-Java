@@ -109,7 +109,7 @@ public class HomeController {
     }
 
     private void setColumns(TableColumn<Zbor, String> destinationColumn, TableColumn<Zbor, String> dateTimeColumn
-    , TableColumn<Zbor, String> airportColumn, TableColumn<Zbor, Double> priceColumn, TableColumn<Zbor, Integer> seatsColumn) {
+    , TableColumn<Zbor, String> airportColumn, TableColumn<Zbor, Double> priceColumn, TableColumn<Zbor, Integer> seatsColumn, TableColumn<Zbor, Void> actionsColumn) {
         destinationColumn.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getDestinatia()));
         dateTimeColumn.setCellValueFactory(cellData ->
                 new SimpleStringProperty(cellData.getValue().getDataSiOraPlecarii().format(formatter)));
@@ -139,9 +139,12 @@ public class HomeController {
         });
     }
 
-    public void fillTable() {
-        setColumns(destinationColumn, dateTimeColumn, airportColumn, priceColumn, seatsColumn);
-        setColumns(destinationColumnSearched, dateTimeColumnSearched, airportColumnSearched, priceColumnSearched, seatsColumnSearched);
+    private void fillTable() {
+        setColumns(destinationColumn, dateTimeColumn, airportColumn, priceColumn, seatsColumn, actionsColumn);
+    }
+
+    private void fillSecondaryTable(){
+        setColumns(destinationColumnSearched, dateTimeColumnSearched, airportColumnSearched, priceColumnSearched, seatsColumnSearched, actionsColumnSearched);
     }
 
     private void loadFlightData() {
@@ -169,6 +172,7 @@ public class HomeController {
 
     @FXML
     public void handleSearch() {
+        fillSecondaryTable();
         String destinatie = destinationComboBox.getSelectionModel().getSelectedItem();
         LocalDate localDate = datePicker.getValue();
         searchedFlightsTable.getItems().clear();

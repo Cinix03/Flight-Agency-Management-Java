@@ -139,7 +139,10 @@ public class ZborDbRepository implements ZborRepository {
 
     @Override
     public List<Zbor> findFlightsByDestinationAndDate(String destination, LocalDate date) {
-        String sql = "SELECT * FROM Zboruri WHERE destinatia = ? AND data_si_ora_plecarii BETWEEN ? AND ?";
+        String sql = "SELECT z.id, z.destinatia, z.data_si_ora_plecarii, z.aeroport, z.numar_locuri_disponibile, z.pret, SUM(t.numar) AS numar FROM Zboruri z " +
+                "LEFT JOIN Tichete t ON t.idZbor=z.id "+
+                "GROUP BY z.id "+
+                "HAVING (numar < z.numar_locuri_disponibile OR COUNT(numar)=0) AND destinatia = ? AND data_si_ora_plecarii BETWEEN ? AND ?";
         List<Zbor> zboruri = new ArrayList<>();
 
         try (PreparedStatement pstmt = connection.prepareStatement(sql)) {
@@ -154,7 +157,7 @@ public class ZborDbRepository implements ZborRepository {
                             rs.getString("destinatia"),
                             rs.getTimestamp("data_si_ora_plecarii").toLocalDateTime(),
                             rs.getString("aeroport"),
-                            rs.getInt("numar_locuri_disponibile"),
+                            rs.getInt("numar_locuri_disponibile") - rs.getInt("numar"),
                             rs.getDouble("pret")
                     );
                     zboruri.add(zbor);
