@@ -69,11 +69,7 @@ public class HomeController {
     @FXML
     public DatePicker datePicker;
     @FXML
-    public TextField priceField;
-    @FXML
     public Button searchButton;
-    @FXML
-    public Button resetButton;
     @FXML
     public Button homeButton;
     @FXML
@@ -81,21 +77,11 @@ public class HomeController {
     @FXML
     public Button profileButton;
     @FXML
-    public Button helpButton;
-    @FXML
     public Text userInfoText;
     @FXML
     public Text dateTimeText;
 
-    private ObservableList<Zbor> allFlights;
-    private ObservableList<Zbor> allFlightsSearched;
-    private ObservableList<String> destinations;
-    private ObservableList<String> airports;
-    private DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd.MM.yyyy HH:mm");
-
-    public HomeController() {
-
-    }
+    private final DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd.MM.yyyy HH:mm");
 
 
     public void setZborService(ZborService zborService) {
@@ -110,9 +96,9 @@ public class HomeController {
     }
 
     private void setComboBoxes(){
-        destinations = FXCollections.observableArrayList(zborService.getDestinatii());
+        ObservableList<String> destinations = FXCollections.observableArrayList(zborService.getDestinatii());
         destinationComboBox.setItems(destinations);
-        airports = FXCollections.observableArrayList(zborService.getAeroporturi());
+        ObservableList<String> airports = FXCollections.observableArrayList(zborService.getAeroporturi());
         airportComboBox.setItems(airports);
     }
 
@@ -122,7 +108,8 @@ public class HomeController {
         dateTimeText.setText(LocalDateTime.now().format(formatter));
     }
 
-    public void fillTable() {
+    private void setColumns(TableColumn<Zbor, String> destinationColumn, TableColumn<Zbor, String> dateTimeColumn
+    , TableColumn<Zbor, String> airportColumn, TableColumn<Zbor, Double> priceColumn, TableColumn<Zbor, Integer> seatsColumn) {
         destinationColumn.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getDestinatia()));
         dateTimeColumn.setCellValueFactory(cellData ->
                 new SimpleStringProperty(cellData.getValue().getDataSiOraPlecarii().format(formatter)));
@@ -130,35 +117,7 @@ public class HomeController {
         seatsColumn.setCellValueFactory(cellData ->
                 new SimpleIntegerProperty(cellData.getValue().getNumarLocuriDisponibile()).asObject());
         priceColumn.setCellValueFactory(cellData -> new SimpleDoubleProperty(cellData.getValue().getPret()).asObject());
-        actionsColumn.setCellFactory(col -> new TableCell<Zbor, Void>() {
-            private final Button button = new Button("Cumpără");
-
-            {
-                button.setOnAction(event -> {
-                    Zbor zbor = getTableView().getItems().get(getIndex());
-                    handleCumparaClick(zbor);
-                });
-            }
-
-            @Override
-            protected void updateItem(Void item, boolean empty) {
-                super.updateItem(item, empty);
-                if (empty) {
-                    setGraphic(null);
-                } else {
-                    setGraphic(button);
-                }
-            }
-        });
-
-        destinationColumnSearched.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getDestinatia()));
-        dateTimeColumnSearched.setCellValueFactory(cellData ->
-                new SimpleStringProperty(cellData.getValue().getDataSiOraPlecarii().format(formatter)));
-        airportColumnSearched.setCellValueFactory(cellData -> new SimpleStringProperty(cellData.getValue().getAeroport()));
-        seatsColumnSearched.setCellValueFactory(cellData ->
-                new SimpleIntegerProperty(cellData.getValue().getNumarLocuriDisponibile()).asObject());
-        priceColumnSearched.setCellValueFactory(cellData -> new SimpleDoubleProperty(cellData.getValue().getPret()).asObject());
-        actionsColumnSearched.setCellFactory(col -> new TableCell<Zbor, Void>() {
+        actionsColumn.setCellFactory(col -> new TableCell<>() {
             private final Button button = new Button("Cumpără");
 
             {
@@ -180,11 +139,16 @@ public class HomeController {
         });
     }
 
+    public void fillTable() {
+        setColumns(destinationColumn, dateTimeColumn, airportColumn, priceColumn, seatsColumn);
+        setColumns(destinationColumnSearched, dateTimeColumnSearched, airportColumnSearched, priceColumnSearched, seatsColumnSearched);
+    }
+
     private void loadFlightData() {
 
         List<Zbor> zboruri = zborService.getZboruriAvailable();
 
-        allFlights = FXCollections.observableArrayList(zboruri);
+        ObservableList<Zbor> allFlights = FXCollections.observableArrayList(zboruri);
         flightsTable.setItems(allFlights);
 
         logger.info("Au fost încărcate {} zboruri în tabel", zboruri.size());
@@ -209,10 +173,10 @@ public class HomeController {
         LocalDate localDate = datePicker.getValue();
         searchedFlightsTable.getItems().clear();
         List<Zbor> zboruri = zborService.getZboruriDataSiDestinatie(localDate, destinatie);
-        allFlightsSearched = FXCollections.observableArrayList(zboruri);
+        ObservableList<Zbor> allFlightsSearched = FXCollections.observableArrayList(zboruri);
         searchedFlightsTable.setItems(allFlightsSearched);
 
-        logger.info("Au fost încărcate {} zboruri în tabel", zboruri.size());
+        logger.info("Au fost filtrate {} zboruri în tabel", zboruri.size());
     }
 
     @FXML
@@ -240,6 +204,7 @@ public class HomeController {
             Tichet tichetDeAdaugat = new Tichet(angajat, zbor, numarLocuriDorite);
             tichetService.addTichet(tichetDeAdaugat);
             loadFlightData();
+            handleSearch();
         }catch (Exception e) {
             logger.error("Eroare la cumparare: {}", e.getMessage());
             Alert alert = new Alert(Alert.AlertType.ERROR);
