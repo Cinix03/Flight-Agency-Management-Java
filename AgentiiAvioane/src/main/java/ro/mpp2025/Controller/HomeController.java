@@ -176,11 +176,17 @@ public class HomeController {
         String destinatie = destinationComboBox.getSelectionModel().getSelectedItem();
         LocalDate localDate = datePicker.getValue();
         searchedFlightsTable.getItems().clear();
-        List<Zbor> zboruri = zborService.getZboruriDataSiDestinatie(localDate, destinatie);
-        ObservableList<Zbor> allFlightsSearched = FXCollections.observableArrayList(zboruri);
-        searchedFlightsTable.setItems(allFlightsSearched);
+        if(localDate != null && destinatie != null) {
+            List<Zbor> zboruri = zborService.getZboruriDataSiDestinatie(localDate, destinatie);
+            ObservableList<Zbor> allFlightsSearched = FXCollections.observableArrayList(zboruri);
+            searchedFlightsTable.setItems(allFlightsSearched);
+            logger.info("Au fost filtrate {} zboruri în tabel", zboruri.size());
 
-        logger.info("Au fost filtrate {} zboruri în tabel", zboruri.size());
+        }
+        else{
+            logger.info("Nu au fost completate datele");
+        }
+
     }
 
     @FXML
@@ -208,7 +214,9 @@ public class HomeController {
             Tichet tichetDeAdaugat = new Tichet(angajat, zbor, numarLocuriDorite);
             tichetService.addTichet(tichetDeAdaugat);
             loadFlightData();
-            handleSearch();
+            if (!destinationComboBox.getSelectionModel().isEmpty() && datePicker.getValue()!=null) {
+                handleSearch();
+            }
         }catch (Exception e) {
             logger.error("Eroare la cumparare: {}", e.getMessage());
             Alert alert = new Alert(Alert.AlertType.ERROR);
