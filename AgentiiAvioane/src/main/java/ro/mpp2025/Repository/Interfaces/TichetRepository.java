@@ -5,5 +5,5 @@ import ro.mpp2025.Domain.Tichet;
 import ro.mpp2025.Domain.Tuple;
 
 public interface TichetRepository extends Repository<Tuple<Long, Long>, Tichet> {
-    public Integer getNumberOfTichets(Long idZbor);
+    Integer getNumberOfTichets(Long idZbor);
 }

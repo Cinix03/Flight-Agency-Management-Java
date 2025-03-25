@@ -6,5 +6,5 @@ import ro.mpp2025.Domain.Entity;
 import java.util.Optional;
 
 public interface AgentieRepository extends Repository<Long, Agentie> {
-    public Optional<Agentie> findByName(String name);
+    Optional<Agentie> findByName(String name);
 }
