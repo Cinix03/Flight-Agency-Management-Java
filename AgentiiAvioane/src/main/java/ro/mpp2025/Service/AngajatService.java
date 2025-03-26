@@ -17,13 +17,13 @@ public class AngajatService {
     }
 
     public Angajat registerAngajat(Angajat angajat) {
-        Angajat angajatEroare= new Angajat();
         try{
             angajatRepo.save(angajat);
+            return angajat;
         }catch(Exception e){
             logger.error(e);
+            throw new RuntimeException();
         }
-        return angajatEroare;
     }
 
     public Angajat getAngajatByUsername(String username) {
