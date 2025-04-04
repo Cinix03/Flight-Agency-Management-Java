@@ -1,0 +1,5 @@
+package ro.mpp2025;
+
+public enum RequestType {
+    LOGIN, LOGOUT, GET_ZBORURI, GET_ZBORURI_FILTRATE, BUY_TICHET, GET_DESTINATII;
+}

@@ -3,6 +3,24 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/AgentiiAvioane.iml" filepath="$PROJECT_DIR$/AgentiiAvioane.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiClient/AgentiiAvioane.AgentiiClient.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiClient/AgentiiAvioane.AgentiiClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiClient/AgentiiAvioane.AgentiiClient.main.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiClient/AgentiiAvioane.AgentiiClient.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiClient/AgentiiAvioane.AgentiiClient.test.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiClient/AgentiiAvioane.AgentiiClient.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiModels/AgentiiAvioane.AgentiiModels.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiModels/AgentiiAvioane.AgentiiModels.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiModels/AgentiiAvioane.AgentiiModels.main.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiModels/AgentiiAvioane.AgentiiModels.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiModels/AgentiiAvioane.AgentiiModels.test.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiModels/AgentiiAvioane.AgentiiModels.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiNetworking/AgentiiAvioane.AgentiiNetworking.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiNetworking/AgentiiAvioane.AgentiiNetworking.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiNetworking/AgentiiAvioane.AgentiiNetworking.main.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiNetworking/AgentiiAvioane.AgentiiNetworking.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiNetworking/AgentiiAvioane.AgentiiNetworking.test.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiNetworking/AgentiiAvioane.AgentiiNetworking.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiPersistance/AgentiiAvioane.AgentiiPersistance.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiPersistance/AgentiiAvioane.AgentiiPersistance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiPersistance/AgentiiAvioane.AgentiiPersistance.main.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiPersistance/AgentiiAvioane.AgentiiPersistance.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiPersistance/AgentiiAvioane.AgentiiPersistance.test.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiPersistance/AgentiiAvioane.AgentiiPersistance.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiServer/AgentiiAvioane.AgentiiServer.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiServer/AgentiiAvioane.AgentiiServer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiServer/AgentiiAvioane.AgentiiServer.main.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiServer/AgentiiAvioane.AgentiiServer.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiServer/AgentiiAvioane.AgentiiServer.test.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiServer/AgentiiAvioane.AgentiiServer.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiServices/AgentiiAvioane.AgentiiServices.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiServices/AgentiiAvioane.AgentiiServices.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiServices/AgentiiAvioane.AgentiiServices.main.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiServices/AgentiiAvioane.AgentiiServices.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiServices/AgentiiAvioane.AgentiiServices.test.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiServices/AgentiiAvioane.AgentiiServices.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiAvioane.main.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiAvioane.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/AgentiiAvioane.test.iml" filepath="$PROJECT_DIR$/.idea/modules/AgentiiAvioane.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/mpp-proiect-java-Cinix03.iml" filepath="$PROJECT_DIR$/.idea/mpp-proiect-java-Cinix03.iml" />

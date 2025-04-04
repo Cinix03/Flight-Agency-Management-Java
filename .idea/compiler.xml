@@ -3,8 +3,47 @@
   <component name="CompilerConfiguration">
     <bytecodeTargetLevel>
       <module name="AgentiiAvioane" target="23" />
+      <module name="AgentiiAvioane.AgentiiClient" target="23" />
+      <module name="AgentiiAvioane.AgentiiClient.main" target="23" />
+      <module name="AgentiiAvioane.AgentiiClient.test" target="23" />
+      <module name="AgentiiAvioane.AgentiiModels" target="23" />
+      <module name="AgentiiAvioane.AgentiiModels.main" target="23" />
+      <module name="AgentiiAvioane.AgentiiModels.test" target="23" />
+      <module name="AgentiiAvioane.AgentiiNetworking" target="23" />
+      <module name="AgentiiAvioane.AgentiiNetworking.main" target="23" />
+      <module name="AgentiiAvioane.AgentiiNetworking.test" target="23" />
+      <module name="AgentiiAvioane.AgentiiPersistance" target="23" />
+      <module name="AgentiiAvioane.AgentiiPersistance.main" target="23" />
+      <module name="AgentiiAvioane.AgentiiPersistance.test" target="23" />
+      <module name="AgentiiAvioane.AgentiiServer" target="23" />
+      <module name="AgentiiAvioane.AgentiiServer.main" target="23" />
+      <module name="AgentiiAvioane.AgentiiServer.test" target="23" />
+      <module name="AgentiiAvioane.AgentiiServices" target="23" />
+      <module name="AgentiiAvioane.AgentiiServices.main" target="23" />
+      <module name="AgentiiAvioane.AgentiiServices.test" target="23" />
       <module name="AgentiiAvioane.main" target="23" />
       <module name="AgentiiAvioane.test" target="23" />
+      <module name="AgentiiAvioane.TransportClient.main" target="23" />
+      <module name="AgentiiAvioane.TransportClient.test" target="23" />
+      <module name="AgentiiAvioane.TransportModel.main" target="23" />
+      <module name="AgentiiAvioane.TransportModel.test" target="23" />
+      <module name="AgentiiAvioane.TransportServer.main" target="23" />
+      <module name="AgentiiAvioane.TransportServer.test" target="23" />
+      <module name="OnwardClient" target="23" />
+      <module name="OnwardClient.main" target="23" />
+      <module name="OnwardClient.test" target="23" />
+      <module name="ro.mpp2025.mpp-proiect-java-Cinix03" target="23" />
+      <module name="ro.mpp2025.mpp-proiect-java-Cinix03.main" target="23" />
+      <module name="ro.mpp2025.mpp-proiect-java-Cinix03.test" target="23" />
+      <module name="TransportClient" target="23" />
+      <module name="TransportClient.main" target="23" />
+      <module name="TransportClient.test" target="23" />
+      <module name="TransportModel" target="23" />
+      <module name="TransportModel.main" target="23" />
+      <module name="TransportModel.test" target="23" />
+      <module name="TransportService" target="23" />
+      <module name="TransportService.main" target="23" />
+      <module name="TransportService.test" target="23" />
     </bytecodeTargetLevel>
   </component>
 </project>

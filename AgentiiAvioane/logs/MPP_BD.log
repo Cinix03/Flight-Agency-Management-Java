@@ -220,3 +220,816 @@ javafx.fxml.LoadException: Error resolving onAction='#handleRegister', either th
 17 Mar 2025 21:15:14,287 ERROR ro.mpp2025.Controller.LoginController 94 openMainWindow - 
 /C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
 
+18 Mar 2025 10:29:44,707 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 10:29:44,729 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 10:29:45,119 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 10:29:46,099 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 10:30:05,887 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 10:30:06,007 ERROR ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+18 Mar 2025 10:30:12,095 INFO  ro.mpp2025.Controller.LoginController 101 handleRegister - Navigare către pagina de înregistrare
+18 Mar 2025 10:30:12,349 INFO  ro.mpp2025.Controller.LoginController 117 handleRegister - Pagina de înregistrare afișată cu succes
+18 Mar 2025 10:39:59,641 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 10:39:59,656 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 10:40:00,005 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 10:40:00,741 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 10:40:06,262 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 10:40:06,367 ERROR ro.mpp2025.Controller.LoginController 94 openMainWindow - 
+/C:/Users/vasil/IdeaProjects/mpp-proiect-java-Cinix03/AgentiiAvioane/build/resources/main/Home.fxml
+
+18 Mar 2025 10:41:04,840 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 10:41:04,853 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 10:41:05,180 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 10:41:05,914 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 10:41:11,289 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 10:41:11,408 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 109 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 10:41:11,409 INFO  ro.mpp2025.Controller.HomeController 110 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 10:41:11,816 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 10:59:02,872 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 10:59:02,887 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 10:59:03,239 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 10:59:03,927 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 10:59:10,111 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 10:59:10,203 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 109 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 10:59:10,203 INFO  ro.mpp2025.Controller.HomeController 106 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 10:59:10,627 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 11:09:42,714 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 11:09:42,738 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 11:09:43,067 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 11:09:43,693 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 11:09:49,495 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 11:09:49,600 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 109 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 11:09:49,600 INFO  ro.mpp2025.Controller.HomeController 106 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 11:09:50,034 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 11:29:33,473 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 11:29:33,487 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 11:29:33,806 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 11:29:34,553 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 11:29:39,775 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 11:29:39,908 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 109 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 11:29:39,909 INFO  ro.mpp2025.Controller.HomeController 108 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 11:29:40,384 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 12:17:13,225 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 12:17:13,245 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 12:17:13,575 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 12:17:14,407 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 12:17:23,314 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 12:17:23,449 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 12:17:23,450 INFO  ro.mpp2025.Controller.HomeController 119 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 12:17:23,456 ERROR ro.mpp2025.Repository.ActualRepos.ZborDbRepository 186 getStrings - Eroare la filtrare zboruri
+java.sql.SQLException: no such column: 'destinatia'
+	at org.sqlite.jdbc3.JDBC3ResultSet.findColumn(JDBC3ResultSet.java:51) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.jdbc3.JDBC3ResultSet.getString(JDBC3ResultSet.java:366) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at ro.mpp2025.Repository.ActualRepos.ZborDbRepository.getStrings(ZborDbRepository.java:184) ~[main/:?]
+	at ro.mpp2025.Repository.ActualRepos.ZborDbRepository.findAllAirports(ZborDbRepository.java:176) ~[main/:?]
+	at ro.mpp2025.Service.ZborService.getAeroporturi(ZborService.java:34) ~[main/:?]
+	at ro.mpp2025.Controller.HomeController.setZborService(HomeController.java:85) ~[main/:?]
+	at ro.mpp2025.Controller.LoginController.openMainWindow(LoginController.java:86) ~[main/:?]
+	at ro.mpp2025.Controller.LoginController.handleLogin(LoginController.java:67) ~[main/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) ~[javafx-base-21-win.jar:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1855) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1726) ~[javafx-fxml-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49) ~[javafx-base-21-win.jar:?]
+	at javafx.event.Event.fireEvent(Event.java:198) ~[javafx-base-21-win.jar:?]
+	at javafx.scene.Node.fireEvent(Node.java:8875) ~[javafx-graphics-21-win.jar:?]
+	at javafx.scene.control.Button.fire(Button.java:203) ~[javafx-controls-21-win.jar:?]
+	at com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:207) ~[javafx-controls-21-win.jar:?]
+	at com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274) ~[javafx-controls-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54) ~[javafx-base-21-win.jar:?]
+	at javafx.event.Event.fireEvent(Event.java:198) ~[javafx-base-21-win.jar:?]
+	at javafx.scene.Scene$MouseHandler.process(Scene.java:3984) ~[javafx-graphics-21-win.jar:?]
+	at javafx.scene.Scene.processMouseEvent(Scene.java:1890) ~[javafx-graphics-21-win.jar:?]
+	at javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301) ~[javafx-graphics-21-win.jar:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.View.handleMouseEvent(View.java:551) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.View.notifyMouse(View.java:937) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) ~[javafx-graphics-21-win.jar:?]
+	at java.lang.Thread.run(Thread.java:1575) [?:?]
+18 Mar 2025 12:17:24,131 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 12:18:19,945 INFO  ro.mpp2025.Controller.HomeController 144 handleSearch - Au fost încărcate 0 zboruri în tabel
+18 Mar 2025 12:29:38,261 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 12:29:38,279 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 12:29:38,596 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 12:29:39,438 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 12:29:44,807 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 12:29:44,950 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 12:29:44,951 INFO  ro.mpp2025.Controller.HomeController 119 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 12:29:45,481 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 12:29:56,865 INFO  ro.mpp2025.Controller.HomeController 144 handleSearch - Au fost încărcate 2 zboruri în tabel
+18 Mar 2025 12:30:17,670 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 12:30:17,670 INFO  ro.mpp2025.Controller.HomeController 119 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 12:36:01,506 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 12:36:01,524 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 12:36:02,000 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 12:36:03,108 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 12:36:07,637 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 12:36:07,747 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 12:36:07,748 INFO  ro.mpp2025.Controller.HomeController 134 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 12:36:08,317 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 12:38:31,436 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 12:38:31,450 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 12:38:31,756 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 12:38:32,833 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 12:38:38,833 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 12:38:38,952 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 12:38:38,953 INFO  ro.mpp2025.Controller.HomeController 143 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 12:38:39,555 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 12:38:55,387 INFO  ro.mpp2025.Controller.HomeController 168 handleSearch - Au fost încărcate 2 zboruri în tabel
+18 Mar 2025 12:39:27,780 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 12:39:27,796 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 12:39:28,104 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 12:39:29,034 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 12:39:33,961 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 12:39:34,112 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 12:39:34,113 INFO  ro.mpp2025.Controller.HomeController 143 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 12:39:34,846 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 12:39:43,190 INFO  ro.mpp2025.Controller.HomeController 168 handleSearch - Au fost încărcate 2 zboruri în tabel
+18 Mar 2025 12:39:56,553 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 12:39:56,553 INFO  ro.mpp2025.Controller.HomeController 143 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 15:36:15,278 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 15:36:15,291 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 15:36:15,563 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 15:36:15,901 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 15:36:27,440 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 15:36:27,486 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 15:36:27,486 INFO  ro.mpp2025.Controller.HomeController 143 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 15:36:27,748 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 15:42:14,031 INFO  ro.mpp2025.Main 22 main - Start
+18 Mar 2025 15:42:14,042 INFO  ro.mpp2025.Main 29 start - Încărcare fișier FXML pentru login
+18 Mar 2025 15:42:14,237 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 15:42:14,541 INFO  ro.mpp2025.Main 48 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 15:42:26,120 INFO  ro.mpp2025.Controller.LoginController 76 openMainWindow - Navigare către Home
+18 Mar 2025 15:42:26,160 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 15:42:26,160 INFO  ro.mpp2025.Controller.HomeController 143 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 15:42:26,406 INFO  ro.mpp2025.Controller.LoginController 92 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 16:27:04,268 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 16:27:04,279 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 16:27:04,538 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 16:27:04,948 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 16:27:10,705 INFO  ro.mpp2025.Controller.LoginController 80 openMainWindow - Navigare către Home
+18 Mar 2025 16:27:10,761 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 16:27:10,761 INFO  ro.mpp2025.Controller.HomeController 145 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 16:27:11,002 INFO  ro.mpp2025.Controller.LoginController 96 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 16:27:18,963 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 16:27:18,973 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 16:27:19,154 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 16:27:19,435 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 16:27:24,409 INFO  ro.mpp2025.Controller.LoginController 80 openMainWindow - Navigare către Home
+18 Mar 2025 16:27:24,473 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 16:27:24,474 INFO  ro.mpp2025.Controller.HomeController 145 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 16:27:24,792 INFO  ro.mpp2025.Controller.LoginController 96 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 16:28:08,346 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 16:28:08,356 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 16:28:08,555 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 16:28:08,837 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 16:28:16,060 ERROR ro.mpp2025.Controller.LoginController 75 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:28:22,957 ERROR ro.mpp2025.Controller.LoginController 75 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:28:26,355 ERROR ro.mpp2025.Controller.LoginController 75 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:29:01,794 ERROR ro.mpp2025.Controller.LoginController 75 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:29:03,095 ERROR ro.mpp2025.Controller.LoginController 75 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:29:03,539 ERROR ro.mpp2025.Controller.LoginController 75 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:29:09,068 INFO  ro.mpp2025.Controller.LoginController 105 handleRegister - Navigare către pagina de înregistrare
+18 Mar 2025 16:29:09,206 INFO  ro.mpp2025.Controller.LoginController 121 handleRegister - Pagina de înregistrare afișată cu succes
+18 Mar 2025 16:29:25,903 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 42 save - Angajat adăugat cu succes: ro.mpp2025.Domain.Angajat@c695349
+18 Mar 2025 16:29:30,621 INFO  ro.mpp2025.Controller.RegisterController 93 handleLoginRedirect - Navigare către pagina de Logare
+18 Mar 2025 16:29:30,657 INFO  ro.mpp2025.Controller.RegisterController 109 handleLoginRedirect - Pagina de înregistrare afișată cu succes
+18 Mar 2025 16:29:36,545 ERROR ro.mpp2025.Controller.LoginController 75 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:32:09,681 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 16:32:09,691 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 16:32:09,801 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 16:32:10,091 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 16:32:14,522 ERROR ro.mpp2025.Controller.LoginController 76 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:32:20,068 ERROR ro.mpp2025.Controller.LoginController 76 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:32:46,110 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 16:32:46,120 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 16:32:46,238 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 16:32:46,525 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 16:32:51,264 INFO  ro.mpp2025.Controller.LoginController 81 openMainWindow - Navigare către Home
+18 Mar 2025 16:32:51,305 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 16:32:51,305 INFO  ro.mpp2025.Controller.HomeController 145 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 16:32:51,575 INFO  ro.mpp2025.Controller.LoginController 97 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 16:32:56,398 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 16:32:56,408 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 16:32:56,593 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 16:32:56,882 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 16:33:04,186 ERROR ro.mpp2025.Controller.LoginController 76 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 16:33:07,519 INFO  ro.mpp2025.Controller.LoginController 81 openMainWindow - Navigare către Home
+18 Mar 2025 16:33:07,560 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 16:33:07,560 INFO  ro.mpp2025.Controller.HomeController 145 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 16:33:07,798 INFO  ro.mpp2025.Controller.LoginController 97 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 16:53:23,722 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 16:53:23,733 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 16:53:23,914 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 16:53:24,342 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 16:53:28,838 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 16:53:28,885 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 16:53:28,886 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 16:53:29,158 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 16:53:39,985 INFO  ro.mpp2025.Controller.HomeController 171 handleSearch - Au fost încărcate 2 zboruri în tabel
+18 Mar 2025 16:55:35,544 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 16:55:35,555 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 16:55:35,741 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 16:55:36,026 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 16:55:45,065 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 16:55:45,118 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 16:55:45,119 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 16:55:45,406 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 16:55:56,495 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 16:55:56,505 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 16:55:56,680 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 16:55:56,983 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 16:56:06,378 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 16:56:06,423 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 110 getAll - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 16:56:06,423 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 16:56:06,676 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 17:33:39,004 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 17:33:39,019 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 17:33:39,226 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 17:33:39,514 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 17:33:44,692 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 17:33:44,734 ERROR ro.mpp2025.Repository.ActualRepos.ZborDbRepository 227 findAllFlightsAvailable - Eroare la incarcarea listei de zboruri
+java.sql.SQLException: no such column: 'numar'
+	at org.sqlite.jdbc3.JDBC3ResultSet.findColumn(JDBC3ResultSet.java:51) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.jdbc3.JDBC3ResultSet.getInt(JDBC3ResultSet.java:336) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at ro.mpp2025.Repository.ActualRepos.ZborDbRepository.findAllFlightsAvailable(ZborDbRepository.java:220) ~[main/:?]
+	at ro.mpp2025.Service.ZborService.getZboruriAvailable(ZborService.java:38) ~[main/:?]
+	at ro.mpp2025.Controller.HomeController.loadFlightData(HomeController.java:141) ~[main/:?]
+	at ro.mpp2025.Controller.HomeController.setZborService(HomeController.java:100) ~[main/:?]
+	at ro.mpp2025.Controller.LoginController.openMainWindow(LoginController.java:93) ~[main/:?]
+	at ro.mpp2025.Controller.LoginController.handleLogin(LoginController.java:73) ~[main/:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) ~[javafx-base-21-win.jar:?]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1855) ~[javafx-fxml-21-win.jar:?]
+	at javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1726) ~[javafx-fxml-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49) ~[javafx-base-21-win.jar:?]
+	at javafx.event.Event.fireEvent(Event.java:198) ~[javafx-base-21-win.jar:?]
+	at javafx.scene.Node.fireEvent(Node.java:8875) ~[javafx-graphics-21-win.jar:?]
+	at javafx.scene.control.Button.fire(Button.java:203) ~[javafx-controls-21-win.jar:?]
+	at com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:207) ~[javafx-controls-21-win.jar:?]
+	at com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274) ~[javafx-controls-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54) ~[javafx-base-21-win.jar:?]
+	at javafx.event.Event.fireEvent(Event.java:198) ~[javafx-base-21-win.jar:?]
+	at javafx.scene.Scene$MouseHandler.process(Scene.java:3984) ~[javafx-graphics-21-win.jar:?]
+	at javafx.scene.Scene.processMouseEvent(Scene.java:1890) ~[javafx-graphics-21-win.jar:?]
+	at javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301) ~[javafx-graphics-21-win.jar:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.View.handleMouseEvent(View.java:551) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.View.notifyMouse(View.java:937) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) ~[javafx-graphics-21-win.jar:?]
+	at java.lang.Thread.run(Thread.java:1575) [?:?]
+18 Mar 2025 17:33:44,750 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 0 zboruri în tabel
+18 Mar 2025 17:33:44,922 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 17:34:49,798 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 17:34:49,809 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 17:34:50,003 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 17:34:50,302 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 17:34:53,924 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 17:34:53,967 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 17:34:53,968 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 17:34:54,287 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 17:35:59,920 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 17:35:59,931 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 17:36:00,122 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 17:36:00,430 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 17:36:06,521 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 17:36:06,571 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 17:36:06,571 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 17:36:06,832 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 17:36:33,681 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 17:36:33,692 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 17:36:33,901 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 17:36:34,199 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 17:36:39,082 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 17:36:39,125 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 17:36:39,125 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 17:36:39,384 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 17:36:52,432 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 17:36:52,443 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 17:36:52,638 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 17:36:52,930 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 17:36:57,340 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 17:36:57,385 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 39 zboruri gasite
+18 Mar 2025 17:36:57,386 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 39 zboruri în tabel
+18 Mar 2025 17:36:57,651 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 17:44:52,995 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 17:44:53,006 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 17:44:53,206 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 17:44:53,482 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 17:45:01,022 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 17:45:01,061 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 0 zboruri gasite
+18 Mar 2025 17:45:01,061 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 0 zboruri în tabel
+18 Mar 2025 17:45:01,237 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 17:47:24,684 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 17:47:24,694 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 17:47:24,875 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 17:47:25,181 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 17:47:29,624 ERROR ro.mpp2025.Controller.LoginController 77 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 17:47:35,406 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 17:47:35,449 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 17:47:35,449 INFO  ro.mpp2025.Controller.HomeController 146 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 17:47:35,713 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:06:14,530 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:06:14,540 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:06:14,732 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:06:15,029 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:06:18,831 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:06:18,873 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:06:18,873 INFO  ro.mpp2025.Controller.HomeController 154 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:06:19,126 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:10:13,237 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:10:13,247 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:10:13,455 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:10:13,757 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:10:18,080 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:10:18,126 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:10:18,126 INFO  ro.mpp2025.Controller.HomeController 166 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:10:18,392 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:13:55,076 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:13:55,086 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:13:55,273 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:13:55,598 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:13:59,770 ERROR ro.mpp2025.Controller.LoginController 77 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 18:14:03,141 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:14:03,191 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:14:03,191 INFO  ro.mpp2025.Controller.HomeController 187 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:14:03,330 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:14:37,095 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:14:37,106 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:14:37,289 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:14:37,585 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:14:43,926 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:14:43,970 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:14:43,971 INFO  ro.mpp2025.Controller.HomeController 187 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:14:44,229 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:18:51,607 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:18:51,617 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:18:51,805 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:18:52,098 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:18:56,419 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:18:56,467 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:18:56,467 INFO  ro.mpp2025.Controller.HomeController 187 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:18:56,734 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:19:02,032 ERROR ro.mpp2025.Controller.HomeController 235 handleCumparaClick - Eroare la cumparare: For input string: "fsafa"
+18 Mar 2025 18:19:53,201 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:19:53,211 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:19:53,389 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:19:53,677 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:19:58,158 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:19:58,203 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:19:58,203 INFO  ro.mpp2025.Controller.HomeController 187 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:19:58,460 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:20:02,376 ERROR ro.mpp2025.Controller.HomeController 235 handleCumparaClick - Eroare la cumparare: For input string: ""
+18 Mar 2025 18:20:14,795 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:20:14,804 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:20:14,993 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:20:15,297 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:20:19,771 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:20:19,824 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:20:19,824 INFO  ro.mpp2025.Controller.HomeController 187 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:20:20,107 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:20:25,472 ERROR ro.mpp2025.Controller.HomeController 235 handleCumparaClick - Eroare la cumparare: For input string: "fasf"
+18 Mar 2025 18:25:26,438 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:25:26,448 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:25:26,647 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:25:26,956 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:25:31,755 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:25:31,798 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:25:31,798 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:25:32,051 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:25:41,933 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:25:41,933 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:26:24,668 ERROR ro.mpp2025.Repository.ActualRepos.TichetDbRepository 41 save - Eroare la salvare Tichete: ro.mpp2025.Domain.Tichet@69dc5bd8
+org.sqlite.SQLiteException: [SQLITE_CONSTRAINT_PRIMARYKEY] A PRIMARY KEY constraint failed (UNIQUE constraint failed: Tichete.idAngajat, Tichete.idZbor)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.core.DB.newSQLException(DB.java:1190) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.core.DB.execute(DB.java:985) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.core.DB.executeUpdate(DB.java:1054) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.lambda$executeLargeUpdate$2(JDBC3PreparedStatement.java:129) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.jdbc3.JDBC3Statement.withConnectionTimeout(JDBC3Statement.java:458) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeLargeUpdate(JDBC3PreparedStatement.java:124) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeUpdate(JDBC3PreparedStatement.java:105) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at ro.mpp2025.Repository.ActualRepos.TichetDbRepository.save(TichetDbRepository.java:38) ~[main/:?]
+	at ro.mpp2025.Repository.ActualRepos.TichetDbRepository.save(TichetDbRepository.java:17) ~[main/:?]
+	at ro.mpp2025.Service.TichetService.addTichet(TichetService.java:19) ~[main/:?]
+	at ro.mpp2025.Controller.HomeController.handleCumparaClick(HomeController.java:239) ~[main/:?]
+	at ro.mpp2025.Controller.HomeController$1.lambda$new$0(HomeController.java:137) ~[main/:?]
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49) ~[javafx-base-21-win.jar:?]
+	at javafx.event.Event.fireEvent(Event.java:198) ~[javafx-base-21-win.jar:?]
+	at javafx.scene.Node.fireEvent(Node.java:8875) ~[javafx-graphics-21-win.jar:?]
+	at javafx.scene.control.Button.fire(Button.java:203) ~[javafx-controls-21-win.jar:?]
+	at com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:207) ~[javafx-controls-21-win.jar:?]
+	at com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274) ~[javafx-controls-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) ~[javafx-base-21-win.jar:?]
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54) ~[javafx-base-21-win.jar:?]
+	at javafx.event.Event.fireEvent(Event.java:198) ~[javafx-base-21-win.jar:?]
+	at javafx.scene.Scene$MouseHandler.process(Scene.java:3984) ~[javafx-graphics-21-win.jar:?]
+	at javafx.scene.Scene.processMouseEvent(Scene.java:1890) ~[javafx-graphics-21-win.jar:?]
+	at javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301) ~[javafx-graphics-21-win.jar:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.View.handleMouseEvent(View.java:551) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.View.notifyMouse(View.java:937) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method) ~[javafx-graphics-21-win.jar:?]
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) ~[javafx-graphics-21-win.jar:?]
+	at java.lang.Thread.run(Thread.java:1575) [?:?]
+18 Mar 2025 18:26:24,676 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:26:24,676 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:31:22,113 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:31:22,133 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:31:22,395 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:31:22,695 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:31:27,025 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:31:27,068 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:31:27,068 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:31:27,327 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:31:36,309 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@6a0b75fe
+18 Mar 2025 18:31:36,309 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@7f1dd040
+18 Mar 2025 18:31:36,309 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@445fec60
+18 Mar 2025 18:31:36,312 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:31:36,312 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:32:01,828 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@428453e6
+18 Mar 2025 18:32:01,829 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@2211d0b2
+18 Mar 2025 18:32:01,829 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@1af6b218
+18 Mar 2025 18:32:01,831 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:32:01,831 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:32:30,641 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:32:30,641 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:32:37,813 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@4f014e92
+18 Mar 2025 18:32:37,813 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@21f97ebf
+18 Mar 2025 18:32:37,813 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@4909c14a
+18 Mar 2025 18:32:37,815 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:32:37,816 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:36:02,408 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:36:02,423 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:36:02,613 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:36:02,908 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:36:07,590 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:36:07,630 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:36:07,630 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:36:07,897 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:36:13,301 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@108d7188
+18 Mar 2025 18:36:13,301 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@539e1e7f
+18 Mar 2025 18:36:13,301 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@5585a525
+18 Mar 2025 18:36:13,320 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:36:13,321 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:36:15,407 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@5463843d
+18 Mar 2025 18:36:15,407 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@240038ae
+18 Mar 2025 18:36:15,407 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@7636144e
+18 Mar 2025 18:36:15,424 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:36:15,425 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:36:53,057 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:36:53,067 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:36:53,264 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:36:53,575 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:36:58,319 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:36:58,365 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:36:58,365 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:36:58,622 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:37:05,362 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:37:05,362 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:37:08,010 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@5bc3d25b
+18 Mar 2025 18:37:08,011 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@4d4728ef
+18 Mar 2025 18:37:08,011 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@40fa129f
+18 Mar 2025 18:37:08,015 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:37:08,016 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:37:24,922 ERROR ro.mpp2025.Controller.HomeController 242 handleCumparaClick - Eroare la cumparare: For input string: "3d"
+18 Mar 2025 18:42:08,391 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:42:08,401 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:42:08,605 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:42:08,895 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:42:16,287 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:42:16,331 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:42:16,331 INFO  ro.mpp2025.Controller.HomeController 188 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:42:16,589 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 18:46:43,373 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:46:43,384 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:46:43,613 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:46:43,962 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:46:50,029 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:46:50,073 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:46:50,074 INFO  ro.mpp2025.Controller.HomeController 189 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:46:50,075 ERROR ro.mpp2025.Controller.LoginController 77 handleLogin - java.time.temporal.UnsupportedTemporalTypeException: Unsupported field: HourOfDay
+18 Mar 2025 18:46:54,882 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:46:54,893 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:46:54,893 INFO  ro.mpp2025.Controller.HomeController 189 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:46:54,894 ERROR ro.mpp2025.Controller.LoginController 77 handleLogin - java.time.temporal.UnsupportedTemporalTypeException: Unsupported field: HourOfDay
+18 Mar 2025 18:46:55,511 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:46:55,521 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:46:55,522 INFO  ro.mpp2025.Controller.HomeController 189 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:46:55,522 ERROR ro.mpp2025.Controller.LoginController 77 handleLogin - java.time.temporal.UnsupportedTemporalTypeException: Unsupported field: HourOfDay
+18 Mar 2025 18:46:55,803 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:46:55,817 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:46:55,817 INFO  ro.mpp2025.Controller.HomeController 189 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:46:55,818 ERROR ro.mpp2025.Controller.LoginController 77 handleLogin - java.time.temporal.UnsupportedTemporalTypeException: Unsupported field: HourOfDay
+18 Mar 2025 18:47:11,327 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 18:47:11,338 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 18:47:11,531 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 18:47:11,839 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 18:47:16,659 ERROR ro.mpp2025.Controller.LoginController 77 handleLogin - java.lang.RuntimeException: Parola gresita
+18 Mar 2025 18:47:29,185 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 18:47:29,230 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 18:47:29,230 INFO  ro.mpp2025.Controller.HomeController 190 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 18:47:29,494 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+18 Mar 2025 19:00:04,883 INFO  ro.mpp2025.Main 24 main - Start
+18 Mar 2025 19:00:04,893 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+18 Mar 2025 19:00:05,084 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+18 Mar 2025 19:00:05,388 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+18 Mar 2025 19:00:11,854 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+18 Mar 2025 19:00:11,898 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+18 Mar 2025 19:00:11,898 INFO  ro.mpp2025.Controller.HomeController 190 loadFlightData - Au fost încărcate 38 zboruri în tabel
+18 Mar 2025 19:00:12,153 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+19 Mar 2025 07:55:50,081 INFO  ro.mpp2025.Main 24 main - Start
+19 Mar 2025 07:55:50,103 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+19 Mar 2025 07:55:50,425 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+19 Mar 2025 07:55:51,608 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+19 Mar 2025 07:56:03,795 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+19 Mar 2025 07:56:04,016 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 07:56:04,016 INFO  ro.mpp2025.Controller.HomeController 190 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 07:56:05,105 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+19 Mar 2025 07:56:30,020 INFO  ro.mpp2025.Controller.HomeController 215 handleSearch - Au fost încărcate 2 zboruri în tabel
+19 Mar 2025 07:56:39,106 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 07:56:39,106 INFO  ro.mpp2025.Controller.HomeController 190 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 08:06:23,787 INFO  ro.mpp2025.Main 24 main - Start
+19 Mar 2025 08:06:23,799 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+19 Mar 2025 08:06:24,046 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+19 Mar 2025 08:06:24,783 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+19 Mar 2025 08:06:29,997 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+19 Mar 2025 08:06:30,139 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 08:06:30,140 INFO  ro.mpp2025.Controller.HomeController 190 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 08:06:30,809 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+19 Mar 2025 20:49:58,826 INFO  ro.mpp2025.Main 24 main - Start
+19 Mar 2025 20:49:58,837 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+19 Mar 2025 20:49:59,118 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+19 Mar 2025 20:49:59,533 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+19 Mar 2025 20:50:05,677 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+19 Mar 2025 20:50:05,726 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 20:50:05,727 INFO  ro.mpp2025.Controller.HomeController 154 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 20:50:05,995 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+19 Mar 2025 20:50:18,514 INFO  ro.mpp2025.Controller.HomeController 179 handleSearch - Au fost filtrate 2 zboruri în tabel
+19 Mar 2025 20:52:24,125 INFO  ro.mpp2025.Main 24 main - Start
+19 Mar 2025 20:52:24,140 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+19 Mar 2025 20:52:24,328 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+19 Mar 2025 20:52:24,659 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+19 Mar 2025 20:52:29,005 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+19 Mar 2025 20:52:29,051 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 20:52:29,052 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 20:52:29,299 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+19 Mar 2025 20:52:45,544 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+19 Mar 2025 20:54:16,358 INFO  ro.mpp2025.Main 24 main - Start
+19 Mar 2025 20:54:16,369 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+19 Mar 2025 20:54:16,562 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+19 Mar 2025 20:54:16,880 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+19 Mar 2025 20:54:20,989 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+19 Mar 2025 20:54:21,030 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 20:54:21,031 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 20:54:21,264 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+19 Mar 2025 20:54:30,487 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+19 Mar 2025 20:54:39,449 ERROR ro.mpp2025.Controller.HomeController 213 handleCumparaClick - Eroare la cumparare: For input string: ""
+19 Mar 2025 20:54:46,674 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 20:54:46,674 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 20:54:46,675 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+19 Mar 2025 20:54:58,463 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+19 Mar 2025 20:55:07,499 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+19 Mar 2025 20:55:07,874 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+19 Mar 2025 20:55:08,910 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 225 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 20:55:08,911 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 20:55:16,676 INFO  ro.mpp2025.Main 24 main - Start
+19 Mar 2025 20:55:16,687 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+19 Mar 2025 20:55:16,809 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+19 Mar 2025 20:55:17,104 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+19 Mar 2025 20:59:09,518 INFO  ro.mpp2025.Main 24 main - Start
+19 Mar 2025 20:59:09,528 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+19 Mar 2025 20:59:09,718 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+19 Mar 2025 20:59:10,006 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+19 Mar 2025 20:59:13,842 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+19 Mar 2025 20:59:13,886 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 20:59:13,887 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 20:59:14,136 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+19 Mar 2025 20:59:31,067 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+19 Mar 2025 20:59:46,388 ERROR ro.mpp2025.Controller.HomeController 213 handleCumparaClick - Eroare la cumparare: For input string: ""
+19 Mar 2025 20:59:51,713 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@33aa85c1
+19 Mar 2025 20:59:51,713 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@6e586e7a
+19 Mar 2025 20:59:51,714 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@16190326
+19 Mar 2025 20:59:51,720 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+19 Mar 2025 20:59:51,721 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+19 Mar 2025 20:59:51,722 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+20 Mar 2025 10:18:40,692 INFO  ro.mpp2025.Main 24 main - Start
+20 Mar 2025 10:18:40,729 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+20 Mar 2025 10:18:41,083 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+20 Mar 2025 10:18:42,292 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+20 Mar 2025 10:18:50,400 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+20 Mar 2025 10:18:50,573 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+20 Mar 2025 10:18:50,573 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+20 Mar 2025 10:18:51,493 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+20 Mar 2025 10:19:00,160 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@3b314319
+20 Mar 2025 10:19:00,160 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@6220af25
+20 Mar 2025 10:19:00,161 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@2597cca8
+20 Mar 2025 10:19:00,180 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+20 Mar 2025 10:19:00,180 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+20 Mar 2025 10:19:00,182 ERROR ro.mpp2025.Controller.HomeController 213 handleCumparaClick - Eroare la cumparare: Cannot invoke "java.time.LocalDate.toString()" because "date" is null
+20 Mar 2025 10:19:17,655 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+23 Mar 2025 22:22:39,548 INFO  ro.mpp2025.Main 24 main - Start
+23 Mar 2025 22:22:39,563 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+23 Mar 2025 22:22:39,763 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+23 Mar 2025 22:22:40,108 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+23 Mar 2025 22:22:44,848 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+23 Mar 2025 22:22:44,904 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 22:22:44,905 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+23 Mar 2025 22:22:45,143 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+23 Mar 2025 22:23:12,862 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@4921cef8
+23 Mar 2025 22:23:12,862 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@7561c6b4
+23 Mar 2025 22:23:12,862 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@16002b71
+23 Mar 2025 22:23:12,868 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 22:23:12,869 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+23 Mar 2025 22:23:12,869 ERROR ro.mpp2025.Controller.HomeController 213 handleCumparaClick - Eroare la cumparare: Cannot invoke "java.time.LocalDate.toString()" because "date" is null
+23 Mar 2025 22:23:19,767 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@3359e532
+23 Mar 2025 22:23:19,767 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@1d1037d2
+23 Mar 2025 22:23:19,768 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@4a3d6f27
+23 Mar 2025 22:23:19,780 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 22:23:19,781 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+23 Mar 2025 22:23:19,781 ERROR ro.mpp2025.Controller.HomeController 213 handleCumparaClick - Eroare la cumparare: Cannot invoke "java.time.LocalDate.toString()" because "date" is null
+23 Mar 2025 22:23:32,396 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 22:23:32,396 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+23 Mar 2025 22:23:32,397 ERROR ro.mpp2025.Controller.HomeController 213 handleCumparaClick - Eroare la cumparare: Cannot invoke "java.time.LocalDate.toString()" because "date" is null
+23 Mar 2025 23:27:54,519 INFO  ro.mpp2025.Main 24 main - Start
+23 Mar 2025 23:27:54,529 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+23 Mar 2025 23:27:54,835 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+23 Mar 2025 23:27:55,270 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+23 Mar 2025 23:30:12,073 INFO  ro.mpp2025.Main 24 main - Start
+23 Mar 2025 23:30:12,083 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+23 Mar 2025 23:30:12,277 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+23 Mar 2025 23:30:12,573 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+23 Mar 2025 23:30:16,451 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+23 Mar 2025 23:30:16,501 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 23:30:16,501 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+23 Mar 2025 23:30:16,749 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+23 Mar 2025 23:30:25,510 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@47509215
+23 Mar 2025 23:30:25,510 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@6f4e6e5
+23 Mar 2025 23:30:25,511 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@1fa0ad1e
+23 Mar 2025 23:30:25,526 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 23:30:25,526 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+23 Mar 2025 23:30:25,527 ERROR ro.mpp2025.Controller.HomeController 215 handleCumparaClick - Eroare la cumparare: Cannot invoke "java.time.LocalDate.toString()" because "date" is null
+23 Mar 2025 23:34:21,064 INFO  ro.mpp2025.Main 24 main - Start
+23 Mar 2025 23:34:21,074 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+23 Mar 2025 23:34:21,268 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+23 Mar 2025 23:34:21,570 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+23 Mar 2025 23:34:29,166 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+23 Mar 2025 23:34:29,210 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 23:34:29,210 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+23 Mar 2025 23:34:29,465 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+23 Mar 2025 23:37:03,493 INFO  ro.mpp2025.Main 24 main - Start
+23 Mar 2025 23:37:03,507 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+23 Mar 2025 23:37:03,700 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+23 Mar 2025 23:37:03,994 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+23 Mar 2025 23:37:08,460 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+23 Mar 2025 23:37:08,502 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 23:37:08,502 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+23 Mar 2025 23:37:08,738 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+23 Mar 2025 23:37:15,040 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@11dcafb2
+23 Mar 2025 23:37:15,040 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@38cf1478
+23 Mar 2025 23:37:15,040 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@284a4e19
+23 Mar 2025 23:37:15,056 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 23:37:15,057 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+23 Mar 2025 23:37:19,849 INFO  ro.mpp2025.Controller.HomeController 187 handleSearch - Nu au fost completate datele
+23 Mar 2025 23:37:28,374 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+23 Mar 2025 23:37:28,374 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+24 Mar 2025 15:56:46,108 INFO  ro.mpp2025.Main 24 main - Start
+24 Mar 2025 15:56:46,122 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+24 Mar 2025 15:56:46,332 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+24 Mar 2025 15:56:46,742 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+24 Mar 2025 15:56:52,251 ERROR ro.mpp2025.Controller.LoginController 77 handleLogin - java.lang.RuntimeException: Parola gresita
+24 Mar 2025 15:56:57,538 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+24 Mar 2025 15:56:57,602 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+24 Mar 2025 15:56:57,602 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+24 Mar 2025 15:56:57,856 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+24 Mar 2025 15:59:32,156 INFO  ro.mpp2025.Main 24 main - Start
+24 Mar 2025 15:59:32,166 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+24 Mar 2025 15:59:32,359 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+24 Mar 2025 15:59:32,676 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+24 Mar 2025 16:10:53,890 INFO  ro.mpp2025.Main 24 main - Start
+24 Mar 2025 16:10:53,904 INFO  ro.mpp2025.Main 31 start - Încărcare fișier FXML pentru login
+24 Mar 2025 16:10:54,177 INFO  ro.mpp2025.Repository.DatabaseConnection 39 getInstance - Connected to database
+24 Mar 2025 16:10:54,979 INFO  ro.mpp2025.Main 53 start - Fereastra de login este acum vizibilă.
+24 Mar 2025 16:11:01,844 INFO  ro.mpp2025.Controller.LoginController 82 openMainWindow - Navigare către Home
+24 Mar 2025 16:11:01,951 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+24 Mar 2025 16:11:01,953 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+24 Mar 2025 16:11:02,490 INFO  ro.mpp2025.Controller.LoginController 99 openMainWindow - Pagina de înregistrare afișată cu succes
+24 Mar 2025 16:11:39,203 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel
+24 Mar 2025 16:12:13,152 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 72 findOne - Agentie găsită: ro.mpp2025.Domain.Agentie@4598f46f
+24 Mar 2025 16:12:13,152 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Domain.Angajat@671c075e
+24 Mar 2025 16:12:13,152 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 82 findOne - Zbor gasit: ro.mpp2025.Domain.Zbor@2a679caa
+24 Mar 2025 16:12:13,160 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 228 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+24 Mar 2025 16:12:13,161 INFO  ro.mpp2025.Controller.HomeController 157 loadFlightData - Au fost încărcate 38 zboruri în tabel
+24 Mar 2025 16:12:13,162 INFO  ro.mpp2025.Controller.HomeController 183 handleSearch - Au fost filtrate 2 zboruri în tabel

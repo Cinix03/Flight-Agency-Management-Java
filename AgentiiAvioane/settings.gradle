@@ -1,2 +1,8 @@
-rootProject.name = 'AgentiiAvioane'
+rootProject.name = 'AgentiiAvioane' // Numele proiectului root
+include 'AgentiiClient'
+include 'AgentiiServer'
+include 'AgentiiModels'
+include 'AgentiiServices'
+include 'AgentiiPersistance'
+include 'AgentiiNetworking'
 

@@ -9,6 +9,12 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$/AgentiiAvioane" />
+            <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiClient" />
+            <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiModels" />
+            <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiNetworking" />
+            <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiPersistance" />
+            <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiServer" />
+            <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiServices" />
           </set>
         </option>
       </GradleProjectSettings>
