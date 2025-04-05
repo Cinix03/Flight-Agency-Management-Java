@@ -89,6 +89,18 @@ public class AgentiiClientRpcWorker implements Runnable, IAgentiiObserver {
                 return new Response.Builder().type(ResponseType.ERROR).build();
             }
         }
+        if(request.getType() == RequestType.REGISTER){
+            logger.debug(request.toString());
+            Angajat angajat = (Angajat) request.getData();
+            try{
+                server.register(angajat);
+                return new Response.Builder().type(ResponseType.OK).build();
+            }catch(Exception e){
+                logger.error(e.getMessage());
+                logger.error(e.getStackTrace());
+                return new Response.Builder().type(ResponseType.ERROR).build();
+            }
+        }
         if(request.getType()==RequestType.LOGOUT){
             logger.debug(request.toString());
             Angajat angajat = (Angajat) request.getData();

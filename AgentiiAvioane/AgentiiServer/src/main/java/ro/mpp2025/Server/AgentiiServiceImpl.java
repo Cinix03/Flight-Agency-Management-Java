@@ -59,8 +59,7 @@ public class AgentiiServiceImpl implements IAgentiiService {
 
     public Angajat login(Angajat angajat, IAgentiiObserver client) {
         Optional<Angajat> angajatCompare = angajatRepository.getAngajatByUsername(angajat.getUsername());
-        // && Crypt.checkPassword(angajatCompare.get().getPassword(), angajat.getPassword())
-        if(angajatCompare.isPresent() && loggedClients.get(angajat.getUsername())==null) {
+        if(angajatCompare.isPresent() && loggedClients.get(angajat.getUsername())==null && Crypt.checkPassword(angajat.getPassword(),angajatCompare.get().getPassword())) {
             loggedClients.put(angajatCompare.get().getUsername(), client);
             logger.info(angajatCompare.get().getId() + " logged in");
             return angajatCompare.get();
@@ -68,6 +67,14 @@ public class AgentiiServiceImpl implements IAgentiiService {
         else {
             throw new RuntimeException("Angajat " + angajat.getUsername() + " non trovato");
         }
+    }
+
+    @Override
+    public void register(Angajat username) {
+        if(angajatRepository.getAngajatByUsername(username.getUsername()).isPresent()) {
+            throw new RuntimeException("Angajat " + username.getUsername() + " already exists");
+        }
+        angajatRepository.save(username);
     }
 
     // Metode din TichetService

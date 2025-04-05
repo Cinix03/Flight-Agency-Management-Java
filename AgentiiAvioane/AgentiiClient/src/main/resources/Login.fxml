@@ -38,12 +38,18 @@
             </rowConstraints>
 
             <Label text="Utilizator:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
-            <TextField fx:id="usernameField" promptText="Introduceți numele de utilizator"
+            <TextField fx:id="usernameField" promptText="Introduceți nume de utilizator"
                        GridPane.columnIndex="1" GridPane.rowIndex="0"/>
-
             <Label text="Parolă:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
             <PasswordField fx:id="passwordField" promptText="Introduceți parola"
                            GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+            <Label text="Nume:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <TextField fx:id="numeField" promptText="Introduceți numele dvs"
+                       GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+            <Label text="Prenume:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+            <TextField fx:id="prenumeField" promptText="Introduceți prenumele dvs"
+                       GridPane.columnIndex="1" GridPane.rowIndex="3"/>
         </GridPane>
 
         <CheckBox fx:id="rememberMeCheckBox" text="Ține-mă minte"/>

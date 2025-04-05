@@ -9,6 +9,7 @@ import java.util.List;
 
 public interface IAgentiiService {
     public Angajat login(Angajat username, IAgentiiObserver client);
+    void register(Angajat username);
     public void addTichet(Tichet tichet);
     public List<Zbor> getZboruriDataSiDestinatie(LocalDate date, String destinatie);
     public List<String> getDestinatii();

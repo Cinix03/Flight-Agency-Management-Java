@@ -99,6 +99,18 @@ public class AgentiiServicesRpcProxy implements IAgentiiService {
         }
     }
 
+    @Override
+    public void register(Angajat username) {
+        initializeConnection();
+        Angajat angajat = username;
+        Request req = new Request.Builder().type(RequestType.REGISTER).data(angajat).build();
+        sendRequest(req);
+        Response response = readResponse();
+        if(response.getType()!=ResponseType.OK){
+            throw new RuntimeException();
+        }
+    }
+
     private void closeConnection() {
         logger.debug("Closing connection");
         finished=true;

@@ -12,7 +12,9 @@ import javafx.stage.Stage;
 import javafx.stage.WindowEvent;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import ro.mpp2025.Models.Agentie;
 import ro.mpp2025.Models.Angajat;
+import ro.mpp2025.Services.Crypt;
 import ro.mpp2025.Services.IAgentiiService;
 
 public class LoginController {
@@ -26,6 +28,10 @@ public class LoginController {
     private TextField usernameField;
     @FXML
     private PasswordField passwordField;
+    @FXML
+    private TextField numeField;
+    @FXML
+    private TextField prenumeField;
     @FXML
     private CheckBox rememberMeCheckBox;
     @FXML
@@ -110,8 +116,15 @@ public class LoginController {
     }
 
     public void handleRegister(ActionEvent actionEvent) {
-        logger.info("Funcționalitate de înregistrare solicitată");
-        // Implementare pentru înregistrare
+        String username = usernameField.getText();
+        String passwordCrypted = Crypt.encrypt(passwordField.getText());
+        String nume = numeField.getText();
+        String prenume = prenumeField.getText();
+        Agentie agentie = new Agentie();
+        agentie.setId(1L);
+
+        server.register(new Angajat(agentie, nume, prenume, username, passwordCrypted));
+
     }
 
     public void handleForgotPassword(ActionEvent actionEvent) {
