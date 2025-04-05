@@ -257,6 +257,9 @@ public class HomeController implements Initializable, IAgentiiObserver {
     public void tichetCumparat(Tichet tichet) throws RuntimeException {
         Platform.runLater(() -> {
             loadFlightData();
+            if(!destinationComboBox.getSelectionModel().isEmpty() && datePicker.getValue() != null) {
+                handleSearch(null);
+            }
             logger.info("Notificare: Un bilet a fost cumpărat pentru zborul către "
                     + tichet.getZbor().getDestinatia());
         });
