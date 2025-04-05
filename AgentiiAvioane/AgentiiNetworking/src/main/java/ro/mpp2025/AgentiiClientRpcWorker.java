@@ -80,8 +80,9 @@ public class AgentiiClientRpcWorker implements Runnable, IAgentiiObserver {
             logger.debug(request.toString());
             Angajat angajat = (Angajat) request.getData();
             try{
-                server.login(angajat, this);
-                return new Response.Builder().type(ResponseType.OK).data(angajat).build();
+                Angajat angajatNou = server.login(angajat, this);
+                System.out.println("Angajat in worker: " + angajatNou.getId());
+                return new Response.Builder().type(ResponseType.OK).data(angajatNou).build();
             }catch(Exception e){
                 logger.error(e.getMessage());
                 logger.error(e.getStackTrace());

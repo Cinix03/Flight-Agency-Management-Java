@@ -230,7 +230,7 @@ public class HomeController implements Initializable, IAgentiiObserver {
             if (numarLocuriDorite > zbor.getNumarLocuriDisponibile()) {
                 throw new Exception("Număr de locuri indisponibil");
             }
-
+            logger.info(zbor.getId());
             Tichet tichetDeAdaugat = new Tichet(angajat, zbor, numarLocuriDorite);
             logger.info("Tichet de adaugat: " + tichetDeAdaugat.getId().getFirst().toString() + " " + tichetDeAdaugat.getId().getSecond().toString());
             server.addTichet(tichetDeAdaugat);
