@@ -11,6 +11,7 @@
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="module" module-name="AgentiiAvioane.AgentiiModels.main" />
     <orderEntry type="module" module-name="AgentiiAvioane.AgentiiServices.main" />
+    <orderEntry type="module" module-name="AgentiiAvioane.AgentiiNetworking.main" />
     <orderEntry type="library" name="Gradle: org.xerial:sqlite-jdbc:3.49.1.0" level="project" />
     <orderEntry type="library" name="Gradle: org.apache.logging.log4j:log4j-core:2.20.0" level="project" />
     <orderEntry type="library" name="Gradle: org.apache.logging.log4j:log4j-api:2.20.0" level="project" />

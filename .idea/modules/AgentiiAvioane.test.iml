@@ -36,6 +36,7 @@
     <orderEntry type="library" scope="RUNTIME" name="Gradle: org.openjfx:javafx-graphics:win:23.0.2" level="project" />
     <orderEntry type="library" scope="RUNTIME" name="Gradle: org.openjfx:javafx-base:23.0.2" level="project" />
     <orderEntry type="library" scope="RUNTIME" name="Gradle: org.openjfx:javafx-base:win:23.0.2" level="project" />
+    <orderEntry type="module" module-name="AgentiiAvioane.AgentiiNetworking.main" scope="RUNTIME" />
     <orderEntry type="module" module-name="AgentiiAvioane.AgentiiServices.main" scope="RUNTIME" />
     <orderEntry type="module" module-name="AgentiiAvioane.AgentiiPersistance.main" scope="RUNTIME" />
     <orderEntry type="module" module-name="AgentiiAvioane.AgentiiModels.main" scope="RUNTIME" />

@@ -8,7 +8,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 public interface IAgentiiService {
-    public void login(Angajat username, IAgentiiObserver client);
+    public Angajat login(Angajat username, IAgentiiObserver client);
     public void addTichet(Tichet tichet);
     public List<Zbor> getZboruriDataSiDestinatie(LocalDate date, String destinatie);
     public List<String> getDestinatii();

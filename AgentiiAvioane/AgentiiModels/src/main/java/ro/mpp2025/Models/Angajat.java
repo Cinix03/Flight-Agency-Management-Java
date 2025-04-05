@@ -1,6 +1,8 @@
 package ro.mpp2025.Models;
 
-public class Angajat extends Entity<Long> {
+import java.io.Serializable;
+
+public class Angajat extends Entity<Long> implements Serializable {
     private Agentie agentie;
     private String nume;
     private String prenume;

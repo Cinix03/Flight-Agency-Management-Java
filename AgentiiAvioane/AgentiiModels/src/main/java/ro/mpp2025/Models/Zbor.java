@@ -1,9 +1,10 @@
 package ro.mpp2025.Models;
 
+import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
-public class Zbor extends Entity<Long> {
+public class Zbor extends Entity<Long> implements Serializable {
     private String destinatia;
     private LocalDateTime dataSiOraPlecarii;
     private String aeroport;

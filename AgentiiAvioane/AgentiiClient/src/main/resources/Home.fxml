@@ -9,7 +9,7 @@
 
 <BorderPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
-            fx:controller="ro.mpp2025.Controller.HomeController"
+            fx:controller="ro.mpp2025.Gui.HomeController"
             prefHeight="600.0" prefWidth="800.0"
             style="-fx-background-color: #f0f0f0;">
 

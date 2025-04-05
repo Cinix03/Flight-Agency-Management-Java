@@ -15,6 +15,7 @@ import ro.mpp2025.Services.IAgentiiObserver;
 import ro.mpp2025.Services.IAgentiiService;
 
 import java.time.LocalDate;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
@@ -29,7 +30,7 @@ public class AgentiiServiceImpl implements IAgentiiService {
     private final AngajatRepository angajatRepository;
     private final TichetRepository tichetRepository;
     private final ZborRepository zborRepository;
-    private Map<String, IAgentiiObserver> loggedClients;
+    private Map<String, IAgentiiObserver> loggedClients = new HashMap<>();
 
     public AgentiiServiceImpl(AgentieRepository agentieRepository, AngajatRepository angajatRepository,
                               TichetRepository tichetRepository, ZborRepository zborRepository) {
@@ -56,10 +57,13 @@ public class AgentiiServiceImpl implements IAgentiiService {
         }
     }
 
-    public void login(Angajat angajat, IAgentiiObserver client) {
+    public Angajat login(Angajat angajat, IAgentiiObserver client) {
         Optional<Angajat> angajatCompare = angajatRepository.getAngajatByUsername(angajat.getUsername());
-        if(loggedClients.get(angajat.getUsername())==null && angajatCompare.isPresent() && Crypt.checkPassword(angajatCompare.get().getPassword(), angajat.getPassword())) {
-            loggedClients.put(angajat.getUsername(), client);
+        // && Crypt.checkPassword(angajatCompare.get().getPassword(), angajat.getPassword())
+        if(angajatCompare.isPresent() && loggedClients.get(angajat.getUsername())==null) {
+            loggedClients.put(angajatCompare.get().getUsername(), client);
+            logger.info(angajatCompare.get().getId() + " logged in");
+            return angajatCompare.get();
         }
         else {
             throw new RuntimeException("Angajat " + angajat.getUsername() + " non trovato");
@@ -97,6 +101,7 @@ public class AgentiiServiceImpl implements IAgentiiService {
         IAgentiiObserver localClient = loggedClients.get(angajat.getUsername());
         if(localClient == null)
             throw new RuntimeException("User" + angajat.getUsername() + " not logged in");
+        loggedClients.remove(angajat.getUsername());
     }
 
     public Integer getNumberOfTichets(Long idZbor) {

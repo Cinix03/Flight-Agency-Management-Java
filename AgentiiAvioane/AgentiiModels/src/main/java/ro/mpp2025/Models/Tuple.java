@@ -1,8 +1,9 @@
 package ro.mpp2025.Models;
 
+import java.io.Serializable;
 import java.util.Objects;
 
-public class Tuple<E1, E2> {
+public class Tuple<E1, E2> implements Serializable {
     private E1 first;
     private E2 second;
 

@@ -76,7 +76,7 @@ public class AgentiiServicesRpcProxy implements IAgentiiService {
 
 
     @Override
-    public void login(Angajat username, IAgentiiObserver client) {
+    public Angajat login(Angajat username, IAgentiiObserver client) {
         initializeConnection();
         Angajat angajat = username;
         Request req = new Request.Builder().type(RequestType.LOGIN).data(angajat).build();
@@ -84,13 +84,18 @@ public class AgentiiServicesRpcProxy implements IAgentiiService {
         Response response = readResponse();
         if(response.getType()==ResponseType.OK){
             this.client=client;
-            return;
+            Angajat aa = (Angajat)response.data();
+            logger.debug("Angajat in RPC proxy: " + aa.getId());
+            return aa;
         }
         if(response.getType()==ResponseType.ERROR){
             closeConnection();
             String err = response.data().toString();
             logger.error(err);
             throw new RuntimeException(err);
+        }
+        else{
+            throw new RuntimeException();
         }
     }
 
@@ -180,12 +185,12 @@ public class AgentiiServicesRpcProxy implements IAgentiiService {
     public void logout(Angajat angajat, IAgentiiObserver client) {
         Request request = new Request.Builder().type(RequestType.LOGOUT).data(angajat).build();
         sendRequest(request);
-        closeConnection();
         Response response = readResponse();
         if(response.getType()==ResponseType.ERROR){
             String err = response.data().toString();
             throw new RuntimeException(err);
         }
+        closeConnection();
     }
 
     private class ReaderThread implements Runnable{

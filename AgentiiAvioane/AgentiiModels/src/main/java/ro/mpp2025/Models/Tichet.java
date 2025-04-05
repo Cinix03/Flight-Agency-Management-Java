@@ -1,7 +1,9 @@
 package ro.mpp2025.Models;
 
 
-public class Tichet extends Entity<Tuple<Long, Long>> {
+import java.io.Serializable;
+
+public class Tichet extends Entity<Tuple<Long, Long>> implements Serializable {
     private Integer numar;
     private Angajat angajat;
     private Zbor zbor;

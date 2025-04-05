@@ -159,6 +159,7 @@ public class AngajatDbRepository implements AngajatRepository {
             ResultSet rs = pstmt.executeQuery();
             if (rs.next()) {
                 angajat.setId(rs.getLong("id"));
+                logger.info(angajat.getId());
                 angajat.setNume(rs.getString("nume"));
                 angajat.setPrenume(rs.getString("prenume"));
                 angajat.setUsername(rs.getString("username"));
