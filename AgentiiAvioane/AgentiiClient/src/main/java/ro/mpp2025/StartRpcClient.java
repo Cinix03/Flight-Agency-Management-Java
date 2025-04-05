@@ -7,7 +7,6 @@ import javafx.scene.Scene;
 import javafx.stage.Stage;
 import ro.mpp2025.Gui.HomeController;
 import ro.mpp2025.Gui.LoginController;
-import ro.mpp2025.Gui.MainController;
 import ro.mpp2025.Services.IAgentiiService;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
