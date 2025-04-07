@@ -21,7 +21,7 @@ public class DatabaseConnection {
     private static void setUrl(){
         Properties props=new Properties();
         try {
-            props.load(new FileReader("C:\\Users\\vasil\\IdeaProjects\\mpp-proiect-java-Cinix03\\AgentiiAvioane\\BD.config"));
+            props.load(new FileReader("BD.config"));
         } catch (IOException e) {
             System.out.println("Cannot find bd.config "+e);
         }

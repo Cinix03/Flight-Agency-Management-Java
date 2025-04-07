@@ -1637,3 +1637,473 @@ org.sqlite.SQLiteException: [SQLITE_CONSTRAINT_UNIQUE] A UNIQUE constraint faile
 05 Apr 2025 19:09:10,238 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@1479d8cd
 05 Apr 2025 19:09:11,174 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@447ae094
 05 Apr 2025 19:09:11,175 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@447ae094
+05 Apr 2025 19:13:57,300 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+05 Apr 2025 19:13:57,302 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+05 Apr 2025 19:13:57,556 INFO  ro.mpp2025.Repository.DatabaseConnection 40 getInstance - Connected to database
+05 Apr 2025 19:13:57,557 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+05 Apr 2025 19:13:57,557 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+05 Apr 2025 19:13:57,558 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+05 Apr 2025 19:13:57,558 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+05 Apr 2025 19:13:57,560 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+05 Apr 2025 19:13:57,561 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+05 Apr 2025 19:13:57,562 DEBUG ro.mpp2025.AbsConcurrentServer 12 <init> - Concurrent AbstractServer
+05 Apr 2025 19:13:57,562 INFO  ro.mpp2025.AgentiiRpcConcurrentServer 15 <init> - Chat- ChatRpcConcurrentServer
+05 Apr 2025 19:13:57,565 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+05 Apr 2025 19:14:25,078 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+05 Apr 2025 19:14:25,082 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+05 Apr 2025 19:14:25,089 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@43194af5
+05 Apr 2025 19:14:25,089 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@43194af5
+05 Apr 2025 19:14:25,093 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+05 Apr 2025 19:14:25,280 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 5 logged in
+05 Apr 2025 19:14:26,293 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+05 Apr 2025 19:14:26,293 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+05 Apr 2025 19:14:26,300 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+05 Apr 2025 19:14:27,320 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+05 Apr 2025 19:14:27,321 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+05 Apr 2025 19:14:48,979 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@58170ec9
+05 Apr 2025 19:14:48,979 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@58170ec9
+06 Apr 2025 00:37:44,096 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 00:37:44,097 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 00:37:44,439 INFO  ro.mpp2025.Repository.DatabaseConnection 40 getInstance - Connected to database
+06 Apr 2025 00:37:44,441 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 00:37:44,441 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 00:37:44,442 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 00:37:44,442 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 00:37:44,444 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 00:37:44,444 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 00:37:44,463 DEBUG ro.mpp2025.AbsConcurrentServer 12 <init> - Concurrent AbstractServer
+06 Apr 2025 00:37:44,463 INFO  ro.mpp2025.AgentiiRpcConcurrentServer 15 <init> - Chat- ChatRpcConcurrentServer
+06 Apr 2025 00:37:44,466 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 00:39:50,897 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 00:39:50,910 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 00:39:50,918 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@5a5ff6ee
+06 Apr 2025 00:39:50,919 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@5a5ff6ee
+06 Apr 2025 00:39:50,924 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 4
+06 Apr 2025 00:39:51,119 ERROR ro.mpp2025.AgentiiClientRpcWorker 87 handleRequest - Angajat george non trovato
+06 Apr 2025 00:39:51,119 ERROR ro.mpp2025.AgentiiClientRpcWorker 88 handleRequest - [Ljava.lang.StackTraceElement;@56c965f4
+06 Apr 2025 00:40:14,873 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 00:40:14,873 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 00:40:14,876 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@31999019
+06 Apr 2025 00:40:14,877 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@31999019
+06 Apr 2025 00:40:14,877 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+06 Apr 2025 00:40:15,056 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 5 logged in
+06 Apr 2025 00:40:16,059 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:40:16,059 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:40:16,071 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 00:40:17,090 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+06 Apr 2025 00:40:17,091 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+06 Apr 2025 00:40:28,369 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 00:40:28,370 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 00:40:28,376 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@2f749dc4
+06 Apr 2025 00:40:28,376 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@2f749dc4
+06 Apr 2025 00:40:28,378 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 2
+06 Apr 2025 00:40:28,551 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 2 logged in
+06 Apr 2025 00:40:29,554 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:40:29,554 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:40:29,558 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 00:40:30,564 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+06 Apr 2025 00:40:30,564 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+06 Apr 2025 00:40:55,660 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@737eb6b9
+06 Apr 2025 00:40:55,660 DEBUG ro.mpp2025.AgentiiClientRpcWorker 129 handleRequest - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@737eb6b9
+06 Apr 2025 00:41:41,046 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@43eaced9
+06 Apr 2025 00:41:41,046 DEBUG ro.mpp2025.AgentiiClientRpcWorker 141 handleRequest - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@43eaced9
+06 Apr 2025 00:41:41,053 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@4e71ceeb
+06 Apr 2025 00:41:41,053 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@15bb1263
+06 Apr 2025 00:41:41,053 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@2387c0d1
+06 Apr 2025 00:41:41,053 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@26ab5dbf
+06 Apr 2025 00:41:41,053 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@66edc917
+06 Apr 2025 00:41:41,053 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@2b08e7a3
+06 Apr 2025 00:41:41,053 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@36143b5b
+06 Apr 2025 00:41:41,054 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@4a2ede83
+06 Apr 2025 00:41:41,054 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@428303a0
+06 Apr 2025 00:41:41,054 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 119 getAll - Lista de angajați încărcată cu succes, 9 angajați găsiți
+06 Apr 2025 00:41:41,060 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:41:41,060 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:41:41,061 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 00:41:42,058 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:41:42,058 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:41:42,062 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 00:41:43,067 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@540875ac
+06 Apr 2025 00:41:43,067 DEBUG ro.mpp2025.AgentiiClientRpcWorker 129 handleRequest - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@540875ac
+06 Apr 2025 00:41:44,072 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:41:44,072 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:41:44,075 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 00:41:45,079 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@223b66fe
+06 Apr 2025 00:41:45,080 DEBUG ro.mpp2025.AgentiiClientRpcWorker 129 handleRequest - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@223b66fe
+06 Apr 2025 00:42:04,782 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@10671bd6
+06 Apr 2025 00:42:04,782 DEBUG ro.mpp2025.AgentiiClientRpcWorker 141 handleRequest - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@10671bd6
+06 Apr 2025 00:42:04,783 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@6313c6cc
+06 Apr 2025 00:42:04,783 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Models.Angajat@54aa92e9
+06 Apr 2025 00:42:04,783 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 80 findOne - Zbor gasit: ro.mpp2025.Models.Zbor@db29526
+06 Apr 2025 00:42:04,795 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@252396ed
+06 Apr 2025 00:42:04,795 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@587b0123
+06 Apr 2025 00:42:04,795 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@5846fd1f
+06 Apr 2025 00:42:04,795 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@41445894
+06 Apr 2025 00:42:04,795 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@78692aaf
+06 Apr 2025 00:42:04,795 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@781b4e98
+06 Apr 2025 00:42:04,796 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@175aea81
+06 Apr 2025 00:42:04,796 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@74398006
+06 Apr 2025 00:42:04,796 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@4534e07c
+06 Apr 2025 00:42:04,796 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 119 getAll - Lista de angajați încărcată cu succes, 9 angajați găsiți
+06 Apr 2025 00:42:04,799 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:42:04,799 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:42:04,801 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 00:42:05,798 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:42:05,798 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:42:05,802 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 00:42:06,806 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@4ef00d44
+06 Apr 2025 00:42:06,806 DEBUG ro.mpp2025.AgentiiClientRpcWorker 129 handleRequest - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@4ef00d44
+06 Apr 2025 00:42:07,808 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:42:07,808 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 00:42:07,809 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 00:42:08,812 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@4473aa77
+06 Apr 2025 00:42:08,813 DEBUG ro.mpp2025.AgentiiClientRpcWorker 129 handleRequest - Type: GET_ZBORURI_FILTRATE Data: ro.mpp2025.Models.Zbor@4473aa77
+06 Apr 2025 00:42:33,985 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 00:42:33,986 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 00:42:33,992 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@14b01eee
+06 Apr 2025 00:42:33,992 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@14b01eee
+06 Apr 2025 00:42:33,992 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 2
+06 Apr 2025 00:42:33,993 ERROR ro.mpp2025.AgentiiClientRpcWorker 87 handleRequest - Angajat gabi non trovato
+06 Apr 2025 00:42:33,993 ERROR ro.mpp2025.AgentiiClientRpcWorker 88 handleRequest - [Ljava.lang.StackTraceElement;@1a77e208
+06 Apr 2025 14:15:49,035 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 14:15:49,038 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 14:15:49,463 INFO  ro.mpp2025.Repository.DatabaseConnection 40 getInstance - Connected to database
+06 Apr 2025 14:15:49,471 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 14:15:49,471 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 14:15:49,471 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 14:15:49,471 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 14:15:49,478 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 14:15:49,478 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 14:15:49,478 DEBUG ro.mpp2025.AbsConcurrentServer 12 <init> - Concurrent AbstractServer
+06 Apr 2025 14:15:49,478 INFO  ro.mpp2025.AgentiiRpcConcurrentServer 15 <init> - Chat- ChatRpcConcurrentServer
+06 Apr 2025 14:15:49,478 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 14:16:37,631 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 14:16:37,643 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 14:16:37,662 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@7edfc78b
+06 Apr 2025 14:16:37,663 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@7edfc78b
+06 Apr 2025 14:16:37,688 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 4
+06 Apr 2025 14:16:38,381 ERROR ro.mpp2025.AgentiiClientRpcWorker 87 handleRequest - Angajat george non trovato
+06 Apr 2025 14:16:38,382 ERROR ro.mpp2025.AgentiiClientRpcWorker 88 handleRequest - [Ljava.lang.StackTraceElement;@2b7adbcc
+06 Apr 2025 14:16:42,801 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 14:16:42,802 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 14:16:42,805 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@692bcfbf
+06 Apr 2025 14:16:42,807 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@692bcfbf
+06 Apr 2025 14:16:42,808 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+06 Apr 2025 14:16:43,473 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 5 logged in
+06 Apr 2025 14:16:44,481 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:16:44,481 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:16:44,506 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 14:16:45,554 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+06 Apr 2025 14:16:45,555 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+06 Apr 2025 14:17:08,149 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 14:17:08,151 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 14:17:08,167 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@457781a2
+06 Apr 2025 14:17:08,168 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@457781a2
+06 Apr 2025 14:17:08,169 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 2
+06 Apr 2025 14:17:08,835 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 2 logged in
+06 Apr 2025 14:17:09,849 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:17:09,850 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:17:09,859 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 14:17:10,880 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+06 Apr 2025 14:17:10,880 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+06 Apr 2025 14:17:27,606 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@7ba51c87
+06 Apr 2025 14:17:27,606 DEBUG ro.mpp2025.AgentiiClientRpcWorker 141 handleRequest - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@7ba51c87
+06 Apr 2025 14:17:27,623 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@4beb732c
+06 Apr 2025 14:17:27,624 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@778f0f2d
+06 Apr 2025 14:17:27,624 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@23c2d517
+06 Apr 2025 14:17:27,625 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@3ce9eb37
+06 Apr 2025 14:17:27,626 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@2c8b8d95
+06 Apr 2025 14:17:27,626 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@2372194e
+06 Apr 2025 14:17:27,627 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@162d1a5a
+06 Apr 2025 14:17:27,628 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@65eefbfb
+06 Apr 2025 14:17:27,629 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@157935f6
+06 Apr 2025 14:17:27,629 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 119 getAll - Lista de angajați încărcată cu succes, 9 angajați găsiți
+06 Apr 2025 14:17:27,645 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:17:27,646 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:17:27,653 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 14:17:28,643 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:17:28,644 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:17:28,649 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 14:17:29,659 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:17:29,660 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:17:29,665 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 14:17:36,306 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@4a76f023
+06 Apr 2025 14:17:36,306 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@4a76f023
+06 Apr 2025 14:17:57,930 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 14:17:57,932 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 14:17:57,950 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@70ae1bd1
+06 Apr 2025 14:17:57,951 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@70ae1bd1
+06 Apr 2025 14:17:57,952 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+06 Apr 2025 14:17:57,953 ERROR ro.mpp2025.AgentiiClientRpcWorker 87 handleRequest - Angajat george2 non trovato
+06 Apr 2025 14:17:57,953 ERROR ro.mpp2025.AgentiiClientRpcWorker 88 handleRequest - [Ljava.lang.StackTraceElement;@7e69ebb4
+06 Apr 2025 14:19:15,303 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 14:19:15,304 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 14:19:15,306 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@5257b739
+06 Apr 2025 14:19:15,307 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@5257b739
+06 Apr 2025 14:19:15,308 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 2
+06 Apr 2025 14:19:15,965 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 2 logged in
+06 Apr 2025 14:19:16,970 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:19:16,971 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 14:19:16,979 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 14:19:18,001 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+06 Apr 2025 14:19:18,003 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+06 Apr 2025 14:19:20,321 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@f1ce60c
+06 Apr 2025 14:19:20,322 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@f1ce60c
+06 Apr 2025 22:07:37,957 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 22:07:37,959 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 22:07:38,189 INFO  ro.mpp2025.Repository.DatabaseConnection 40 getInstance - Connected to database
+06 Apr 2025 22:07:38,190 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 22:07:38,191 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 22:07:38,192 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 22:07:38,192 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 22:07:38,195 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+06 Apr 2025 22:07:38,195 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+06 Apr 2025 22:07:38,206 DEBUG ro.mpp2025.AbsConcurrentServer 12 <init> - Concurrent AbstractServer
+06 Apr 2025 22:07:38,207 INFO  ro.mpp2025.AgentiiRpcConcurrentServer 15 <init> - Chat- ChatRpcConcurrentServer
+06 Apr 2025 22:07:38,212 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 22:07:59,208 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 22:07:59,215 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 22:07:59,223 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@7edfc78b
+06 Apr 2025 22:07:59,223 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@7edfc78b
+06 Apr 2025 22:07:59,233 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+06 Apr 2025 22:07:59,492 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 5 logged in
+06 Apr 2025 22:08:00,499 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:00,500 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:00,516 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 22:08:01,541 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+06 Apr 2025 22:08:01,541 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+06 Apr 2025 22:08:03,264 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+06 Apr 2025 22:08:03,265 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+06 Apr 2025 22:08:03,272 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@aafc91
+06 Apr 2025 22:08:03,272 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@aafc91
+06 Apr 2025 22:08:03,273 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 2
+06 Apr 2025 22:08:03,520 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 2 logged in
+06 Apr 2025 22:08:04,522 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:04,523 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:04,528 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 22:08:05,541 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+06 Apr 2025 22:08:05,541 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+06 Apr 2025 22:08:25,905 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@717e7e5a
+06 Apr 2025 22:08:25,905 DEBUG ro.mpp2025.AgentiiClientRpcWorker 141 handleRequest - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@717e7e5a
+06 Apr 2025 22:08:25,914 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@64ede8ee
+06 Apr 2025 22:08:25,914 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@563a2954
+06 Apr 2025 22:08:25,914 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@14590d0b
+06 Apr 2025 22:08:25,914 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@7929a692
+06 Apr 2025 22:08:25,915 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@72089bc1
+06 Apr 2025 22:08:25,915 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@75ff7c5d
+06 Apr 2025 22:08:25,915 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@291216bc
+06 Apr 2025 22:08:25,915 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@1d3b283a
+06 Apr 2025 22:08:25,916 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@2b5b7ecf
+06 Apr 2025 22:08:25,916 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 119 getAll - Lista de angajați încărcată cu succes, 9 angajați găsiți
+06 Apr 2025 22:08:25,922 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:25,922 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:25,924 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 22:08:26,918 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:26,919 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:26,924 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 22:08:27,931 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:27,931 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:08:27,935 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 22:09:23,766 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@3b29a515
+06 Apr 2025 22:09:23,766 DEBUG ro.mpp2025.AgentiiClientRpcWorker 141 handleRequest - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@3b29a515
+06 Apr 2025 22:09:23,770 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@20dddf1
+06 Apr 2025 22:09:23,770 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@43184e0d
+06 Apr 2025 22:09:23,770 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@424689a0
+06 Apr 2025 22:09:23,771 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@34b18df0
+06 Apr 2025 22:09:23,771 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@58bf2cc2
+06 Apr 2025 22:09:23,772 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@595669fe
+06 Apr 2025 22:09:23,772 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@2f2bf0fd
+06 Apr 2025 22:09:23,772 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@17cd36e5
+06 Apr 2025 22:09:23,773 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@36b5c1e2
+06 Apr 2025 22:09:23,773 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 119 getAll - Lista de angajați încărcată cu succes, 9 angajați găsiți
+06 Apr 2025 22:09:23,777 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:09:23,777 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:09:23,779 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 22:09:24,776 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:09:24,776 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:09:24,779 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 22:09:25,783 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:09:25,784 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+06 Apr 2025 22:09:25,785 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+06 Apr 2025 22:09:31,482 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@37b71b4
+06 Apr 2025 22:09:31,482 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@37b71b4
+06 Apr 2025 22:09:32,494 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@61c86cb1
+06 Apr 2025 22:09:32,494 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@61c86cb1
+07 Apr 2025 14:13:15,206 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 14:13:15,206 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 14:13:15,824 INFO  ro.mpp2025.Repository.DatabaseConnection 40 getInstance - Connected to database
+07 Apr 2025 14:13:15,842 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 14:13:15,842 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 14:13:15,858 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 14:13:15,858 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 14:13:15,858 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 14:13:15,858 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 14:13:15,874 DEBUG ro.mpp2025.AbsConcurrentServer 12 <init> - Concurrent AbstractServer
+07 Apr 2025 14:13:15,874 INFO  ro.mpp2025.AgentiiRpcConcurrentServer 15 <init> - Chat- ChatRpcConcurrentServer
+07 Apr 2025 14:13:15,874 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+07 Apr 2025 14:14:14,512 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+07 Apr 2025 14:14:14,517 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+07 Apr 2025 14:14:14,529 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@5a5ff6ee
+07 Apr 2025 14:14:14,529 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@5a5ff6ee
+07 Apr 2025 14:14:14,534 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+07 Apr 2025 14:14:14,710 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 5 logged in
+07 Apr 2025 14:14:15,722 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:14:15,722 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:14:15,736 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 14:14:16,749 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+07 Apr 2025 14:14:16,750 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+07 Apr 2025 14:14:23,542 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+07 Apr 2025 14:14:23,543 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+07 Apr 2025 14:14:23,552 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@5476d69e
+07 Apr 2025 14:14:23,552 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@5476d69e
+07 Apr 2025 14:14:23,552 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+07 Apr 2025 14:14:23,552 ERROR ro.mpp2025.AgentiiClientRpcWorker 87 handleRequest - Angajat george2 non trovato
+07 Apr 2025 14:14:23,553 ERROR ro.mpp2025.AgentiiClientRpcWorker 88 handleRequest - [Ljava.lang.StackTraceElement;@5ab13260
+07 Apr 2025 14:14:40,429 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+07 Apr 2025 14:14:40,430 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+07 Apr 2025 14:14:40,431 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@12a7b70a
+07 Apr 2025 14:14:40,431 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@12a7b70a
+07 Apr 2025 14:14:40,432 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 2
+07 Apr 2025 14:14:40,599 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 2 logged in
+07 Apr 2025 14:14:41,610 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:14:41,610 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:14:41,613 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 14:14:42,630 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+07 Apr 2025 14:14:42,630 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+07 Apr 2025 14:17:37,133 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@5e9f6261
+07 Apr 2025 14:17:37,134 DEBUG ro.mpp2025.AgentiiClientRpcWorker 141 handleRequest - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@5e9f6261
+07 Apr 2025 14:17:37,135 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@21835f13
+07 Apr 2025 14:17:37,135 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 86 findOne - Angajat găsit: ro.mpp2025.Models.Angajat@1e8af329
+07 Apr 2025 14:17:37,135 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 80 findOne - Zbor gasit: ro.mpp2025.Models.Zbor@3ba316f3
+07 Apr 2025 14:17:37,147 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@71f63cdb
+07 Apr 2025 14:17:37,147 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@111b4356
+07 Apr 2025 14:17:37,147 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@202ab1d6
+07 Apr 2025 14:17:37,147 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@5fe00f86
+07 Apr 2025 14:17:37,147 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@1fb0f045
+07 Apr 2025 14:17:37,148 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@547a0116
+07 Apr 2025 14:17:37,148 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@21abbe4e
+07 Apr 2025 14:17:37,148 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@7e6809c2
+07 Apr 2025 14:17:37,149 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@66c2fc92
+07 Apr 2025 14:17:37,149 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 119 getAll - Lista de angajați încărcată cu succes, 9 angajați găsiți
+07 Apr 2025 14:17:37,154 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:17:37,154 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:17:37,155 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 14:17:38,164 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:17:38,165 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:17:38,171 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 14:17:39,178 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:17:39,178 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 14:17:39,185 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 14:20:16,640 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@30b515ce
+07 Apr 2025 14:20:16,641 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@30b515ce
+07 Apr 2025 14:20:27,292 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+07 Apr 2025 14:20:27,293 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+07 Apr 2025 14:20:27,302 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@241d7547
+07 Apr 2025 14:20:27,304 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@241d7547
+07 Apr 2025 14:20:27,304 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+07 Apr 2025 14:20:27,304 ERROR ro.mpp2025.AgentiiClientRpcWorker 87 handleRequest - Angajat george2 non trovato
+07 Apr 2025 14:20:27,305 ERROR ro.mpp2025.AgentiiClientRpcWorker 88 handleRequest - [Ljava.lang.StackTraceElement;@2ada8fb4
+07 Apr 2025 16:29:42,648 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:29:42,651 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 16:29:43,069 INFO  ro.mpp2025.Repository.DatabaseConnection 40 getInstance - Connected to database
+07 Apr 2025 16:29:43,070 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:29:43,070 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 16:29:43,072 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:29:43,072 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 16:29:43,077 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:29:43,077 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 16:29:43,079 DEBUG ro.mpp2025.AbsConcurrentServer 12 <init> - Concurrent AbstractServer
+07 Apr 2025 16:29:43,080 INFO  ro.mpp2025.AgentiiRpcConcurrentServer 15 <init> - Chat- ChatRpcConcurrentServer
+07 Apr 2025 16:29:43,086 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+07 Apr 2025 16:30:09,731 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+07 Apr 2025 16:30:09,741 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+07 Apr 2025 16:30:09,759 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@43194af5
+07 Apr 2025 16:30:09,760 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@43194af5
+07 Apr 2025 16:30:09,779 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+07 Apr 2025 16:30:10,471 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 5 logged in
+07 Apr 2025 16:30:11,485 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:11,486 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:11,531 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 16:30:12,571 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+07 Apr 2025 16:30:12,571 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+07 Apr 2025 16:30:22,039 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+07 Apr 2025 16:30:22,044 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+07 Apr 2025 16:30:22,073 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@228b5316
+07 Apr 2025 16:30:22,074 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@228b5316
+07 Apr 2025 16:30:22,075 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 5
+07 Apr 2025 16:30:22,076 ERROR ro.mpp2025.AgentiiClientRpcWorker 87 handleRequest - Angajat george2 non trovato
+07 Apr 2025 16:30:22,076 ERROR ro.mpp2025.AgentiiClientRpcWorker 88 handleRequest - [Ljava.lang.StackTraceElement;@2c4ca937
+07 Apr 2025 16:30:29,710 INFO  ro.mpp2025.AbstractServer 25 start - Client connected ...
+07 Apr 2025 16:30:29,711 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
+07 Apr 2025 16:30:29,713 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGIN Data: ro.mpp2025.Models.Angajat@3c48d0c6
+07 Apr 2025 16:30:29,715 DEBUG ro.mpp2025.AgentiiClientRpcWorker 80 handleRequest - Type: LOGIN Data: ro.mpp2025.Models.Angajat@3c48d0c6
+07 Apr 2025 16:30:29,716 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 162 getAngajatByUsername - 2
+07 Apr 2025 16:30:30,379 INFO  ro.mpp2025.Server.AgentiiServiceImpl 64 login - 2 logged in
+07 Apr 2025 16:30:31,393 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:31,394 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:31,403 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 16:30:32,432 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_DESTINATII Data: null
+07 Apr 2025 16:30:32,433 DEBUG ro.mpp2025.AgentiiClientRpcWorker 153 handleRequest - Type: GET_DESTINATII Data: null
+07 Apr 2025 16:30:56,021 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@12235fa5
+07 Apr 2025 16:30:56,022 DEBUG ro.mpp2025.AgentiiClientRpcWorker 141 handleRequest - Type: BUY_TICHET Data: ro.mpp2025.Models.Tichet@12235fa5
+07 Apr 2025 16:30:56,045 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@4c4818f7
+07 Apr 2025 16:30:56,047 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@143af5b4
+07 Apr 2025 16:30:56,047 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@7d83e10d
+07 Apr 2025 16:30:56,048 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@17536bde
+07 Apr 2025 16:30:56,049 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@1bd05663
+07 Apr 2025 16:30:56,049 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@588487f8
+07 Apr 2025 16:30:56,049 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@3a6d8e6c
+07 Apr 2025 16:30:56,050 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@366c1f64
+07 Apr 2025 16:30:56,050 INFO  ro.mpp2025.Repository.ActualRepos.AgentieDbRepository 71 findOne - Agentie găsită: ro.mpp2025.Models.Agentie@2f163484
+07 Apr 2025 16:30:56,051 INFO  ro.mpp2025.Repository.ActualRepos.AngajatDbRepository 119 getAll - Lista de angajați încărcată cu succes, 9 angajați găsiți
+07 Apr 2025 16:30:56,063 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:56,063 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:56,069 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 16:30:57,061 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:57,062 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:57,068 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 16:30:58,084 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:58,086 DEBUG ro.mpp2025.AgentiiClientRpcWorker 118 handleRequest - Type: GET_ZBORURI Data: null
+07 Apr 2025 16:30:58,092 INFO  ro.mpp2025.Repository.ActualRepos.ZborDbRepository 226 findAllFlightsAvailable - Lista de zboruri incarcata cu succes, 38 zboruri gasite
+07 Apr 2025 16:31:04,976 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@5853e805
+07 Apr 2025 16:31:04,978 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@5853e805
+07 Apr 2025 16:31:24,670 DEBUG ro.mpp2025.AgentiiClientRpcWorker 50 run - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@4d7526eb
+07 Apr 2025 16:31:24,671 DEBUG ro.mpp2025.AgentiiClientRpcWorker 105 handleRequest - Type: LOGOUT Data: ro.mpp2025.Models.Angajat@4d7526eb
+07 Apr 2025 16:34:28,486 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:34:28,486 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - null
+07 Apr 2025 16:34:28,494 ERROR ro.mpp2025.Repository.DatabaseConnection 42 getInstance - Eroare in DbConnection 
+java.sql.SQLException: The url cannot be null
+	at java.sql.DriverManager.getConnection(DriverManager.java:665) ~[java.sql:?]
+	at java.sql.DriverManager.getConnection(DriverManager.java:253) ~[java.sql:?]
+	at ro.mpp2025.Repository.DatabaseConnection.getInstance(DatabaseConnection.java:39) [AgentiiPersistance-1.0-SNAPSHOT.jar:?]
+	at ro.mpp2025.Repository.CommonUtils.getConnection(CommonUtils.java:7) [AgentiiPersistance-1.0-SNAPSHOT.jar:?]
+	at ro.mpp2025.Repository.ActualRepos.AgentieDbRepository.<init>(AgentieDbRepository.java:19) [AgentiiPersistance-1.0-SNAPSHOT.jar:?]
+	at ro.mpp2025.StartRpcServer.main(StartRpcServer.java:23) [main/:?]
+07 Apr 2025 16:35:03,345 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:35:03,345 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:BD\Zboruri.sqlite
+07 Apr 2025 16:35:03,371 ERROR ro.mpp2025.Repository.DatabaseConnection 42 getInstance - Eroare in DbConnection 
+java.sql.SQLException: path to 'BD\Zboruri.sqlite': 'C:\Users\vasil\IdeaProjects\mpp-proiect-java-Cinix03\BD' does not exist
+	at org.sqlite.SQLiteConnection.open(SQLiteConnection.java:261) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.SQLiteConnection.<init>(SQLiteConnection.java:67) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.jdbc3.JDBC3Connection.<init>(JDBC3Connection.java:28) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.jdbc4.JDBC4Connection.<init>(JDBC4Connection.java:19) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.JDBC.createConnection(JDBC.java:106) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at org.sqlite.JDBC.connect(JDBC.java:79) ~[sqlite-jdbc-3.49.1.0.jar:?]
+	at java.sql.DriverManager.getConnection(DriverManager.java:682) ~[java.sql:?]
+	at java.sql.DriverManager.getConnection(DriverManager.java:253) ~[java.sql:?]
+	at ro.mpp2025.Repository.DatabaseConnection.getInstance(DatabaseConnection.java:39) [AgentiiPersistance-1.0-SNAPSHOT.jar:?]
+	at ro.mpp2025.Repository.CommonUtils.getConnection(CommonUtils.java:7) [AgentiiPersistance-1.0-SNAPSHOT.jar:?]
+	at ro.mpp2025.Repository.ActualRepos.AgentieDbRepository.<init>(AgentieDbRepository.java:19) [AgentiiPersistance-1.0-SNAPSHOT.jar:?]
+	at ro.mpp2025.StartRpcServer.main(StartRpcServer.java:23) [main/:?]
+07 Apr 2025 16:36:22,190 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:36:22,199 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 16:36:22,605 INFO  ro.mpp2025.Repository.DatabaseConnection 40 getInstance - Connected to database
+07 Apr 2025 16:36:22,605 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:36:22,605 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 16:36:22,613 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:36:22,613 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 16:36:22,613 INFO  ro.mpp2025.Repository.DatabaseConnection 33 getInstance - Connecting to database...
+07 Apr 2025 16:36:22,613 INFO  ro.mpp2025.Repository.DatabaseConnection 34 getInstance - jdbc:sqlite:AgentiiAvioane\BD\Zboruri.sqlite
+07 Apr 2025 16:36:22,613 DEBUG ro.mpp2025.AbsConcurrentServer 12 <init> - Concurrent AbstractServer
+07 Apr 2025 16:36:22,613 INFO  ro.mpp2025.AgentiiRpcConcurrentServer 15 <init> - Chat- ChatRpcConcurrentServer
+07 Apr 2025 16:36:22,622 INFO  ro.mpp2025.AbstractServer 23 start - Waiting for clients ...
