@@ -2,7 +2,7 @@ package ro.mpp2025.Models;
 
 public class Agentie extends Entity<Long> {
     private String nume;
-
+    //nu cred ca o folosesc
     public Agentie(Long id, String nume) {
         this.setId(id);
         this.nume = nume;
