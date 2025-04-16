@@ -1,5 +1,6 @@
 package ro.mpp2025.Models;
 
+//schimba rolul clasei
 public class Agentie extends Entity<Long> {
     private String nume;
     //nu cred ca o folosesc
