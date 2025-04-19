@@ -5,7 +5,7 @@ import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Services.IAgentiiService;
 
 import java.net.Socket;
-
+//modificat protocol de transfer
 public class AgentiiRpcConcurrentServer extends AbsConcurrentServer {
     private IAgentiiService agentiiServer;
     private static Logger logger = LogManager.getLogger(AgentiiRpcConcurrentServer.class);
