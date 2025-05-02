@@ -5,6 +5,7 @@ import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Models.Agentie;
 import ro.mpp2025.Models.Angajat;
 import ro.mpp2025.Repository.CommonUtils;
+import ro.mpp2025.Repository.Interfaces.AgentieRepository;
 import ro.mpp2025.Repository.Interfaces.AngajatRepository;
 
 import java.sql.*;
@@ -16,9 +17,9 @@ public class AngajatDbRepository implements AngajatRepository {
     private static final Logger logger = LogManager.getLogger(AngajatDbRepository.class);
 
     private final Connection connection;
-    private final AgentieDbRepository agentieRepo;
+    private final AgentieRepository agentieRepo;
 
-    public AngajatDbRepository(AgentieDbRepository agentieRepo) {
+    public AngajatDbRepository(AgentieRepository agentieRepo) {
         this.connection = CommonUtils.getConnection(); // Singleton connection
         this.agentieRepo = agentieRepo;
     }

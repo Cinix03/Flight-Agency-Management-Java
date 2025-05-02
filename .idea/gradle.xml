@@ -15,6 +15,7 @@
             <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiPersistance" />
             <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiServer" />
             <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiServices" />
+            <option value="$PROJECT_DIR$/AgentiiAvioane/AgentiiThrift" />
           </set>
         </option>
       </GradleProjectSettings>

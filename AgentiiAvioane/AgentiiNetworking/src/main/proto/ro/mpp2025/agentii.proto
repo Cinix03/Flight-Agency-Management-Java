@@ -1,0 +1,36 @@
+syntax = "proto3";
+option java_multiple_files = true;
+option java_package = "ro.mpp2025";
+option java_outer_classname = "AgentiiProto";
+
+package ro.mpp2025;
+import "google/protobuf/timestamp.proto";
+
+message Agentie     { int64 id=1; string nume=2; }
+message Angajat     { int64 id=1; Agentie agentie=2; string username=3; string password=4; string nume=5; string prenume=6; }
+message Tichet      { TicketId id=1; int32 numar=2; Angajat angajat=3; Zbor zbor=4; }
+message TicketId    { int64 angajat_id=1; int64 zbor_id=2; }
+message Zbor        { int64 id=1; string destinatia=2; google.protobuf.Timestamp dataSiOraPlecarii=3; string aeroport=4; int32 numarLocuriDisponibile=5; double pret=6; }
+message AngajatId   { int64 id=1; }
+message DateDestReq { google.protobuf.Timestamp date=1; string destinatie=2; }
+message StringList  { repeated string values = 1; }
+message ZborList    { repeated Zbor zboruri = 1; }
+message Empty       { }
+message TichetNotification { Tichet tichet = 1; }
+
+service AgentiiService {
+  // deja ai
+  rpc AddAngajat               (Angajat)     returns (Empty);
+  rpc GetAngajatById           (AngajatId)   returns (Angajat);
+  rpc ListZboruri              (Empty)       returns (ZborList);
+  rpc BookTichet               (Tichet)      returns (Empty);
+
+  // plus cele noi din interfaţă
+  rpc Login                    (Angajat)     returns (Angajat);
+  rpc Logout                   (Angajat)     returns (Empty);
+  rpc GetZboruriDataSiDestinatie(DateDestReq) returns (ZborList);
+  rpc GetDestinatii            (Empty)       returns (StringList);
+  rpc GetZboruriAvailable      (Empty)       returns (ZborList);
+  rpc SubscribeTichete(AngajatId) returns (stream TichetNotification);
+
+}

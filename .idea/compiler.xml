@@ -21,6 +21,8 @@
       <module name="AgentiiAvioane.AgentiiServices" target="23" />
       <module name="AgentiiAvioane.AgentiiServices.main" target="23" />
       <module name="AgentiiAvioane.AgentiiServices.test" target="23" />
+      <module name="AgentiiAvioane.AgentiiThrift.main" target="23" />
+      <module name="AgentiiAvioane.AgentiiThrift.test" target="23" />
       <module name="AgentiiAvioane.main" target="23" />
       <module name="AgentiiAvioane.test" target="23" />
       <module name="AgentiiAvioane.TransportClient.main" target="23" />

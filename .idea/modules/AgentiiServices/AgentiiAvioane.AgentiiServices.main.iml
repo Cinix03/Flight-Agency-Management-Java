@@ -16,6 +16,14 @@
     <orderEntry type="library" scope="RUNTIME" name="Gradle: org.openjfx:javafx-fxml:23" level="project" />
     <orderEntry type="library" scope="RUNTIME" name="Gradle: org.openjfx:javafx-controls:23.0.2" level="project" />
     <orderEntry type="library" scope="RUNTIME" name="Gradle: org.openjfx:javafx-base:23.0.2" level="project" />
+    <orderEntry type="library" scope="RUNTIME" name="Gradle: org.apache.thrift:libthrift:0.21.0" level="project" />
     <orderEntry type="library" scope="RUNTIME" name="Gradle: org.openjfx:javafx-graphics:23.0.2" level="project" />
+    <orderEntry type="library" scope="RUNTIME" name="Gradle: org.apache.httpcomponents.client5:httpclient5:5.2.1" level="project" />
+    <orderEntry type="library" scope="RUNTIME" name="Gradle: org.slf4j:slf4j-api:1.7.36" level="project" />
+    <orderEntry type="library" scope="RUNTIME" name="Gradle: org.apache.httpcomponents.core5:httpcore5:5.2" level="project" />
+    <orderEntry type="library" scope="RUNTIME" name="Gradle: jakarta.servlet:jakarta.servlet-api:5.0.0" level="project" />
+    <orderEntry type="library" scope="RUNTIME" name="Gradle: jakarta.annotation:jakarta.annotation-api:2.1.1" level="project" />
+    <orderEntry type="library" scope="RUNTIME" name="Gradle: org.apache.commons:commons-lang3:3.12.0" level="project" />
+    <orderEntry type="library" scope="RUNTIME" name="Gradle: org.apache.httpcomponents.core5:httpcore5-h2:5.2" level="project" />
   </component>
 </module>

@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: org.apache.thrift:libthrift:0.21.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.apache.thrift" artifactId="libthrift" version="0.21.0" baseVersion="0.21.0" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.thrift/libthrift/0.21.0/5497a90b56d1c637305f884a41f4109e4326c4c4/libthrift-0.21.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
