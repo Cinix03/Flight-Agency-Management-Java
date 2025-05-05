@@ -10,12 +10,14 @@ import java.time.LocalDateTime;
 import java.time.ZoneId;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.CopyOnWriteArrayList;
 
 public class AgentiiGrpcAdapter extends AgentiiServiceGrpc.AgentiiServiceImplBase {
     private final IAgentiiService svc;
     private final Map<Long, List<StreamObserver<TichetNotification>>> watchers = new ConcurrentHashMap<>();
+    private final Set<Long> loggedUsers = ConcurrentHashMap.newKeySet();
 
     public AgentiiGrpcAdapter(IAgentiiService svc) {
         this.svc = svc;
@@ -63,39 +65,45 @@ public class AgentiiGrpcAdapter extends AgentiiServiceGrpc.AgentiiServiceImplBas
 
     @Override
     public void login(Angajat req, StreamObserver<Angajat> resp) {
-        ro.mpp2025.Models.Angajat domain;
         try {
-            // încercăm autentificarea
-            domain = svc.login(toDomain(req), null);
+            // încercăm autentificarea și obținem modelul
+            ro.mpp2025.Models.Angajat domain = svc.login(toDomain(req), null);
+            Long userId = domain.getId();
+            // Verificăm și adăugăm în set-ul celor conectați (add returnează false dacă deja există)
+            if (!loggedUsers.add(userId)) {
+                throw new RuntimeException("Angajatul este deja conectat");
+            }
+
+            // construim răspunsul fără parolă
+            Angajat.Builder builder = Angajat.newBuilder()
+                    .setId(domain.getId())
+                    .setUsername(domain.getUsername())
+                    .setPassword("")
+                    .setNume(domain.getNume())
+                    .setPrenume(domain.getPrenume());
+            if (domain.getAgentie() != null) {
+                builder.setAgentie(toProto(domain.getAgentie()));
+            }
+
+            resp.onNext(builder.build());
+            resp.onCompleted();
         } catch (RuntimeException ex) {
-            // dacă serviciul aruncă, trimitem un status gRPC
-            Status st = Status.NOT_FOUND
+            Status st = Status.ALREADY_EXISTS
                     .withDescription(ex.getMessage())
                     .withCause(ex);
             resp.onError(st.asRuntimeException());
-            return;
         }
-
-        // dacă am ajuns aici, autentificarea a reușit
-        Angajat.Builder builder = Angajat.newBuilder()
-                .setId(domain.getId())
-                .setUsername(domain.getUsername())
-                .setPassword("")  // nu retrimitem parola
-                .setNume(domain.getNume())
-                .setPrenume(domain.getPrenume());
-        if (domain.getAgentie() != null) {
-            builder.setAgentie(toProto(domain.getAgentie()));
-        }
-
-        resp.onNext(builder.build());
-        resp.onCompleted();
     }
-
 
     @Override
     public void logout(Angajat req, StreamObserver<Empty> resp) {
         ro.mpp2025.Models.Angajat domain = toDomain(req);
         svc.logout(domain, null);
+        // Eliminăm utilizatorul din set-ul celor conectați
+        loggedUsers.remove(domain.getId());
+        // Eliminăm și subscrierile dacă există
+        watchers.remove(domain.getId());
+
         resp.onNext(Empty.newBuilder().build());
         resp.onCompleted();
     }
@@ -127,7 +135,6 @@ public class AgentiiGrpcAdapter extends AgentiiServiceGrpc.AgentiiServiceImplBas
         listZboruri(req, resp);
     }
 
-
     private void notifySubscribers(Tichet tichet) {
         TichetNotification note = TichetNotification.newBuilder().setTichet(tichet).build();
         for (List<StreamObserver<TichetNotification>> observers : watchers.values()) {
@@ -141,16 +148,14 @@ public class AgentiiGrpcAdapter extends AgentiiServiceGrpc.AgentiiServiceImplBas
         }
     }
 
-
+    // Metode de conversie între protos și domain
     private ro.mpp2025.Models.Agentie toDomain(Agentie p) {
         return new ro.mpp2025.Models.Agentie(p.getId(), p.getNume());
     }
-
     private Agentie toProto(ro.mpp2025.Models.Agentie d) {
         if (d == null) return Agentie.newBuilder().build();
         return Agentie.newBuilder().setId(d.getId()).setNume(d.getNume()).build();
     }
-
     private ro.mpp2025.Models.Angajat toDomain(Angajat p) {
         return new ro.mpp2025.Models.Angajat(
                 p.getId(),
@@ -161,7 +166,6 @@ public class AgentiiGrpcAdapter extends AgentiiServiceGrpc.AgentiiServiceImplBas
                 p.getPassword()
         );
     }
-
     private Angajat toProto(ro.mpp2025.Models.Angajat d) {
         return Angajat.newBuilder()
                 .setId(d.getId())
@@ -172,7 +176,6 @@ public class AgentiiGrpcAdapter extends AgentiiServiceGrpc.AgentiiServiceImplBas
                 .setPassword(d.getPassword())
                 .build();
     }
-
     private ro.mpp2025.Models.Zbor toDomain(Zbor p) {
         Instant inst = Instant.ofEpochSecond(p.getDataSiOraPlecarii().getSeconds(), p.getDataSiOraPlecarii().getNanos());
         return new ro.mpp2025.Models.Zbor(
@@ -184,7 +187,6 @@ public class AgentiiGrpcAdapter extends AgentiiServiceGrpc.AgentiiServiceImplBas
                 p.getPret()
         );
     }
-
     private Zbor toProto(ro.mpp2025.Models.Zbor d) {
         Timestamp ts = Timestamp.newBuilder()
                 .setSeconds(d.getDataSiOraPlecarii().atZone(ZoneId.systemDefault()).toEpochSecond())
@@ -199,13 +201,11 @@ public class AgentiiGrpcAdapter extends AgentiiServiceGrpc.AgentiiServiceImplBas
                 .setPret(d.getPret())
                 .build();
     }
-
     private ro.mpp2025.Models.Tichet toDomain(Tichet p) {
         var a = toDomain(p.getAngajat());
         var z = toDomain(p.getZbor());
         return new ro.mpp2025.Models.Tichet(a, z, p.getNumar());
     }
-
     private Tichet toProto(ro.mpp2025.Models.Tichet d) {
         TicketId id = TicketId.newBuilder()
                 .setAngajatId(d.getAngajat().getId())
