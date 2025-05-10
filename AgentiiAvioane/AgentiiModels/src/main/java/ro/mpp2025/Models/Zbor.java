@@ -4,7 +4,8 @@ import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
-public class Zbor extends Entity<Long> implements Serializable {
+public class Zbor implements Serializable, Entity<Long> {
+    private Long id;
     private String destinatia;
     private LocalDateTime dataSiOraPlecarii;
     private String aeroport;
@@ -12,7 +13,7 @@ public class Zbor extends Entity<Long> implements Serializable {
     private double pret;
 
     public Zbor(Long id, String destinatia, LocalDateTime dataSiOraPlecarii, String aeroport, Integer numarLocuriDisponibile, double pret) {
-        super.setId(id);
+        setId(id);
         this.destinatia = destinatia;
         this.dataSiOraPlecarii = dataSiOraPlecarii;
         this.aeroport = aeroport;
@@ -52,5 +53,15 @@ public class Zbor extends Entity<Long> implements Serializable {
     }
     public void setPret(double pret) {
         this.pret = pret;
+    }
+
+    @Override
+    public void setId(Long aLong) {
+        id = aLong;
+    }
+
+    @Override
+    public Long getId() {
+        return id;
     }
 }
