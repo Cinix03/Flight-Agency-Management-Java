@@ -28,7 +28,8 @@ public class HibernateUtils {
             // *** AICI înregistrezi entitățile ***
             configuration
                     .addAnnotatedClass(ro.mpp2025.Models.Agentie.class)
-                    .addAnnotatedClass(ro.mpp2025.Models.Angajat.class);
+                    .addAnnotatedClass(ro.mpp2025.Models.Angajat.class)
+                    .addAnnotatedClass(ro.mpp2025.Models.Zbor.class);
 
             StandardServiceRegistry registry = new StandardServiceRegistryBuilder()
                     .applySettings(configuration.getProperties())

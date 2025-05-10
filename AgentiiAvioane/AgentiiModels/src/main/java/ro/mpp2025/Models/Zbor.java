@@ -3,13 +3,24 @@ package ro.mpp2025.Models;
 import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import jakarta.persistence.*;
 
+
+@jakarta.persistence.Entity
+@Table(name = "Zboruri")
 public class Zbor implements Serializable, Entity<Long> {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    @Column(nullable = false)
     private String destinatia;
+    @Column(name = "data_si_ora_plecarii", nullable = false)
     private LocalDateTime dataSiOraPlecarii;
+    @Column(nullable = false)
     private String aeroport;
+    @Column(nullable = false, name="numar_locuri_disponibile")
     private Integer numarLocuriDisponibile;
+    @Column(nullable = false)
     private double pret;
 
     public Zbor(Long id, String destinatia, LocalDateTime dataSiOraPlecarii, String aeroport, Integer numarLocuriDisponibile, double pret) {
@@ -24,6 +35,11 @@ public class Zbor implements Serializable, Entity<Long> {
         this.destinatia = destinatia;
         this.dataSiOraPlecarii = dataSiOra.atStartOfDay();
     }
+
+    public Zbor() {
+
+    }
+
     public String getDestinatia() {
         return destinatia;
     }

@@ -19,7 +19,7 @@ public class StartRpcServer {
     public static void main(String[] args) {
         AgentieDbRepository agentieRepo = new AgentieDbRepository();
         AngajatRepository angajatRepo = new AngajatHibernateRepository();
-        ZborRepository zborRepo = new ZborDbRepository();
+        ZborRepository zborRepo = new ZborHibernateRepository();
         TichetRepository tichetRepo = new TichetDbRepository(angajatRepo, zborRepo);
         IAgentiiService agentiiServiceImpl = new AgentiiServiceImpl(agentieRepo, angajatRepo, tichetRepo, zborRepo);
 
