@@ -2,16 +2,17 @@ package ro.mpp2025;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
+import ro.mpp2025.Models.Angajat;
 import ro.mpp2025.Models.Tichet;
+import ro.mpp2025.Models.Zbor;
 import ro.mpp2025.Services.IAgentiiService;
 
 @RestController
 @RequestMapping("/api/tichete")
+@CrossOrigin(origins="*")
 public class TichetController {
     private final IAgentiiService agentiiService;
 
@@ -19,9 +20,15 @@ public class TichetController {
     public TichetController(IAgentiiService agentiiService) {
         this.agentiiService = agentiiService;
     }
-    @PostMapping
-    public ResponseEntity<Void> tichete(@RequestBody Tichet tichet) {
+    @PostMapping(consumes = MediaType.APPLICATION_JSON_VALUE,
+            produces = MediaType.APPLICATION_JSON_VALUE)
+    public ResponseEntity<Void> tichete(@RequestBody TichetRequest req) {
         try{
+            Angajat ang = new Angajat();
+            ang.setId(req.getIdAngajat());
+            Zbor zbor = new Zbor();
+            zbor.setId(req.getIdZbor());
+            Tichet tichet = new Tichet(ang, zbor, req.getNumarLocuri());
             agentiiService.addTichet(tichet);
             return ResponseEntity.status(HttpStatus.CREATED).build();
         }catch (Exception e) {
