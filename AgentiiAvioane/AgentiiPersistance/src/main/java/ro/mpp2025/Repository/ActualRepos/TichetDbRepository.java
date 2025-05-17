@@ -2,6 +2,8 @@ package ro.mpp2025.Repository.ActualRepos;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.hibernate.annotations.DialectOverride;
+import org.springframework.stereotype.Repository;
 import ro.mpp2025.Models.Angajat;
 import ro.mpp2025.Models.Tichet;
 import ro.mpp2025.Models.Tuple;
@@ -16,6 +18,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
+@Repository
 public class TichetDbRepository implements TichetRepository {
     private static final Logger logger = LogManager.getLogger();
 

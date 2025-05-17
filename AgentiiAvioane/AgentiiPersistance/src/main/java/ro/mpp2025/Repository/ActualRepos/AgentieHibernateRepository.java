@@ -1,5 +1,6 @@
 package ro.mpp2025.Repository.ActualRepos;
 import org.hibernate.Session;
+import org.springframework.stereotype.Repository;
 import ro.mpp2025.Models.Agentie;
 import ro.mpp2025.Repository.HibernateUtils;
 import ro.mpp2025.Repository.Interfaces.AgentieRepository;
@@ -7,6 +8,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.function.Function;
 
+@Repository
 public class AgentieHibernateRepository implements AgentieRepository {
     @Override
     public Optional<Agentie> save(Agentie entity) {

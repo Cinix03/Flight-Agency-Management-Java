@@ -2,6 +2,7 @@ package ro.mpp2025.Server;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.springframework.stereotype.Service;
 import ro.mpp2025.Models.Agentie;
 import ro.mpp2025.Models.Angajat;
 import ro.mpp2025.Models.Tichet;
@@ -23,6 +24,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 
+@Service
 public class AgentiiServiceImpl implements IAgentiiService {
     private static final Logger logger = LogManager.getLogger(AgentiiServiceImpl.class);
 

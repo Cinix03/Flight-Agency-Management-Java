@@ -3,6 +3,7 @@ package ro.mpp2025.Repository.ActualRepos;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.hibernate.Session;
+import org.springframework.stereotype.Repository;
 import ro.mpp2025.Models.Zbor;
 import ro.mpp2025.Repository.HibernateUtils;
 import ro.mpp2025.Repository.Interfaces.ZborRepository;
@@ -15,6 +16,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.function.Function;
 
+@Repository
 public class ZborHibernateRepository implements ZborRepository {
     private static final Logger logger = LogManager.getLogger(ZborHibernateRepository.class);
 
