@@ -32,10 +32,10 @@ public class ZborController {
 
     @GetMapping("/filtrate")
     public ResponseEntity<List<Zbor>> getZboruriFiltrate(@RequestParam String data,
-                                                         @RequestParam String destinatie){
+                                                         @RequestParam String destinatia){
         try{
             LocalDate localDate = LocalDate.parse(data);
-            List<Zbor> zboruri = agentiiService.getZboruriDataSiDestinatie(localDate, destinatie);
+            List<Zbor> zboruri = agentiiService.getZboruriDataSiDestinatie(localDate, destinatia);
             return ResponseEntity.ok(zboruri);
         }catch (Exception e) {
             return ResponseEntity.status(HttpStatus.BAD_REQUEST).build();
