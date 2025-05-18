@@ -1,0 +1,44 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.0.13'
+}
+
+group = 'ro.mpp2025'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation project(':AgentiiModels')
+    implementation project(':AgentiiServices')
+    implementation project(':AgentiiNetworking')
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+
+    implementation 'org.xerial:sqlite-jdbc:3.49.1.0'
+
+    implementation 'org.apache.logging.log4j:log4j-core:2.20.0'  // Replace with the latest version
+    implementation 'org.apache.logging.log4j:log4j-api:2.20.0'   // Replace with the latest version
+
+    // https://mvnrepository.com/artifact/org.openjfx/javafx-base
+    implementation 'org.openjfx:javafx-base:23.0.2'
+    // https://mvnrepository.com/artifact/org.openjfx/javafx-controls
+    implementation 'org.openjfx:javafx-controls:23.0.2'
+    // https://mvnrepository.com/artifact/org.openjfx/javafx-fxml
+    implementation 'org.openjfx:javafx-fxml:23'
+
+    implementation 'org.mindrot:jbcrypt:0.4' // Verifică cea mai recentă versiune pe Maven Central}
+}
+javafx {
+    version = "21" // Versiunea JavaFX
+    modules = ['javafx.controls', 'javafx.fxml'] // Modulele necesare
+}
+application {
+    mainClass = 'ro.mpp2025.StartRpcClient'
+}
+test {
+    useJUnitPlatform()
+}

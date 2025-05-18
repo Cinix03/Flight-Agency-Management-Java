@@ -1,0 +1,53 @@
+plugins {
+    // modul de librărie Java (fără fat‑jar, fără main class)
+    id 'java'
+
+    // ca să poţi folosi starters Spring fără să specifici fiecare versiune
+    id 'io.spring.dependency-management' version '1.1.2'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+group = 'ro.mpp2025'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    // dacă mai ai nevoie de dialecte Hibernate
+    maven { url 'https://repo.hibernate.org/repository/releases/' }
+}
+
+// importă BOM‑ul Spring Boot (acelaşi pe care îl foloseşti în modulul web)
+dependencyManagement {
+    imports {
+        mavenBom "org.springframework.boot:spring-boot-dependencies:3.2.2"
+    }
+}
+
+dependencies {
+    // foloseşti Spring Data JPA (conţine Hibernate + JPA API)
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.xerial:sqlite-jdbc:3.49.1.0'
+
+    // driver JDBC SQLite
+    runtimeOnly 'org.xerial:sqlite-jdbc:3.41.2.2'
+
+    // entităţile tale @Entity din AgentiiModels
+    implementation project(':AgentiiModels')
+
+    // pentru generarea metamodelului JPA (optional)
+    annotationProcessor 'org.hibernate:hibernate-jpamodelgen:6.4.4.Final'
+
+    // dacă foloseşti @ConfigurationProperties
+    annotationProcessor 'org.springframework.boot:spring-boot-configuration-processor'
+
+    // teste cu JUnit + Spring Test
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}
+
+test {
+    useJUnitPlatform()
+}
