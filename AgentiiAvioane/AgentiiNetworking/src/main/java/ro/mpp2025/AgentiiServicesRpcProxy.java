@@ -100,6 +100,11 @@ public class AgentiiServicesRpcProxy implements IAgentiiService {
     }
 
     @Override
+    public Angajat getAngajatByUsername(String username) {
+        return null;
+    }
+
+    @Override
     public void register(Angajat username) {
         initializeConnection();
         Angajat angajat = username;

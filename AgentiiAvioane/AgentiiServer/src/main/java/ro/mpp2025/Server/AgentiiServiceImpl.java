@@ -72,10 +72,16 @@ public class AgentiiServiceImpl implements IAgentiiService {
     }
 
     @Override
+    public Angajat getAngajatByUsername(String username) {
+        return angajatRepository.getAngajatByUsername(username).orElse(null);
+    }
+
+    @Override
     public void register(Angajat username) {
         if(angajatRepository.getAngajatByUsername(username.getUsername()).isPresent()) {
             throw new RuntimeException("Angajat " + username.getUsername() + " already exists");
         }
+        username.setPassword(Crypt.encrypt(username.getPassword()));
         angajatRepository.save(username);
     }
 

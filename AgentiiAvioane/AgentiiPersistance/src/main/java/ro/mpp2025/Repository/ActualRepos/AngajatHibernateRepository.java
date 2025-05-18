@@ -2,6 +2,7 @@ package ro.mpp2025.Repository.ActualRepos;
 
 import org.hibernate.Session;
 import org.springframework.stereotype.Repository;
+import ro.mpp2025.Models.Agentie;
 import ro.mpp2025.Models.Angajat;
 import ro.mpp2025.Repository.HibernateUtils;
 import ro.mpp2025.Repository.Interfaces.AngajatRepository;
@@ -15,6 +16,7 @@ public class AngajatHibernateRepository implements AngajatRepository {
     @Override
     public Optional<Angajat> save(Angajat entity) {
         try {
+            entity.setAgentie(new Agentie(1L, "nume"));
             HibernateUtils.inTransaction((Function<Session, Void>) session -> { session.persist(entity); return null; });
             return Optional.empty();
         } catch (Exception e) {

@@ -16,6 +16,8 @@ export default function DashboardPage() {
   // Load all flights
   const loadFlights = async () => {
     try {
+      const token = localStorage.getItem('token');
+      axios.defaults.headers.common['Authorization'] = `Bearer ${token}`;
       const { data } = await axios.get('/zboruri');
       setFlights(data);
     } catch (err) {
@@ -26,7 +28,7 @@ export default function DashboardPage() {
   useEffect(() => {
     loadFlights();
 
-    const es = new EventSource('http://localhost:8080/api/tichete/stream');
+    const es = new EventSource(`http://localhost:8080/api/tichete/stream?token=${localStorage.getItem('token')}`);
     es.onmessage = e => {
       loadFlights();
     };
@@ -42,6 +44,7 @@ export default function DashboardPage() {
 
   const handleLogout = () => {
     localStorage.removeItem('angajat');
+    localStorage.removeItem('token');
     navigate('/');
   };
 

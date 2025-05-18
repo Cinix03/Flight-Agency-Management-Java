@@ -1,6 +1,12 @@
 // src/App.js
 import React from 'react';
-import { BrowserRouter, Routes, Route, useNavigate } from 'react-router-dom';
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  useNavigate,
+  Navigate
+} from 'react-router-dom';
 import LoginPage from './LoginPage';
 import Dashboard from './Dashboard';
 
@@ -10,12 +16,30 @@ function LoginWrapper() {
   return <LoginPage onSuccess={() => navigate('/dashboard')} />;
 }
 
+// componentă simplă de protecție a rutelor
+function PrivateRoute({ children }) {
+  const token = localStorage.getItem('token');
+  return token
+    ? children
+    : <Navigate to="/" replace />;
+}
+
 export default function App() {
   return (
     <BrowserRouter>
       <Routes>
+        {/* pagina de login / signup */}
         <Route path="/" element={<LoginWrapper />} />
-        <Route path="/dashboard" element={<Dashboard />} />
+
+        {/* dashboard protejat */}
+        <Route
+          path="/dashboard"
+          element={
+            <PrivateRoute>
+              <Dashboard />
+            </PrivateRoute>
+          }
+        />
       </Routes>
     </BrowserRouter>
   );
