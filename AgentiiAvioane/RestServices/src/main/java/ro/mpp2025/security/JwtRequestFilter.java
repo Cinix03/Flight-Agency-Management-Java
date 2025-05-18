@@ -48,12 +48,9 @@ public class JwtRequestFilter extends OncePerRequestFilter {
             }
         }
 
-        // dacă avem username și n-avem deja Authentication în context
         if (username != null && SecurityContextHolder.getContext().getAuthentication() == null) {
-            // 1) încarci Angajat din baza ta
             Angajat angajat = agentiiService.getAngajatByUsername(username);
             if (angajat != null && jwtUtil.validateToken(jwt, username)) {
-                // 2) construiești Authentication folosind obiectul Angajat
                 UsernamePasswordAuthenticationToken authToken =
                         new UsernamePasswordAuthenticationToken(
                                 angajat,             // principal = obiectul tău Angajat
