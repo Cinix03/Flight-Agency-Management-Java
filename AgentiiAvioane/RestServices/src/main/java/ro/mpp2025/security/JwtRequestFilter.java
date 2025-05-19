@@ -4,18 +4,15 @@ import io.jsonwebtoken.JwtException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.context.SecurityContextHolder;
-import org.springframework.security.core.userdetails.UserDetails;
-import org.springframework.security.core.userdetails.UserDetailsService;
-import org.springframework.security.web.authentication.WebAuthenticationDetailsSource;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
+import ro.mpp2025.Models.Angajat;
+import ro.mpp2025.Services.IAgentiiService;
+
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import ro.mpp2025.Models.Angajat;
-import ro.mpp2025.Services.IAgentiiService;
-
 import java.io.IOException;
 import java.util.List;
 
@@ -26,7 +23,7 @@ public class JwtRequestFilter extends OncePerRequestFilter {
     private JwtUtil jwtUtil;
 
     @Autowired
-    private IAgentiiService agentiiService;    // folosești serviciul tău
+    private IAgentiiService agentiiService;
 
     @Override
     protected void doFilterInternal(HttpServletRequest request,
@@ -34,34 +31,46 @@ public class JwtRequestFilter extends OncePerRequestFilter {
                                     FilterChain chain)
             throws ServletException, IOException {
 
-        String authHeader = request.getHeader("Authorization");
-        String jwt = null, username = null;
-
-        if (authHeader != null && authHeader.startsWith("Bearer ")) {
-            jwt = authHeader.substring(7);
-            try {
-                username = jwtUtil.extractUsername(jwt);
-            } catch (JwtException ex) {
-                response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);
-                response.getWriter().write("Invalid JWT token");
-                return;
-            }
+        String path = request.getRequestURI();
+        // Permitem accesul la endpoint-urile de autentificare fără JWT
+        if (path.startsWith("/api/auth/")) {
+            chain.doFilter(request, response);
+            return;
         }
 
+        String authHeader = request.getHeader("Authorization");
+        // Dacă lipsește header-ul sau nu este de tip Bearer, răspundem 401
+        if (authHeader == null || !authHeader.startsWith("Bearer ")) {
+            response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);
+            response.getWriter().write("Missing or invalid Authorization header");
+            return;
+        }
+
+        String jwt = authHeader.substring(7);
+        String username;
+        try {
+            username = jwtUtil.extractUsername(jwt);
+        } catch (JwtException ex) {
+            response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);
+            response.getWriter().write("Invalid JWT token");
+            return;
+        }
+
+        // Dacă nu există deja o autentificare în context, validăm token-ul
         if (username != null && SecurityContextHolder.getContext().getAuthentication() == null) {
             Angajat angajat = agentiiService.getAngajatByUsername(username);
             if (angajat != null && jwtUtil.validateToken(jwt, username)) {
                 UsernamePasswordAuthenticationToken authToken =
                         new UsernamePasswordAuthenticationToken(
-                                angajat,             // principal = obiectul tău Angajat
+                                angajat,
                                 null,
-                                List.of()            // sau poți adăuga authorities după cum ai nevoie
+                                List.of() // autorități, dacă ai nevoie
                         );
-                authToken.setDetails(
-                        new WebAuthenticationDetailsSource().buildDetails(request)
-                );
-                // 3) înscrii autentificarea în context
                 SecurityContextHolder.getContext().setAuthentication(authToken);
+            } else {
+                response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);
+                response.getWriter().write("Unauthorized or invalid token");
+                return;
             }
         }
 
