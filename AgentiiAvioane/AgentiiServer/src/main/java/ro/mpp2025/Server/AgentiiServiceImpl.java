@@ -77,6 +77,27 @@ public class AgentiiServiceImpl implements IAgentiiService {
     }
 
     @Override
+    public Zbor addZbor(Zbor zbor) {
+        return zborRepository.save(zbor).orElse(null);
+    }
+
+    @Override
+    public Zbor deleteZbor(Zbor zbor) {
+        return zborRepository.delete(zbor.getId()).orElse(null);
+    }
+
+    @Override
+    public Zbor findZborById(Long id) {
+        return zborRepository.findOne(id).orElse(null);
+    }
+
+
+    @Override
+    public Zbor modifyZbor(Zbor zbor) {
+        return zborRepository.update(zbor).orElse(null);
+    }
+
+    @Override
     public void register(Angajat username) {
         if(angajatRepository.getAngajatByUsername(username.getUsername()).isPresent()) {
             throw new RuntimeException("Angajat " + username.getUsername() + " already exists");

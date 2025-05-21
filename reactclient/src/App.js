@@ -9,6 +9,7 @@ import {
 } from 'react-router-dom';
 import LoginPage from './LoginPage';
 import Dashboard from './Dashboard';
+import AdmindashboardPage from './Admindashboard';
 
 // wrapper ca să injectezi useNavigate în LoginPage
 function LoginWrapper() {
@@ -36,7 +37,16 @@ export default function App() {
           path="/dashboard"
           element={
             <PrivateRoute>
-              <Dashboard />
+              <Dashboard/>
+            </PrivateRoute>
+          }
+        />
+
+        <Route
+          path="/admindashboard"
+          element={
+            <PrivateRoute>
+              <AdmindashboardPage/>
             </PrivateRoute>
           }
         />

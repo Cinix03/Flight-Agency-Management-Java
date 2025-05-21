@@ -23,15 +23,20 @@ public class ZborHibernateRepository implements ZborRepository {
     @Override
     public Optional<Zbor> save(Zbor entity) {
         try {
-            HibernateUtils.inTransaction((Function<Session, Void>) session -> {
-                session.persist(entity);
-                return null;
+            // Folosim session.save() pentru a obține ID generat de DB imediat
+            Long generatedId = HibernateUtils.inTransaction((Function<Session, Long>) session -> {
+                Object id = session.save(entity);
+                session.flush();
+                return (Long) id;
             });
-            logger.info("Zbor salvat cu succes: {}", entity);
-            return Optional.empty();
+            // Setăm ID-ul entității
+            entity.setId(generatedId);
+            logger.info("Zbor salvat cu succes cu id-ul generat: {}", generatedId);
+            // Returnăm entitatea completă
+            return Optional.of(entity);
         } catch (Exception e) {
             logger.error("Eroare la salvarea zborului: {}", entity, e);
-            return Optional.of(entity);
+            return Optional.empty();
         }
     }
 
@@ -91,7 +96,7 @@ public class ZborHibernateRepository implements ZborRepository {
                 return entity;
             });
             logger.info("Zbor actualizat cu succes: {}", entity);
-            return Optional.empty();
+            return Optional.of(entity);
         } catch (Exception e) {
             logger.error("Eroare la actualizarea zborului: {}", entity, e);
             return Optional.of(entity);
@@ -151,11 +156,9 @@ public class ZborHibernateRepository implements ZborRepository {
     @Override
     public List<String> findAllDestinations() {
         try {
-            List<String> destinatii = HibernateUtils.inTransaction((Function<Session, List<String>>) session ->
-                    session.createQuery("select distinct z.destinatia from Zbor z", String.class)
-                            .getResultList()
+            return HibernateUtils.inTransaction((Function<Session, List<String>>) session ->
+                    session.createQuery("select distinct z.destinatia from Zbor z", String.class).getResultList()
             );
-            return destinatii;
         } catch (Exception e) {
             logger.error("Eroare la obținerea destinațiilor", e);
             return new ArrayList<>();
@@ -165,11 +168,9 @@ public class ZborHibernateRepository implements ZborRepository {
     @Override
     public List<String> findAllAirports() {
         try {
-            List<String> aeroporturi = HibernateUtils.inTransaction((Function<Session, List<String>>) session ->
-                    session.createQuery("select distinct z.aeroport from Zbor z", String.class)
-                            .getResultList()
+            return HibernateUtils.inTransaction((Function<Session, List<String>>) session ->
+                    session.createQuery("select distinct z.aeroport from Zbor z", String.class).getResultList()
             );
-            return aeroporturi;
         } catch (Exception e) {
             logger.error("Eroare la obținerea aeroporturilor", e);
             return new ArrayList<>();

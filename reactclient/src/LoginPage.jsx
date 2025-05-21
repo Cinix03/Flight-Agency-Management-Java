@@ -22,7 +22,10 @@ export default function AuthPage() {
       localStorage.setItem('angajat', JSON.stringify(response.data.angajat));
       console.log(token);
       axios.defaults.headers.common['Authorization'] = `Bearer ${token}`;
-      navigate('/dashboard');
+      if(username === "admin")
+        navigate('/admindashboard')
+      else
+        navigate('/dashboard');
     } catch (err) {
       if (err.response?.status === 401) {
         setError('Utilizator sau parolă incorecte.');

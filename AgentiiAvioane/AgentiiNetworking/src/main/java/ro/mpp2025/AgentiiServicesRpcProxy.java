@@ -105,6 +105,26 @@ public class AgentiiServicesRpcProxy implements IAgentiiService {
     }
 
     @Override
+    public Zbor addZbor(Zbor zbor) {
+        return null;
+    }
+
+    @Override
+    public Zbor deleteZbor(Zbor zbor) {
+        return null;
+    }
+
+    @Override
+    public Zbor findZborById(Long id) {
+        return null;
+    }
+
+    @Override
+    public Zbor modifyZbor(Zbor zbor) {
+        return null;
+    }
+
+    @Override
     public void register(Angajat username) {
         initializeConnection();
         Angajat angajat = username;
@@ -208,6 +228,11 @@ public class AgentiiServicesRpcProxy implements IAgentiiService {
             throw new RuntimeException(err);
         }
         closeConnection();
+    }
+
+    @Override
+    public List<Zbor> getZboruri() {
+        return List.of();
     }
 
     private class ReaderThread implements Runnable{
