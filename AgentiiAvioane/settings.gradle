@@ -5,4 +5,5 @@ include 'AgentiiModels'
 include 'AgentiiServices'
 include 'AgentiiPersistance'
 include 'AgentiiNetworking'
+include 'RestServices'
 

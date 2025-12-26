@@ -3,16 +3,28 @@ package ro.mpp2025.Models;
 import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import jakarta.persistence.*;
 
-public class Zbor extends Entity<Long> implements Serializable {
+
+@jakarta.persistence.Entity
+@Table(name = "Zboruri")
+public class Zbor implements Serializable, Entity<Long> {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    @Column(nullable = false)
     private String destinatia;
+    @Column(name = "data_si_ora_plecarii", nullable = false)
     private LocalDateTime dataSiOraPlecarii;
+    @Column(nullable = false)
     private String aeroport;
+    @Column(nullable = false, name="numar_locuri_disponibile")
     private Integer numarLocuriDisponibile;
+    @Column(nullable = false)
     private double pret;
 
     public Zbor(Long id, String destinatia, LocalDateTime dataSiOraPlecarii, String aeroport, Integer numarLocuriDisponibile, double pret) {
-        super.setId(id);
+        setId(id);
         this.destinatia = destinatia;
         this.dataSiOraPlecarii = dataSiOraPlecarii;
         this.aeroport = aeroport;
@@ -23,6 +35,11 @@ public class Zbor extends Entity<Long> implements Serializable {
         this.destinatia = destinatia;
         this.dataSiOraPlecarii = dataSiOra.atStartOfDay();
     }
+
+    public Zbor() {
+
+    }
+
     public String getDestinatia() {
         return destinatia;
     }
@@ -52,5 +69,15 @@ public class Zbor extends Entity<Long> implements Serializable {
     }
     public void setPret(double pret) {
         this.pret = pret;
+    }
+
+    @Override
+    public void setId(Long aLong) {
+        id = aLong;
+    }
+
+    @Override
+    public Long getId() {
+        return id;
     }
 }

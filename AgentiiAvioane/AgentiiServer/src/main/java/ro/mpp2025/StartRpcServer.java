@@ -3,10 +3,7 @@ package ro.mpp2025;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import ro.mpp2025.Models.Angajat;
-import ro.mpp2025.Repository.ActualRepos.AgentieDbRepository;
-import ro.mpp2025.Repository.ActualRepos.AngajatDbRepository;
-import ro.mpp2025.Repository.ActualRepos.TichetDbRepository;
-import ro.mpp2025.Repository.ActualRepos.ZborDbRepository;
+import ro.mpp2025.Repository.ActualRepos.*;
 import ro.mpp2025.Repository.Interfaces.AgentieRepository;
 import ro.mpp2025.Repository.Interfaces.AngajatRepository;
 import ro.mpp2025.Repository.Interfaces.TichetRepository;
@@ -21,8 +18,8 @@ public class StartRpcServer {
 
     public static void main(String[] args) {
         AgentieDbRepository agentieRepo = new AgentieDbRepository();
-        AngajatRepository angajatRepo = new AngajatDbRepository(agentieRepo);
-        ZborRepository zborRepo = new ZborDbRepository();
+        AngajatRepository angajatRepo = new AngajatHibernateRepository();
+        ZborRepository zborRepo = new ZborHibernateRepository();
         TichetRepository tichetRepo = new TichetDbRepository(angajatRepo, zborRepo);
         IAgentiiService agentiiServiceImpl = new AgentiiServiceImpl(agentieRepo, angajatRepo, tichetRepo, zborRepo);
 

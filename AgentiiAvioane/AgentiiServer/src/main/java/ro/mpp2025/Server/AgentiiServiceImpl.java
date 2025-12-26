@@ -2,6 +2,7 @@ package ro.mpp2025.Server;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.springframework.stereotype.Service;
 import ro.mpp2025.Models.Agentie;
 import ro.mpp2025.Models.Angajat;
 import ro.mpp2025.Models.Tichet;
@@ -23,6 +24,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 
+@Service
 public class AgentiiServiceImpl implements IAgentiiService {
     private static final Logger logger = LogManager.getLogger(AgentiiServiceImpl.class);
 
@@ -70,10 +72,37 @@ public class AgentiiServiceImpl implements IAgentiiService {
     }
 
     @Override
+    public Angajat getAngajatByUsername(String username) {
+        return angajatRepository.getAngajatByUsername(username).orElse(null);
+    }
+
+    @Override
+    public Zbor addZbor(Zbor zbor) {
+        return zborRepository.save(zbor).orElse(null);
+    }
+
+    @Override
+    public Zbor deleteZbor(Zbor zbor) {
+        return zborRepository.delete(zbor.getId()).orElse(null);
+    }
+
+    @Override
+    public Zbor findZborById(Long id) {
+        return zborRepository.findOne(id).orElse(null);
+    }
+
+
+    @Override
+    public Zbor modifyZbor(Zbor zbor) {
+        return zborRepository.update(zbor).orElse(null);
+    }
+
+    @Override
     public void register(Angajat username) {
         if(angajatRepository.getAngajatByUsername(username.getUsername()).isPresent()) {
             throw new RuntimeException("Angajat " + username.getUsername() + " already exists");
         }
+        username.setPassword(Crypt.encrypt(username.getPassword()));
         angajatRepository.save(username);
     }
 

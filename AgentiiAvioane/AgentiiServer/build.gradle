@@ -1,0 +1,67 @@
+plugins {
+    id 'java'
+    id 'org.springframework.boot' version '3.2.2'
+    id 'io.spring.dependency-management' version '1.1.4'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+group = 'ro.mpp2025'
+version = '1.0-SNAPSHOT'
+
+// gRPC and Protobuf versions
+ext {
+    grpcVersion     = '1.54.0'
+    protobufVersion = '3.21.12'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Project modules
+    implementation project(':AgentiiModels')
+    implementation project(':AgentiiServices')
+    implementation project(':AgentiiPersistance')
+    implementation project(':AgentiiNetworking')
+    implementation project(':RestServices')
+
+    // Spring Boot Core
+    implementation 'org.springframework.boot:spring-boot-starter'
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.springframework.boot:spring-boot-starter-websocket'
+
+    // Database
+    implementation 'org.hibernate.orm:hibernate-core:6.6.13.Final'
+    implementation 'org.hibernate.orm:hibernate-community-dialects:6.6.13.Final'
+    implementation 'org.xerial:sqlite-jdbc:3.49.1.0'
+
+    // gRPC & Protobuf runtime
+    implementation "io.grpc:grpc-netty-shaded:${grpcVersion}"
+    implementation "io.grpc:grpc-protobuf:${grpcVersion}"
+    implementation "io.grpc:grpc-stub:${grpcVersion}"
+    implementation "com.google.protobuf:protobuf-java:${protobufVersion}"
+
+    // Logging
+    implementation 'org.apache.logging.log4j:log4j-core:2.20.0'
+    implementation 'org.apache.logging.log4j:log4j-api:2.20.0'
+
+    // Testing
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+// This tells Spring Boot which class has the main method
+springBoot {
+    mainClass = 'ro.mpp2025.Application'
+}
